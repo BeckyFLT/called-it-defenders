@@ -1,0 +1,1032 @@
+{{Short description|2002 UK local government election}}
+{{Use British English|date=December 2013}}
+{{Use dmy dates|date=March 2023}}
+[[File:EnglandBolton.png|thumb|200px|The [[Metropolitan Borough of Bolton]] shown within England.]]
+'''Elections to [[Bolton Metropolitan Borough Council]]''' were held on 2 May 2002. One third of the council was up for election and the [[Labour Party (UK)|Labour]] party kept overall control of the council.<ref name=hold>{{cite news| url = https://news.bbc.co.uk/hi/english/static/vote2002/local_elections/14.stm | title = Bolton | access-date = 2009-12-16 | publisher = [[BBC News]]}}</ref>
+
+21 seats were contested in the election with 2 seats being contested in the Burnden ward. 12 were won by the Labour Party, with 5 won by the Conservatives and 4 won by the Liberal Democrats
+
+After the election, the composition of the council was
+*[[Labour Party (UK)|Labour]] 31
+*[[Conservative Party (UK)|Conservative]] 16
+*[[Liberal Democrats (UK)|Liberal Democrat]] 13
+
+==Result==
+
+{{Election summary begin|title = Bolton local election result 2002}}
+{{Election summary party|
+  |party      = Labour Party (UK)
+  |seats      = 12
+  |gain       = 0
+  |loss       = 3
+  |net        = -3
+  |seats %    = 57.1
+  |votes %    = 40.3
+  |votes      = 27,034
+  |plus/minus = +4.2%
+}}
+{{Election summary party|
+  |party      = Conservative Party (UK)
+  |seats      = 5
+  |gain       = 1
+  |loss       = 0
+  |net        = +1
+  |seats %    = 23.8
+  |votes %    = 33.7
+  |votes      = 22,580
+  |plus/minus = -5.6%
+}}
+{{Election summary party|
+  |party      = Liberal Democrats (UK)
+  |seats      = 4
+  |gain       = 2
+  |loss       = 0
+  |net        = +2
+  |seats %    = 19.0
+  |votes %    = 23.2
+  |votes      = 15,526
+  |plus/minus = +0.4%
+}}
+{{Election summary party|
+  |party      = Socialist Labour Party (UK)
+  |seats      = 0
+  |gain       = 0
+  |loss       = 0
+  |net        = 0
+  |seats %    = 0
+  |votes %    = 1.2
+  |votes      = 828
+  |plus/minus = +0.2%
+}}
+{{Election summary party|
+  |party      = Independent (politician)
+  |seats      = 0
+  |gain       = 0
+  |loss       = 0
+  |net        = 0
+  |seats %    = 0
+  |votes %    = 0.7
+  |votes      = 459
+  |plus/minus = +0.0%
+}}
+{{Election summary party|
+  |party      = Socialist Alliance (England)
+  |seats      = 0
+  |gain       = 0
+  |loss       = 0
+  |net        = 0
+  |seats %    = 0
+  |votes %    = 0.6
+  |votes      = 425
+  |plus/minus = +0.6%
+}}
+{{Election summary party|
+  |party      = Green Party of England and Wales
+  |seats      = 0
+  |gain       = 0
+  |loss       = 0
+  |net        = 0
+  |seats %    = 0
+  |votes %    = 0.3
+  |votes      = 197
+  |plus/minus = +0.2%
+}}
+{{Election box end}}
+
+==Council Composition==
+'''Prior to''' the election the composition of the council was:
+
+{| style="width:100%; text-align:center;"
+|+ ↓
+|- style="color:white;"
+| style="background:red; width:56.7%;" | '''34'''
+| style="background:dodgerblue; width:25%;" | '''15'''
+| style="background:#FDBB30; width:18.3%;" | '''11'''
+|-
+| <span style="color:red;">'''Labour'''</span>
+| <span style="color:dodgerblue;">'''Conservative'''</span>
+| <span style="color:#FDBB30;">'''Lib Dems'''</span>
+|}
+
+'''After''' the election the composition of the council was:
+
+{| style="width:100%; text-align:center;"
+|+ ↓
+|- style="color:white;"
+| style="background:red; width:51.7%;" | '''31'''
+| style="background:dodgerblue; width:26.6%;" | '''16'''
+| style="background:#FDBB30; width:21.7%;" | '''13'''
+|-
+| <span style="color:red;">'''Labour'''</span>
+| <span style="color:dodgerblue;">'''Conservative'''</span>
+| <span style="color:#FDBB30;">'''Lib Dems'''</span>
+|}
+
+==Ward results==
+===Astley Bridge ward===
+{{Election box begin | title=Astley Bridge ward}}
+{{Election box winning candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = J Walsh
+  |votes      = 2,103
+  |percentage = 53.7
+  |change     = -10.4
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = S Murray
+  |votes      = 1,358
+  |percentage = 34.7
+  |change     = +7.4
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = C McPhearson
+  |votes      = 452
+  |percentage = 11.6
+  |change     = +3.0
+}}
+{{Election box majority|
+  |votes      = 745
+  |percentage = 19.0
+  |change     = -17.8
+}}
+{{Election box turnout|
+  |votes      = 3,913
+  |percentage = 35.0
+  |change     = +6.0
+}}
+{{Election box hold with party link|
+|winner = Conservative Party (UK)
+|swing = Con to Labour 8.9
+}}
+{{Election box end}}
+
+===Blackrod ward===
+{{Election box begin | title=Blackrod ward}}
+{{Election box winning candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = I Seddon
+  |votes      = 1,255
+  |percentage = 38.1
+  |change     = +3.8
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = M Hollick
+  |votes      = 1,193
+  |percentage = 36.3
+  |change     = -2.9
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = I Hamilton
+  |votes      = 842
+  |percentage = 25.6
+  |change     = -0.9
+}}
+{{Election box majority|
+  |votes      = 62
+  |percentage = 1.8
+  |change     = 
+}}
+{{Election box turnout|
+  |votes      = 3,290
+  |percentage = 31.0
+  |change     = +5.0
+}}
+{{Election box hold with party link|
+|winner = Labour Party (UK)
+|swing = Con to Labour 3.3
+}}
+{{Election box end}}
+
+===Bradshaw ward===
+{{Election box begin | title=Bradshaw ward}}
+{{Election box winning candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = P Brierley
+  |votes      = 2,117
+  |percentage = 55.5
+  |change     = -2.4
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = S Ward
+  |votes      = 1,110
+  |percentage = 29.1
+  |change     = -0.4
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = S Howarth
+  |votes      = 587
+  |percentage = 15.4
+  |change     = +2.8
+}}
+{{Election box majority|
+  |votes      = 1,007
+  |percentage = 26.4
+  |change     = -2.0
+}}
+{{Election box turnout|
+  |votes      = 3,814
+  |percentage = 35.0
+  |change     = +5.0
+}}
+{{Election box hold with party link|
+|winner = Conservative Party (UK)
+|swing = Con to LD 2.6
+}}
+{{Election box end}}
+
+===Breightmet ward===
+{{Election box begin | title=Breightmet ward}}
+{{Election box winning candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = M Murray
+  |votes      = 1,329
+  |percentage = 46.5
+  |change     = -2.8
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = R Elliott
+  |votes      = 1,173
+  |percentage = 41.1
+  |change     = +0.2
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = S Rock
+  |votes      = 353
+  |percentage = 12.4
+  |change     = +2.6
+}}
+{{Election box majority|
+  |votes      = 156
+  |percentage = 5.4
+  |change     = -3.0
+}}
+{{Election box turnout|
+  |votes      = 2,855
+  |percentage = 28.0
+  |change     = +7.0
+}}
+{{Election box hold with party link|
+|winner = Labour Party (UK)
+|swing = Labour to LD 2.5
+}}
+{{Election box end}}
+
+===Bromley Cross ward===
+{{Election box begin | title=Bromley Cross ward}}
+{{Election box winning candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = D Carr
+  |votes      = 2,393
+  |percentage = 59.7
+  |change     = +2.2
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = A Muscat
+  |votes      = 1,050
+  |percentage = 26.2
+  |change     = -0.4
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = S Ball
+  |votes      = 563
+  |percentage = 14.1
+  |change     = -1.8
+}}
+{{Election box majority|
+  |votes      = 1,343
+  |percentage = 33.5
+  |change     = +2.6
+}}
+{{Election box turnout|
+  |votes      = 4,006
+  |percentage = 36.0
+  |change     = -9.0
+}}
+{{Election box hold with party link|
+|winner = Conservative Party (UK)
+|swing = LD to Con 2.0
+}}
+{{Election box end}}
+
+===Burnden ward===
+{{Election box begin | title=Burnden ward (2)}}
+{{Election box winning candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = P Howarth
+  |votes      = 1,280
+  |percentage = 22.3
+  |change     = 
+}}
+{{Election box winning candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = P Spencer
+  |votes      = 1,159
+  |percentage = 20.2
+  |change     = 
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = M Idrees
+  |votes      = 1,154
+  |percentage = 20.1
+  |change     = 
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = M Iqbal
+  |votes      = 1,105
+  |percentage = 19.3
+  |change     = 
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = D Connor
+  |votes      = 443
+  |percentage = 7.7
+  |change     = 
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = R Harasiwka
+  |votes      = 340
+  |percentage = 5.9
+  |change     = 
+}}
+{{Election box candidate with party link|
+  |party      = Socialist Labour Party (UK)
+  |candidate  = D Entwistle
+  |votes      = 133
+  |percentage = 2.3
+  |change     = 
+}}
+{{Election box candidate with party link|
+  |party      = Socialist Alliance (England)
+  |candidate  = D Sumner
+  |votes      = 115
+  |percentage = 2.0
+  |change     = 
+}}
+{{Election box turnout|
+  |votes      = 5,729
+  |percentage = 38.0
+  |change     = +9.0
+}}
+{{Election box hold with party link|
+|winner = Labour Party (UK)
+|swing =
+}}
+{{Election box hold with party link|
+|winner = Labour Party (UK)
+|swing =
+}}
+{{Election box end}}
+
+===Central ward===
+{{Election box begin | title=Central ward}}
+{{Election box winning candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = H Alli
+  |votes      = 1,270
+  |percentage = 44.2
+  |change     = -3.7
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = H Simjee
+  |votes      = 615
+  |percentage = 21.4
+  |change     = -21.6
+}}
+{{Election box candidate with party link|
+  |party      = Independent (politician)
+  |candidate  = V Patel
+  |votes      = 459
+  |percentage = 16.0
+  |change     = +16.0
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = M Eidlow
+  |votes      = 278
+  |percentage = 9.7
+  |change     = +3.1
+}}
+{{Election box candidate with party link|
+  |party      = Socialist Alliance (England)
+  |candidate  = M Lowe
+  |votes      = 144
+  |percentage = 5.0
+  |change     = +5.0
+}}
+{{Election box candidate with party link|
+  |party      = Socialist Labour Party (UK)
+  |candidate  = M McLoughlin
+  |votes      = 108
+  |percentage = 3.8
+  |change     = +1.3
+}}
+{{Election box majority|
+  |votes      = 655
+  |percentage = 22.8
+  |change     = +17.9
+}}
+{{Election box turnout|
+  |votes      = 2,874
+  |percentage = 34.0
+  |change     = +10.0
+}}
+{{Election box hold with party link|
+|winner = Labour Party (UK)
+|swing = Con to Ind 18.8
+}}
+{{Election box end}}
+
+===Daubhill ward===
+{{Election box begin | title=Daubhill ward}}
+{{Election box winning candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = G Harkin
+  |votes      = 1,404
+  |percentage = 55.7
+  |change     = +3.2
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = J Groak
+  |votes      = 690
+  |percentage = 27.4
+  |change     = -6.7
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = L Greensit
+  |votes      = 428
+  |percentage = 17.0
+  |change     = +3.6
+}}
+{{Election box majority|
+  |votes      = 714
+  |percentage = 28.3
+  |change     = +9.9
+}}
+{{Election box turnout|
+  |votes      = 2,522
+  |percentage = 28.0
+  |change     = +7.0
+}}
+{{Election box hold with party link|
+|winner = Labour Party (UK)
+|swing = Con to LD 5.1
+}}
+{{Election box end}}
+
+===Deane-cum-Heaton ward===
+{{Election box begin | title=Deane-cum-Heaton ward}}
+{{Election box winning candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = C Shaw
+  |votes      = 2,607
+  |percentage = 55.4
+  |change     = -4.8
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = J Gillatt
+  |votes      = 1,199
+  |percentage = 25.5
+  |change     = +0.1
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = S Bromley
+  |votes      = 902
+  |percentage = 19.2
+  |change     = +4.8
+}}
+{{Election box majority|
+  |votes      = 1,408
+  |percentage = 29.9
+  |change     = -4.9
+}}
+{{Election box turnout|
+  |votes      = 4,708
+  |percentage = 34.0
+  |change     = +5.0
+}}
+{{Election box hold with party link|
+|winner = Conservative Party (UK)
+|swing = Con to LD 4.8
+}}
+{{Election box end}}
+
+===Derby ward===
+{{Election box begin | title=Derby ward}}
+{{Election box winning candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = E Adia
+  |votes      = 2,553
+  |percentage = 76.7
+  |change     = +31.7
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = G Peel
+  |votes      = 384
+  |percentage = 11.5
+  |change     = -36.2
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = S McGeehan
+  |votes      = 228
+  |percentage = 6.9
+  |change     = +3.0
+}}
+{{Election box candidate with party link|
+  |party      = Socialist Labour Party (UK)
+  |candidate  = A Entwistle
+  |votes      = 162
+  |percentage = 4.9
+  |change     = +1.6
+}}
+{{Election box majority|
+  |votes      = 2,169
+  |percentage = 65.2
+  |change     = 
+}}
+{{Election box turnout|
+  |votes      = 3,327
+  |percentage = 34.0
+  |change     = +6.0
+}}
+{{Election box hold with party link|
+|winner = Labour Party (UK)
+|swing = Con to Labour 33.9
+}}
+{{Election box end}}
+
+===Farnworth ward===
+{{Election box begin | title=Farnworth ward}}
+{{Election box winning candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = J Lord
+  |votes      = 1,141
+  |percentage = 59.0
+  |change     = +3.1
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = R O'Neill
+  |votes      = 344
+  |percentage = 17.8
+  |change     = -4.5
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = A Higson
+  |votes      = 317
+  |percentage = 16.4
+  |change     = +1.0
+}}
+{{Election box candidate with party link|
+  |party      = Socialist Labour Party (UK)
+  |candidate  = W Kelly
+  |votes      = 133
+  |percentage = 6.9
+  |change     = +0.5
+}}
+{{Election box majority|
+  |votes      = 797
+  |percentage = 41.2
+  |change     = +7.6
+}}
+{{Election box turnout|
+  |votes      = 1,935
+  |percentage = 20.0
+  |change     = -5.0
+}}
+{{Election box hold with party link|
+|winner = Labour Party (UK)
+|swing = Con to Labour 3.8
+}}
+{{Election box end}}
+
+===Halliwell ward===
+{{Election box begin | title=Halliwell ward}}
+{{Election box winning candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = A Zaman
+  |votes      = 1,676
+  |percentage = 52.8
+  |change     = +4.7
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = J Coombs
+  |votes      = 724
+  |percentage = 22.8
+  |change     = -10.8
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = M Cox
+  |votes      = 511
+  |percentage = 16.1
+  |change     = +5.3
+}}
+{{Election box candidate with party link|
+  |party      = Socialist Labour Party (UK)
+  |candidate  = H Broadbent
+  |votes      = 169
+  |percentage = 5.3
+  |change     = +0.6
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = A Cartmel
+  |votes      = 96
+  |percentage = 3.0
+  |change     = +0.1
+}}
+{{Election box majority|
+  |votes      = 952
+  |percentage = 30.0
+  |change     = +15.5
+}}
+{{Election box turnout|
+  |votes      = 3,176
+  |percentage = 32.0
+  |change     = +9.0
+}}
+{{Election box hold with party link|
+|winner = Labour Party (UK)
+|swing = Con to LD 8.0
+}}
+{{Election box end}}
+
+===Harper Green ward===
+{{Election box begin | title=Harper Green ward}}
+{{Election box winning candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = L Williamson
+  |votes      = 1,295
+  |percentage = 57.3
+  |change     = +3.8
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = R Tyler
+  |votes      = 506
+  |percentage = 22.4
+  |change     = -8.0
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = W Cooper
+  |votes      = 338
+  |percentage = 14.9
+  |change     = +3.5
+}}
+{{Election box candidate with party link|
+  |party      = Socialist Labour Party (UK)
+  |candidate  = W Kelly
+  |votes      = 123
+  |percentage = 5.4
+  |change     = +0.8
+}}
+{{Election box majority|
+  |votes      = 789
+  |percentage = 34.9
+  |change     = +11.8
+}}
+{{Election box turnout|
+  |votes      = 2,262
+  |percentage = 21.0
+  |change     = +5.5
+}}
+{{Election box hold with party link|
+|winner = Labour Party (UK)
+|swing = Con to Lab 5.9
+}}
+{{Election box end}}
+
+===Horwich ward===
+{{Election box begin | title=Horwich ward}}
+{{Election box winning candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = R Ronson
+  |votes      = 2,283
+  |percentage = 55.2
+  |change     = -1.8
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = M Kilcoyne
+  |votes      = 1,082
+  |percentage = 26.2
+  |change     = +4.3
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = O Fairhurst
+  |votes      = 687
+  |percentage = 16.6
+  |change     = -4.5
+}}
+{{Election box candidate with party link|
+  |party      = Socialist Alliance (England)
+  |candidate  = R Ince
+  |votes      = 85
+  |percentage = 2.1
+  |change     = +2.1
+}}
+{{Election box majority|
+  |votes      = 1,101
+  |percentage = 29.0
+  |change     = -6.1
+}}
+{{Election box turnout|
+  |votes      = 4,137
+  |percentage = 36.0
+  |change     = +7.0
+}}
+{{Election box hold with party link|
+|winner = Liberal Democrats (UK)
+|swing = Con to Labour 4.4
+}}
+{{Election box end}}
+
+===Hulton Park ward===
+{{Election box begin | title=Hulton Park ward}}
+{{Election box winning candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = A Morgan
+  |votes      = 1,540
+  |percentage = 36.4
+  |change     = -5.8
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = J Cronnolley
+  |votes      = 1,451
+  |percentage = 34.3
+  |change     = +5.4
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = E Hyland
+  |votes      = 1,236
+  |percentage = 29.2
+  |change     = +0.4
+}}
+{{Election box majority|
+  |votes      = 89
+  |percentage = 2.1
+  |change     = -11.2
+}}
+{{Election box turnout|
+  |votes      = 4,227
+  |percentage = 28.0
+  |change     = +7.0
+}}
+{{Election box gain with party link|
+|winner = Conservative Party (UK)
+|loser = Labour Party (UK)
+|swing = Con to LD 5.6
+}}
+{{Election box end}}
+
+===Kearsley ward===
+{{Election box begin | title=Kearsley ward}}
+{{Election box winning candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = W Collison
+  |votes      = 1,357
+  |percentage = 48.4
+  |change     = -5.3
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = D Burrows
+  |votes      = 1,182
+  |percentage = 42.2
+  |change     = +5.7
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = S Kesler
+  |votes      = 263
+  |percentage = 9.4
+  |change     = -0.4
+}}
+{{Election box majority|
+  |votes      = 175
+  |percentage = 6.2
+  |change     = -11.0
+}}
+{{Election box turnout|
+  |votes      = 2,802
+  |percentage = 27.0
+  |change     = +4.0
+}}
+{{Election box gain with party link|
+|winner = Liberal Democrats (UK)
+|loser = Labour Party (UK)
+|swing = LD to Labour 5.5
+}}
+{{Election box end}}
+
+===Little Lever ward===
+{{Election box begin | title=Little Lever ward}}
+{{Election box winning candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = A Connell
+  |votes      = 1,550
+  |percentage = 49.4
+  |change     = +4.5
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = J Tyler
+  |votes      = 1,153
+  |percentage = 36.8
+  |change     = -7.1
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = B Crook
+  |votes      = 351
+  |percentage = 11.2
+  |change     = +0.0
+}}
+{{Election box candidate with party link|
+  |party      = Socialist Alliance (England)
+  |candidate  = D Kemp
+  |votes      = 81
+  |percentage = 2.6
+  |change     = +2.6
+}}
+{{Election box majority|
+  |votes      = 397
+  |percentage = 12.6
+  |change     = +11.6
+}}
+{{Election box turnout|
+  |votes      = 3,135
+  |percentage = 34.0
+  |change     = +8.0
+}}
+{{Election box hold with party link|
+|winner = Labour Party (UK)
+|swing = Con to Labour 5.8
+}}
+{{Election box end}}
+
+===Smithills ward===
+{{Election box begin | title=Smithills ward}}
+{{Election box winning candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = R Hayes
+  |votes      = 1,836
+  |percentage = 59.0
+  |change     = -5.4
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = D Bagnall
+  |votes      = 605
+  |percentage = 19.4
+  |change     = -1.0
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = S Hynes
+  |votes      = 572
+  |percentage = 18.4
+  |change     = +3.2
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = F Calvert
+  |votes      = 101
+  |percentage = 3.2
+  |change     = +3.2
+}}
+{{Election box majority|
+  |votes      = 1,231
+  |percentage = 39.6
+  |change     = -4.4
+}}
+{{Election box turnout|
+  |votes      = 3,114
+  |percentage = 36.0
+  |change     = -6.5
+}}
+{{Election box hold with party link|
+|winner = Liberal Democrats (UK)
+|swing = LD to Labour 4.3
+}}
+{{Election box end}}
+
+===Tonge ward===
+{{Election box begin | title=Tonge ward}}
+{{Election box winning candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = [[Frank White (British politician)|F White]]
+  |votes      = 1,345
+  |percentage = 52.4
+  |change     = +3.7
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = N Ford
+  |votes      = 879
+  |percentage = 34.3
+  |change     = +7.7
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = M Langdon
+  |votes      = 342
+  |percentage = 13.3
+  |change     = +6.1
+}}
+{{Election box majority|
+  |votes      = 466
+  |percentage = 18.1
+  |change     = -4.0
+}}
+{{Election box turnout|
+  |votes      = 2,566
+  |percentage = 32.0
+  |change     = +5.5
+}}
+{{Election box hold with party link|
+|winner = Labour Party (UK)
+|swing =
+}}
+{{Election box end}}
+
+===Westhoughton ward===
+{{Election box begin | title=Westhoughton ward}}
+{{Election box winning candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = J Silvester
+  |votes      = 1,324
+  |percentage = 49.8
+  |change     = -2.0
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = D Chadwick
+  |votes      = 988
+  |percentage = 37.2
+  |change     = +3.3
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = J Batley
+  |votes      = 345
+  |percentage = 13.0
+  |change     = -1.2
+}}
+{{Election box majority|
+  |votes      = 336
+  |percentage = 12.6
+  |change     = -5.3
+}}
+{{Election box turnout|
+  |votes      = 2,657
+  |percentage = 28.0
+  |change     = +6.0
+}}
+{{Election box gain with party link|
+|winner = Liberal Democrats (UK)
+|loser = Labour Party (UK)
+|swing = LD to Labour 2.6
+}}
+{{Election box end}}
+
+==Sources==
+===Notes===
+{{Reflist}}
+
+===References===
+* {{cite web |url=https://www.electionscentre.co.uk/wp-content/uploads/2015/06/Bolton-1973-2012.pdf |title=Bolton Metropolitan Borough Council Election Results 1973–2012 |last1=Rallings |first1=Colin |last2=Thrasher |first2=Michael |website=The Elections Centre |publisher=The Elections Centre, Plymouth University |access-date=12 July 2016}}
+
+{{Greater Manchester elections}}
+{{United Kingdom local elections, 2002}}
+
+[[Category:Bolton Metropolitan Borough Council elections|2002]]
+[[Category:2002 English local elections|Bolton Metropolitan Borough Council election]]
+[[Category:2000s in Greater Manchester|Bolton Metropolitan Borough Council election, 2002]]

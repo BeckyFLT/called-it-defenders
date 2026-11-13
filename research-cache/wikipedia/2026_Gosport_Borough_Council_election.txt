@@ -1119,6 +1119,13 @@ Changes 2024–2026:
 ===Hardway by-election===
 {{Election box begin|title=Hardway by-election: 3 December 2026<ref>https://whocanivotefor.co.uk/elections/local.gosport.hardway.by.2026-12-03/hardway/</ref>}}
 {{Election box candidate with party link
+  |party      = Liberal Democrats (UK, 2025)
+  |candidate  = Lesley Carr
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
   |party      = Conservative Party (UK)
   |candidate  = Darren Huggins
   |votes      =
@@ -1128,6 +1135,27 @@ Changes 2024–2026:
 {{Election box candidate with party link
   |party      = Reform UK
   |candidate  = Terry McGregor
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Labour Party (UK)
+  |candidate  = Daniel Mower
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Green Party of England and Wales
+  |candidate  = Miles Plested
+  |votes      =  
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Restore Britain
+  |candidate  = Justin Waldron
   |votes      =
   |percentage =
   |change     =
