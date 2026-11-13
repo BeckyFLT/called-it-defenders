@@ -212,5 +212,85 @@
     "note": "2024-25 audit correction (was Independent): resignation of Syeda Kazmi, elected Labour 2022. LEAP: Ind gain from Lab.",
     "correction": true,
     "decidedAt": "2026-08-17"
+  },
+  {
+    "ballotPaperId": "local.west-suffolk.haverhill-west.by.2026-09-10",
+    "partyId": "PP52",
+    "partyName": "Conservative and Unionist Party",
+    "source": "https://en.wikipedia.org/wiki/2023_West_Suffolk_District_Council_election",
+    "note": "Resignation of Margaret Marks; elected Conservative in Haverhill West at the 2023 West Suffolk District Council election (incumbent since 2019). LEAP recorded no gain/hold change.",
+    "decidedAt": "2026-11-13"
+  },
+  {
+    "ballotPaperId": "local.tunbridge-wells.cranbrook-sissinghurst-frittenden.by.2026-09-23",
+    "partyId": "PP6711",
+    "partyName": "Tunbridge Wells Alliance",
+    "source": "https://en.wikipedia.org/wiki/2024_Tunbridge_Wells_Borough_Council_election",
+    "note": "Resignation of Nancy Warne; elected Tunbridge Wells Alliance in Cranbrook, Sissinghurst & Frittenden at the 2024 boundary-change election (previously held the predecessor Benenden & Cranbrook ward for TWA since 2019). LEAP: 'LD gain from Tunbridge Wells Alliance'.",
+    "decidedAt": "2026-11-13"
+  },
+  {
+    "ballotPaperId": "local.windsor-and-maidenhead.bray.by.2026-09-24",
+    "partyId": "PP52",
+    "partyName": "Conservative and Unionist Party",
+    "source": "https://en.wikipedia.org/wiki/2023_Windsor_and_Maidenhead_Borough_Council_election",
+    "note": "Death of Leo Walters; Wikipedia explicitly names him 'Conservative councillor Leo Walters', who held Bray for the Conservatives continuously since 2003.",
+    "decidedAt": "2026-11-13"
+  },
+  {
+    "ballotPaperId": "local.amber-valley.kilburn-denby-holbrook-horsley.by.2026-10-08",
+    "partyId": "PP52",
+    "partyName": "Conservative and Unionist Party",
+    "source": "https://en.wikipedia.org/wiki/2023_Amber_Valley_Borough_Council_election",
+    "note": "Resignation of Julie Whitmore; Wikipedia explicitly names her 'Conservative councillor Julie Whitmore', elected Conservative in 2023. By-election itself was won by the Greens (LEAP: 'Grn gain from C').",
+    "decidedAt": "2026-11-13"
+  },
+  {
+    "ballotPaperId": "local.lambeth.myatts-fields.by.2026-10-08",
+    "partyId": "joint-party:53-119",
+    "partyName": "Labour and Co-operative Party",
+    "source": "https://en.wikipedia.org/wiki/2026_Lambeth_London_Borough_Council_election",
+    "note": "Death of Annie Gallop, re-elected Labour and Co-operative in Myatt's Fields at the May 2026 ordinary election; Wikipedia's by-election entry confirms 'Death of Annie Gallop (Labour Co-op)'.",
+    "decidedAt": "2026-11-13"
+  },
+  {
+    "ballotPaperId": "local.newcastle-under-lyme.town.by.2026-10-08",
+    "partyId": "PP7931",
+    "partyName": "Reform UK",
+    "source": "https://en.wikipedia.org/wiki/2026_Newcastle-under-Lyme_Borough_Council_election",
+    "note": "Resignation of 'Reform UK councillor Christine Duffy' (Wikipedia's own wording), elected May 2026 with no defection noted; by-election won by Labour (LEAP: 'Lab gain from RUK').",
+    "decidedAt": "2026-11-13"
+  },
+  {
+    "ballotPaperId": "local.carmarthenshire.saron.by.2026-10-22",
+    "partyId": "PP53",
+    "partyName": "Labour Party",
+    "source": "https://en.wikipedia.org/wiki/2022_Carmarthenshire_County_Council_election",
+    "note": "Death of Peter Cooper (Alan Peter Cooper), elected Welsh Labour in Saron at the 2022 Carmarthenshire County Council election; a Labour councillor for the seat continuously since 1999.",
+    "decidedAt": "2026-11-13"
+  },
+  {
+    "ballotPaperId": "local.leeds.calverley-farsley.by.2026-10-22",
+    "partyId": "PP53",
+    "partyName": "Labour Party",
+    "source": "https://en.wikipedia.org/wiki/2019_Leeds_City_Council_election",
+    "note": "Resignation of Peter Carlill, last elected Labour in Calverley & Farsley in 2019 (a thirds ward; his specific seat was not up again until 2026 - the 2022 contest in this ward was for a different seat, won by Conservative Andrew Carter). By-election won by Conservative (LEAP: 'C gain from Lab'). Note: pending options only listed Labour and Co-operative Party, but Carlill was elected as plain Labour (not the joint party); using PP53, the ID already used for plain-Labour defences elsewhere in this file.",
+    "decidedAt": "2026-11-13"
+  },
+  {
+    "ballotPaperId": "local.south-kesteven.grantham-st-wulframs.by.2026-10-22",
+    "partyId": "ynmp-party:2",
+    "partyName": "Independent",
+    "source": "https://en.wikipedia.org/wiki/2023_South_Kesteven_District_Council_election",
+    "note": "Resignation of Tim Harrison; Wikipedia's by-election entry explicitly states 'Resignation of Tim Harrison (Independent)', elected Independent in Grantham St Wulfram's in 2023.",
+    "decidedAt": "2026-11-13"
+  },
+  {
+    "ballotPaperId": "local.dudley.st-jamess.by.2026-10-29",
+    "partyId": "PP7931",
+    "partyName": "Reform UK",
+    "source": "https://en.wikipedia.org/wiki/2026_Dudley_Metropolitan_Borough_Council_election",
+    "note": "Resignation of Ivor Robinson, elected Reform UK in St James's at the May 2026 election; not listed among the defectors in Dudley's changes-of-allegiance table. By-election won by Labour (LEAP: 'Lab gain from RUK').",
+    "decidedAt": "2026-11-13"
   }
 ]
