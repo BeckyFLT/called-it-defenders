@@ -1542,16 +1542,17 @@ Brian Johnson had been elected as an independent in 2019 but joined the Conserva
 ==Changes 2023–2027==
 ===Cheddleton by-election===
 {{Election box begin|title=Cheddleton by-election: 12 November 2026<ref>https://whocanivotefor.co.uk/elections/local.staffordshire-moorlands.cheddleton.by.2026-11-12/cheddleton/</ref><br><small>Resignation of Dyland Pascall (Labour)</small>}}
-{{Election box candidate with party link|party=Conservative Party (UK)|candidate=Rob Bateman|votes=|percentage=|change=}}
-{{Election box candidate with party link|party=Reform UK|candidate=Su Beardmore|votes=|percentage=|change=}}
-{{Election box candidate with party link|party=Green Party of England and Wales|candidate=Matthew Frith|votes=|percentage=|change=}}
-{{Election box candidate with party link|party=Restore Britain|candidate=Karen Pickering|votes=|percentage=|change=}}
-{{Election box candidate with party link|party=Independent (politician)|candidate=Sue Rogers|votes=|percentage=|change=}}
-{{Election box candidate with party link|party=Labour Party (UK)|candidate=Martin Sadler|votes=|percentage=|change=}}
-{{Election box majority|votes=|percentage=|change=}}
-{{Election box turnout|votes=|percentage=|change=}}
-{{Election box hold with party link|winner=|loser=|swing=}}
+{{Election box winning candidate with party link|party=Reform UK|candidate=Su Beardmore|votes=471|percentage=37.8|change=''N/A''}}
+{{Election box candidate with party link|party=Conservative Party (UK)|candidate=Rob Bateman|votes=327|percentage=26.3|change=-5.6}}
+{{Election box candidate with party link|party=Labour Party (UK)|candidate=Martin Sadler|votes=213|percentage=17.1|change=-10.5}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Sue Rogers|votes=156|percentage=12.5|change=''N/A''}}
+{{Election box candidate with party link|party=Restore Britain|candidate=Karen Pickering|votes=55|percentage=4.4|change=''N/A''}}
+{{Election box candidate with party link|party=Green Party of England and Wales|candidate=Matthew Frith|votes=23|percentage=1.8|change=-11.1}}
+{{Election box majority|votes=144|percentage=11.5|change=''N/A''}}
+{{Election box turnout|votes=1245|percentage=29.2|change=-4.7}}
+{{Election box gain with party link|winner=Reform UK|loser=Labour Party (UK)|swing=}}
  {{Election box end}}
+
 == References ==
 {{notelist}}
 {{Reflist}}

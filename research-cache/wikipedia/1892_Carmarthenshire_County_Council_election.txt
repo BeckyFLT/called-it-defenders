@@ -555,8 +555,8 @@ Some sources state that Lloyd stood as a Unionist candidate at this election.
 }}
 {{Election box end}}
 
-===Llanelly Division.1===
-{{Election box begin | title = Llanelly Division.1 1892 }}
+===Llanelly Division 1===
+{{Election box begin | title = Llanelly Division 1 1892 }}
 {{Election box winning candidate with party link
    |party =  Independent (politician)
    |candidate = W.J. Wilson*
@@ -598,7 +598,7 @@ Some sources state that Lloyd stood as a Unionist candidate at this election.
 {{Election box end}}
 
 ===Llanelly Division 3===
-{{Election box begin | title = Llanelly Division.3 1892 }}
+{{Election box begin | title = Llanelly Division 3 1892 }}
 {{Election box winning candidate with party link
    |party =  Conservative Party (UK)
    |candidate = Ernest Trubshaw

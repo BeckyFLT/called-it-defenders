@@ -2,79 +2,66 @@
 {{Use dmy dates|date=March 2022}}
 {{Use British English|date=March 2022}}
 {{Infobox election
-  |election_name      = 2022 Oldham Council election
-  |type               = parliamentary
-  |ongoing            = no
-  |previous_election  = 2021 Oldham Metropolitan Borough Council election
-  |previous_year      = 2021
-  |next_election      = 2023 Oldham Metropolitan Borough Council election
-  |next_year          = 2023
-  |seats_for_election = 20 of 60 seats on [[Oldham Metropolitan Borough Council]]
-  |majority_seats     = 31
-  |election_date      = 5 May 2022
-  |turnout            =
-
-<!--           Labour              -->
-  |leader1            = [[Arooj Shah]]
-  |party1             = Labour Party (UK)
-  |last_election1     = 40 seats, 39.5%
-  |seats1             = 35 seats
-  |seat_change1       = {{decrease}} 5 seats
-  |popular_vote1      = 
-  |percentage1        = 
-  |swing1             =
-
-<!--          Conservatives        -->
-  |leader2            = Graham Sheldon
-  |party2             = Conservative Party (UK)
-  |last_election2     = 8 seats, 23.9%
-  |seats2             = 9 seats
-  |seat_change2       = {{increase}} 1 seat
-  |popular_vote2      = 
-  |percentage2        = 
-  |swing2             =
-
-<!--         Lib Dems          -->
-  |leader3            = Howard Sykes
-  |party3             = Liberal Democrats (UK)
-  |last_election3     = 8 seats, 11.0%
-  |seats3             = 9 seats
-  |seat_change3       = {{increase}} 1 seat
-  |popular_vote3      = 
-  |percentage3        = 
-  |swing3             =
-
-<!--         FIP          -->
-  |leader4            = 
-  |party4             = [[Independent politician|Failsworth Independent Party]]
-  |last_election4     = 
-  |seats4             = 5 seats
-  |seat_change4       = 
-  |popular_vote4      = 
-  |percentage4        = 
-  |swing4             =
-
-<!--         Independent          -->
-  |leader5            = 
-  |party5             = Independent politician
-  |last_election5     = 
-  |seats5             = 2 seats
-  |seat_change5       = 
-  |popular_vote5      = 
-  |percentage5        = 
-  |swing5             =
-
-<!-- Map -->
-  |map_image          = File:Oldham UK local election 2022 map.svg
-  |map_size           = 
-  |map_caption        = Map of the results, including the by-election in Medlock Vale
-
-  |title              = council control
-  |posttitle          = Subsequent council control
-  |before_election    = 
-  |before_party       = Labour Party (UK)
-  |after_election     = 
-  |after_party        = Labour Party (UK)
+| election_name = 2022 Oldham Council election
+| type = parliamentary
+| ongoing = no
+| previous_election = 2021 Oldham Metropolitan Borough Council election
+| previous_year = 2021
+| next_election = 2023 Oldham Metropolitan Borough Council election
+| next_year = 2023
+| seats_for_election = 20 of 60 seats on [[Oldham Metropolitan Borough Council]]
+| majority_seats = 31
+| election_date = 5 May 2022
+| turnout = <!--           Labour              -->
+| leader1 = [[Arooj Shah]]
+| party1 = Labour Party (UK)
+| last_election1 = 40 seats, 39.5%
+| seats1 = 35 seats
+| seat_change1 = {{decrease}} 5 seats
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = <!--          Conservatives        -->
+| leader2 = Graham Sheldon
+| party2 = Conservative Party (UK)
+| last_election2 = 8 seats, 23.9%
+| seats2 = 9 seats
+| seat_change2 = {{increase}} 1 seat
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = <!--         Lib Dems          -->
+| leader3 = Howard Sykes
+| party3 = Liberal Democrats (UK)
+| last_election3 = 8 seats, 11.0%
+| seats3 = 9 seats
+| seat_change3 = {{increase}} 1 seat
+| popular_vote3 = 
+| percentage3 = 
+| swing3 = <!--         FIP          -->
+| leader4 = 
+| party4 = [[Failsworth Independent Party]]
+| last_election4 = 
+| seats4 = 5 seats
+| seat_change4 = 
+| popular_vote4 = 
+| percentage4 = 
+| swing4 = <!--         Independent          -->
+| leader5 = 
+| party5 = Independent politician
+| last_election5 = 
+| seats5 = 2 seats
+| seat_change5 = 
+| popular_vote5 = 
+| percentage5 = 
+| swing5 = <!-- Map -->
+| map_image = File:Oldham UK local election 2022 map.svg
+| map_size = 
+| map_caption = Map of the results, including the by-election in Medlock Vale
+| title = council control
+| posttitle = Subsequent council control
+| before_election = 
+| before_party = Labour Party (UK)
+| after_election = 
+| after_party = Labour Party (UK)
 }}
 
 The '''2022 Oldham Metropolitan Borough Council election''' took place on 5 May 2022. One third—20 out of 60—of councillors on [[Oldham Council]] was elected. The election took place alongside [[2022 United Kingdom local elections|other local elections across the United Kingdom]].
@@ -142,7 +129,7 @@ All [[Elections in the United Kingdom#Registration procedure|registered electors
   |plus/minus    = +2.2
 }}
 {{Election summary partial council net|
-  |party         = Failsworth Independent Party
+  |party         = [[Failsworth Independent Party]]
   |seats         = 2
   |net           = {{increase}} 2
   |seats %       = 9.5

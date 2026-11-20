@@ -1752,10 +1752,38 @@ The by-election was caused by the resignation of Labour councillor Jonny Neal on
 ====Hutton====
 {{Election box begin|title=Hutton by-election: 10 December 2026<ref>https://whocanivotefor.co.uk/elections/local.redcar-and-cleveland.hutton.by.2026-12-10/hutton/</ref>}}
 {{Election box candidate with party link
+  |party      = Conservative Party (UK)
+  |candidate  = Nick Fardon
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
   |party      = Reform UK
   |candidate  = Shankar Katekhaye
   |votes      =
   |percentage = 
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Independent (politician)
+  |candidate  = Robin King
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Restore Britain
+  |candidate  = Kate Mann
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Labour Party (UK)
+  |candidate  = Alison Suthers
+  |votes      =
+  |percentage =
   |change     =
 }}
 {{Election box candidate with party link

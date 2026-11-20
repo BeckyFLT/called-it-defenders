@@ -1333,61 +1333,61 @@ Incumbents are marked with an asterisk (*).
 
 ===Croft Baker by-election===
 {{Election box begin|title=Croft Baker by-election: 12 November 2026 <ref>https://www.nelincs.gov.uk/assets/uploads/2026/10/Statement-of-Persons-Nominated-Notice-of-Poll-and-Polling-Locations.pdf/</ref>}}
-{{Election box candidate with party link
- |party       = Restore Britain
- |candidate   = Matthew Branson
- |votes       =
- |percentage  =
- |change      =
-}}
-{{Election box candidate with party link
- |party       = Green Party of England and Wales
- |candidate   = Leon Brown
- |votes       =
- |percentage  =
- |change      =
-}}
-{{Election box candidate with party link
- |party       = Independent
- |candidate   = George Georgiou
- |votes       =
- |percentage  =
- |change      =
-}}
-{{Election box candidate with party link
+{{Election box winning candidate with party link
  |party       = Reform UK
  |candidate   = Melissa Grice
- |votes       =
- |percentage  =
- |change      =
-}}
-{{Election box candidate with party link
- |party       = Conservative Party (UK)
- |candidate   = Stephen Harness
- |votes       =
- |percentage  =
- |change      =
+ |votes       = 797
+ |percentage  = 41.9
+ |change      = -9.5
 }}
 {{Election box candidate with party link
  |party       = Labour Party (UK)
  |candidate   = Janet Mager
- |votes       =
- |percentage  =
- |change      =
+ |votes       = 690
+ |percentage  = 36.3
+ |change      = +16.4
+}}
+{{Election box candidate with party link
+ |party       = Restore Britain
+ |candidate   = Matthew Branson
+ |votes       = 150
+ |percentage  = 7.9
+ |change      = ''N/A''
+}}
+{{Election box candidate with party link
+ |party       = Conservative Party (UK)
+ |candidate   = Stephen Harness
+ |votes       = 139
+ |percentage  = 7.3
+ |change      = -0.9
+}}
+{{Election box candidate with party link
+ |party       = Green Party of England and Wales
+ |candidate   = Leon Brown
+ |votes       = 91 
+ |percentage  = 4.8
+ |change      = -9.0
+}}
+{{Election box candidate with party link
+ |party       = Independent
+ |candidate   = George Georgiou
+ |votes       = 35
+ |percentage  = 1.8
+ |change      = -1.1
 }}
 {{Election box majority
- |votes       =
- |percentage  =
- |change      =
+ |votes       = 107
+ |percentage  = 5.6
+ |change      = -25.9
 }}
 {{Election box turnout
- |votes       =
- |percentage  =
- |change      =
+ |votes       = 1902
+ |percentage  = 22.8
+ |change      = -12.7
 }}
-{{Election box hold with party link
- |winner      =
- |loser       =
+{{Election box gain with party link
+ |winner      = Reform UK
+ |loser       = Labour Party (UK)
  |swing       =
 }}
 {{Election box end}}
