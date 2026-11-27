@@ -245,7 +245,7 @@ Brigstocke, the member for many years, was defeated.
 {{Election box end}}
 
 ===Carmarthen Western Ward (Upper Division)===
-{{Election box begin | title = Carmarthen Eastern Ward (Lower Division) 1910}}
+{{Election box begin | title = Carmarthen Western Ward (Upper Division) 1910}}
 {{Election box candidate with party link
    |party =  Liberal Party (UK)
    |candidate = '''H.F. Blagdon-Richards*'''
@@ -952,7 +952,7 @@ Brigstocke, the member for many years, was defeated.
 ===Pembrey North===
 {{Election box begin | title = Pembrey North 1910 }}
 {{Election box candidate with party link
-   |party =  
+   |party = Liberal Party (UK) 
    |candidate = Thomas Evans Davies
    |votes = 301
    |percentage = 

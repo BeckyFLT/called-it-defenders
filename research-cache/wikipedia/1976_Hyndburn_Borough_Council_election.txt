@@ -80,7 +80,7 @@ The '''1976 Hyndburn Borough Council election''' for the [[Hyndburn Borough Coun
 ===By ward===
 ... * denotes sitting councillor defeated
 
-{{Election box begin | title=Accrington West (2 seats - electorate 2518)}}
+{{Election box begin | title=Accrington West (2 seats - electorate 2,518)}}
 {{Election box candidate with party link
   |party      = Labour Party (UK)
   |candidate  = '''Phyllis Hargreaves'''
@@ -142,7 +142,7 @@ The '''1976 Hyndburn Borough Council election''' for the [[Hyndburn Borough Coun
 }}
 {{Election box end}}
 
-{{Election box begin | title=Accrington Central (1 seat- electorate 1454)}}
+{{Election box begin | title=Accrington Central (1 seat - electorate 1,454)}}
 {{Election box candidate with party link
   |party      = Labour Party (UK)
   |candidate  = '''Wallace Haines'''
@@ -180,7 +180,7 @@ The '''1976 Hyndburn Borough Council election''' for the [[Hyndburn Borough Coun
 }}
 {{Election box end}}
 
-{{Election box begin | title=Accrington North (4 seats - electorate 5426)}}
+{{Election box begin | title=Accrington North (4 seats - electorate 5,426)}}
 {{Election box candidate with party link
   |party      = Conservative Party (UK)
   |candidate  = '''Sarah Josephine Pratt'''
@@ -281,7 +281,7 @@ The '''1976 Hyndburn Borough Council election''' for the [[Hyndburn Borough Coun
 }}
 {{Election box end}}
 
-{{Election box begin | title=Accrington Peel Park (2 seats - electorate 2907)}}
+{{Election box begin | title=Accrington Peel Park (2 seats - electorate 2,907)}}
 {{Election box candidate with party link
   |party      = Conservative Party (UK)
   |candidate  = '''Alice Owens'''
@@ -356,7 +356,7 @@ The '''1976 Hyndburn Borough Council election''' for the [[Hyndburn Borough Coun
 }}
 {{Election box end}}
 
-{{Election box begin | title=Accrington East (2 seats electorate 2068)}}
+{{Election box begin | title=Accrington East (2 seats electorate 2,068)}}
 {{Election box candidate with party link
   |party      = Conservative Party (UK)
   |candidate  = '''William Parkinson'''

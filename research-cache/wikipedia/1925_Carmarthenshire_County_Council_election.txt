@@ -189,7 +189,7 @@ Conservatives and Liberals increasingly stood as Independents in those contests 
 
 The aldermen who retired at the election were
 
-==Ward results==
+==Division results==
 
 ===Abergwili===
 {{Election box begin | title = Abergwili 1925}}
@@ -322,7 +322,7 @@ The aldermen who retired at the election were
 {{Election box end}}
 
 ===Carmarthen Western Ward (Upper Division)===
-{{Election box begin | title = Carmarthen Eastern Ward (Lower Division) 1925}}
+{{Election box begin | title = Carmarthen Western Ward (Upper Division) 1925}}
 {{Election box candidate with party link
    |party =  Liberal Party (UK)
    |candidate = '''William Price Williams*'''

@@ -4,9 +4,9 @@
 [[File:2000 Hyndburn Borough Council Election Map.png|thumb|2000 local election results in Hyndburn. Blue is for wards won by the Conservatives. Red is for wards won by Labour. Grey is for wards that were not contested at this election.]]
 {{main|Hyndburn Borough Council elections}}
 
-Elections to [[Hyndburn]] Borough Council were held on 4 May 2000.  One third of the council was up for election and the [[Conservative Party (UK)|Conservative]] party gained overall control of the council from [[no overall control]].
+Elections to [[Hyndburn]] Borough Council were held on 4 May 2000.  One third of the council was up for election and the [[Conservative Party (UK)|Conservative]] Party gained overall control of the council from [[no overall control]].
 
-After the election, the composition of the council was
+After the election, the composition of the council was:
 *[[Conservative Party (UK)|Conservative]] 31
 *[[Labour Party (UK)|Labour]] 15
 *[[Independent (politician)|Independent]] 1
@@ -73,7 +73,7 @@ After the election, the composition of the council was
 }}
 {{Election box turnout|
   |votes      = 748
-  |percentage = 26.6%
+  |percentage = 26.6
   |change     = 
 }}
 {{Election box gain with party link|
@@ -87,7 +87,7 @@ After the election, the composition of the council was
 {{Election box candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Jim Dickenson
-  |votes      = 1008
+  |votes      = 1,008
   |percentage = 
   |change     = 
 }}
@@ -104,7 +104,7 @@ After the election, the composition of the council was
  |change      =
 }}
 {{Election box turnout|
-  |votes      = 1284
+  |votes      = 1,284
   |percentage = 32.5
   |change     = 
 }}
@@ -135,7 +135,7 @@ After the election, the composition of the council was
  |change      =
 }}
 {{Election box turnout|
-  |votes      = 1290
+  |votes      = 1,290
   |percentage = 32.5
   |change     = 
 }}
@@ -167,7 +167,7 @@ After the election, the composition of the council was
  |change      =
 }}
 {{Election box turnout|
-  |votes      = 1331
+  |votes      = 1,331
   |percentage = 32.5
   |change     = 
 }}
@@ -199,7 +199,7 @@ After the election, the composition of the council was
  |change      =
 }}
 {{Election box turnout|
-  |votes      = 1514
+  |votes      = 1,514
   |percentage = 30.8
   |change     = 
 }}
@@ -262,7 +262,7 @@ After the election, the composition of the council was
  |change      =
 }}
 {{Election box turnout|
-  |votes      = 1032
+  |votes      = 1,032
   |percentage = 31.4
   |change     = 
 }}
@@ -312,7 +312,7 @@ After the election, the composition of the council was
  |change      =
 }}
 {{Election box turnout|
-  |votes      = 1184
+  |votes      = 1,184
   |percentage = 34.1
   |change     = 
 }}
@@ -374,7 +374,7 @@ After the election, the composition of the council was
  |change      =
 }}
 {{Election box turnout|
-  |votes      =1477
+  |votes      =1,477
   |percentage = 41.2
   |change     = 
 }}
@@ -410,7 +410,7 @@ After the election, the composition of the council was
  |change      =
 }}
 {{Election box turnout|
-  |votes      = 1076
+  |votes      = 1,076
   |percentage = 30.4
   |change     = 
 }}

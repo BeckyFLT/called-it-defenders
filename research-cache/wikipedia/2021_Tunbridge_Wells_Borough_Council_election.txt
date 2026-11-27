@@ -1,39 +1,7 @@
 {{short description|Council election}}
 {{Use dmy dates|date=April 2022}}
-{{Infobox election
-| election_name = 2021 Tunbridge Wells Borough Council election
-| country = Kent
-| type = parliamentary
-| previous_election = 2019 Tunbridge Wells Borough Council election
-| previous_year = 2019
-| election_date = {{Start date|2021|5|6|df=y}}
-| next_election = 2022 Tunbridge Wells Borough Council election
-| next_year = 2022
-| seats_for_election = 19 out of 48 seats to [[Tunbridge Wells Borough Council]]
-| majority_seats = 25
-| seats1 = 9
-| seats_after1 = '''24'''
-| party1 = Conservative Party (UK)
-| popular_vote1 = 13,105
-| percentage1 = 36.9%
-| seats2 = 7
-| seats_after2 = '''13'''
-| party2 = Liberal Democrats (UK)
-| popular_vote2 = 9,524
-| percentage2 = 26.8%
-| seats3 = 1
-| seats_after3 = '''6'''
-| party3 = Tunbridge Wells Alliance
-| popular_vote3 = 4,540
-| percentage3 = 12.8%
-| seats4 = 2
-| seats_after4 = '''5'''
-| party4 = Labour Party (UK)
-| popular_vote4 = 5,955
-| percentage4 = 16.8%
-}}
 [[File:Tunbridge Wells UK local election 2021 map.svg|thumb|300px|Map showing the results of the 2021 Tunbridge Wells Borough Council election]]
-The '''2021 Tunbridge Wells Borough Council election''' took place on [[2021 United Kingdom local elections|6 May 2021]] to elect one third of [[Tunbridge Wells Borough Council]] in England.<ref>{{cite web |title=Declaration of Result of Poll |url=https://tunbridgewells.gov.uk/__data/assets/pdf_file/0007/390832/DeclarationofResults-Borough.pdf |website=Tunbridge Wells Borough Council |access-date=20 August 2021 |archive-url=https://web.archive.org/web/20210626121419/https://tunbridgewells.gov.uk/__data/assets/pdf_file/0007/390832/DeclarationofResults-Borough.pdf |archive-date=26 June 2021}}</ref>
+The '''2021 Tunbridge Wells Borough Council election''' took place on [[2021 United Kingdom local elections|6 May 2021]] to elect one third of [[Tunbridge Wells Borough Council]] in England.<ref name="Tunbridge Wells Borough Council"<ref>{{cite web |title=Declaration of Result of Poll |url=https://tunbridgewells.gov.uk/__data/assets/pdf_file/0007/390832/DeclarationofResults-Borough.pdf |website=tunbridgewells.gov.uk |access-date=20 August 2021}}</ref>
 
 ==Results summary==
 
@@ -1074,9 +1042,7 @@ The '''2021 Tunbridge Wells Borough Council election''' took place on [[2021 Uni
    |loser      = Conservative Party (UK)
    |swing      = {{increase}}8.0
 }}
-{{Election box end}}
-
-The Speldhurst and Bidborough by-election was triggered by the death of Conservative councillor Julian Stanyer.<ref>{{cite news |title=Borough Council Defeat for Conservatives in Bidborough ward By-election |url=https://southborough-news.com/2021/11/26/defeat-for-conservatives-in-bidborough-council-by-election/ |work=Southborough News |date=26 November 2021 |access-date=2 August 2026}}</ref>
+ {{Election box end}}
 
 ==References==
 {{reflist}}

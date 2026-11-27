@@ -166,7 +166,7 @@
 
 }} 
 
-An '''election''' to the '''Carmarthenshire County Council''' was held in March 1928.<ref name="CJ 9-3-28 CarmsResults">{{cite news|title= County Council Elections.|newspaper=Carmarthen Journal|date=9 March 1928}}</ref> It was preceded by the [[1925 Carmarthenshire County Council election|1925 election]] and followed by the [[1931 Carmarthenshire County Council election|1931 election]].
+An election to the '''Carmarthenshire County Council''' was held in March 1928.<ref name="CJ 9-3-28 CarmsResults">{{cite news|title= County Council Elections.|newspaper=Carmarthen Journal|date=9 March 1928}}</ref> It was preceded by the [[1925 Carmarthenshire County Council election|1925 election]] and followed by the [[1931 Carmarthenshire County Council election|1931 election]].
 
 {{TOC right}}
 
@@ -186,9 +186,9 @@ Only 18 of the 53 divisions were contested, the same number as in 1925.<ref name
 
 Most of the contested elections were in the eastern part of the county. Elsewhere, there were some contests where Independent candidates faced each other. Two such contests at [[Llanybydder]] and [[Rhydcymerau]] saw two Independents who were also brothers lose their seats.<ref name="CJ 9-3-28 CarmsResults" />
 
-In the Llanelli area there were a number of closely fought contests between Independents and Labour candidates. In Llanelli Borough, Labor held their only seat but Indepdents held off challenges in the other wards. These included Ward 4, where W.T. Morris held his seat against Tom Charles by 46 votes, having lost his borough council seat to the same opponent two years previously. The Llanelly Star considered this to be a 'great personal victory' for Morris.<ref name="LS 10-3-28">{{cite news |title=County Council Elections. Results of Tuesday’s Pollings. |url=https://www.britishnewspaperarchive.co.uk/viewer/BL/0004711/19280310/002/0002?browse=False |access-date=15 October 2024 |newspaper=Llanelly Star |date=10 March 1928 |page=6}}</ref>
+In the Llanelli area there were a number of closely fought contests between Independents and Labour candidates. In Llanelli Borough, Labour held their only seat but Independents held off challenges in the other wards. These included Ward 4, where W.T. Morris held his seat against Tom Charles by 46 votes, having lost his borough council seat to the same opponent two years previously. The Llanelly Star considered this to be a 'great personal victory' for Morris.<ref name="LS 10-3-28">{{cite news |title=County Council Elections. Results of Tuesday’s Pollings. |url=https://www.britishnewspaperarchive.co.uk/viewer/BL/0004711/19280310/002/0002?browse=False |access-date=15 October 2024 |newspaper=Llanelly Star |date=10 March 1928 |page=6}}</ref>
 
-==Ward results==
+==Division results==
 
 ===Abergwili===
 {{Election box begin | title = Abergwili 1928}}
@@ -296,7 +296,7 @@ In the Llanelli area there were a number of closely fought contests between Inde
 {{Election box end}}
 
 ===Carmarthen Western Ward (Upper Division)===
-{{Election box begin | title = Carmarthen Eastern Ward (Lower Division) 1928}}
+{{Election box begin | title = Carmarthen Western Ward (Upper Division) 1928}}
 {{Election box candidate with party link
    |party =  Independent (politician)
    |candidate = '''William Price Williams*'''

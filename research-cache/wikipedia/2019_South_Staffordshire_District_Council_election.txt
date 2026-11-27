@@ -251,8 +251,8 @@ The '''2019 [[South Staffordshire]] [[District council (England)|District Counci
 {{Election box winning candidate with party link
    |party      = Conservative Party (UK)
    |candidate  = Wendy Sutton
-   |votes      = 901
-   |percentage = 55.5
+   |votes      = 910
+   |percentage = 56.0
    |change     = 
 }}
  {{Election box candidate with party link
@@ -315,7 +315,7 @@ The '''2019 [[South Staffordshire]] [[District council (England)|District Counci
 }}
  {{Election box winning candidate with party link
    |party      = Labour Party (UK)
-   |candidate  = Mike Boyle
+   |candidate  = Thomas Boyle
    |votes      = 344
    |percentage = 40.5
    |change     = 
@@ -698,7 +698,7 @@ The '''2019 [[South Staffordshire]] [[District council (England)|District Counci
 }}
  {{Election box candidate with party link
    |party      = Labour Party (UK)
-   |candidate  = Ken Bullock
+   |candidate  = George Bullock
    |votes      = 289
    |percentage = 22.7
    |change     = 
@@ -746,7 +746,7 @@ The '''2019 [[South Staffordshire]] [[District council (England)|District Counci
 {{Election box begin | title=Himley and Swindon}}
 {{Election box winning candidate with party link
    |party      = Conservative Party (UK)
-   |candidate  = Roger Lees
+   |candidate  = Stephen Lee
    |votes      = 350
    |percentage = 58.3
    |change     = 
@@ -794,7 +794,7 @@ The '''2019 [[South Staffordshire]] [[District council (England)|District Counci
 }}
  {{Election box candidate with party link
    |party      = Labour Party (UK)
-   |candidate  = Jeff Ashley
+   |candidate  = Leslie Ashley
    |votes      = 331
    |percentage = 30.6
    |change     = 
@@ -910,19 +910,6 @@ The '''2019 [[South Staffordshire]] [[District council (England)|District Counci
 }}
  {{Election box end}}
 
-===Penkridge North East and Acton Trussell===
-
-{{Election box begin | title=Penkridge North East and Acton Trussell}}
-{{Election box unopposed candidate with party link
-   |party      = Conservative Party (UK)
-   |candidate  = Len Bates
-}}
-{{Election box unopposed candidate with party link
-   |party      = Conservative Party (UK)
-   |candidate  = Isabel Ford
-}}
- {{Election box end}}
-
 ===Penkridge South East===
 
 {{Election box begin | title=Penkridge South East}}
@@ -1002,15 +989,6 @@ The '''2019 [[South Staffordshire]] [[District council (England)|District Counci
    |winner     = Conservative Party (UK)
    |loser      = 
    |swing      = 
-}}
- {{Election box end}}
-
-===Perton Dippons===
-
-{{Election box begin | title=Perton Dippons}}
-{{Election box unopposed candidate with party link
-   |party      = Conservative Party (UK)
-   |candidate  = Philip Davis
 }}
  {{Election box end}}
 
@@ -1112,15 +1090,6 @@ The '''2019 [[South Staffordshire]] [[District council (England)|District Counci
    |winner     = Conservative Party (UK)
    |loser      = 
    |swing      = 
-}}
- {{Election box end}}
-
-===Trysull and Seisdon===
-
-{{Election box begin | title=Trysull and Seisdon}}
-{{Election box unopposed candidate with party link
-   |party      = Conservative Party (UK)
-   |candidate  = Victoria Wilson
 }}
  {{Election box end}}
 
@@ -1263,205 +1232,6 @@ The '''2019 [[South Staffordshire]] [[District council (England)|District Counci
    |winner     = Conservative Party (UK)
    |loser      = 
    |swing      = 
-}}
- {{Election box end}}
-
-===Wombourne South West===
-
-The original poll in this ward, scheduled for 2 May 2019, was cancelled and rescheduled following the death of a candidate; the rescheduled election was held on 6 June 2019.<ref>{{cite web |title=Wombourne South West ward (postponed) |url=https://whocanivotefor.co.uk/elections/local.south-staffordshire.wombourne-south-west.2019-05-02/ |website=WhoCanIVoteFor |publisher=Democracy Club |access-date=28 September 2026}}</ref>
-
-{{Election box begin | title=Wombourne South West: 6 June 2019<ref>{{cite web |title=Wombourne South West ward |url=https://whocanivotefor.co.uk/elections/local.south-staffordshire.wombourne-south-west.2019-06-06/ |website=WhoCanIVoteFor |publisher=Democracy Club |access-date=28 September 2026}}</ref>}}
-{{Election box winning candidate with party link
-   |party      = Conservative Party (UK)
-   |candidate  = Mike Davies
-   |votes      = 359
-   |percentage = 38.1
-   |change     =
-}}
- {{Election box winning candidate with party link
-   |party      = Conservative Party (UK)
-   |candidate  = Vince Merrick
-   |votes      = 325
-   |percentage = 34.5
-   |change     =
-}}
- {{Election box candidate with party link
-   |party      = Green Party of England and Wales
-   |candidate  = Claire McIlvenna
-   |votes      = 90
-   |percentage = 9.5
-   |change     =
-}}
- {{Election box candidate with party link
-   |party      = Liberal Democrats (UK)
-   |candidate  = Pete Stones
-   |votes      = 79
-   |percentage = 8.4
-   |change     =
-}}
- {{Election box candidate with party link
-   |party      = Labour Party (UK)
-   |candidate  = Adam Freeman
-   |votes      = 47
-   |percentage = 5.0
-   |change     =
-}}
- {{Election box candidate with party link
-   |party      = Labour Party (UK)
-   |candidate  = Michael Vaughan
-   |votes      = 43
-   |percentage = 4.6
-   |change     =
-}}
-{{Election box turnout
-   |votes      = 955
-   |percentage = 18.0
-   |change     =
- }}
-{{Election box hold with party link
-   |winner     = Conservative Party (UK)
-   |loser      =
-   |swing      =
-}}
-{{Election box hold with party link
-   |winner     = Conservative Party (UK)
-   |loser      =
-   |swing      =
-}}
- {{Election box end}}
-
-==Changes 2019–2023==
-
-* Dave Lockley (Cheslyn Hay South), elected as a Conservative in 2019, left the party during the term and stood as an independent candidate at the 2023 election.<ref>{{cite web |title=Cheslyn Hay South ward |url=https://whocanivotefor.co.uk/elections/local.south-staffordshire.cheslyn-hay-south.2019-05-02/ |website=WhoCanIVoteFor |publisher=Democracy Club |access-date=28 September 2026}}</ref><ref>{{cite web |title=Cheslyn Hay Village ward |url=https://whocanivotefor.co.uk/elections/local.south-staffordshire.cheslyn-hay-village.2023-05-04/ |website=WhoCanIVoteFor |publisher=Democracy Club |access-date=28 September 2026}}</ref>
-
-===By-elections===
-
-====Kinver====
-
-A by-election was held on 28 October 2021 to fill a casual vacancy in the ward.
-
-{{Election box begin | title=Kinver: 28 October 2021<ref>{{cite web |title=Kinver ward by-election |url=https://whocanivotefor.co.uk/elections/local.south-staffordshire.kinver.by.2021-10-28/ |website=WhoCanIVoteFor |publisher=Democracy Club |access-date=28 September 2026}}</ref>}}
-{{Election box winning candidate with party link
-   |party      = Conservative Party (UK)
-   |candidate  = Geoff Sisley
-   |votes      = 865
-   |percentage = 74.1
-   |change     =
-}}
-{{Election box candidate with party link
-   |party      = Labour Party (UK)
-   |candidate  = Michael Vaughan
-   |votes      = 154
-   |percentage = 13.2
-   |change     =
-}}
-{{Election box candidate with party link
-   |party      = Green Party of England and Wales
-   |candidate  = Bernadette McGourty
-   |votes      = 149
-   |percentage = 12.8
-   |change     =
-}}
-{{Election box majority
-   |votes      = 711
-   |percentage = 60.9
-   |change     =
- }}
-{{Election box turnout
-   |votes      = 1,173
-   |percentage = 20.0
-   |change     =
- }}
-{{Election box hold with party link
-   |winner     = Conservative Party (UK)
-   |loser      =
-   |swing      =
-}}
- {{Election box end}}
-
-====Penkridge North East and Acton Trussell====
-
-A by-election was held on 21 July 2022 to fill a casual vacancy in the ward.
-
-{{Election box begin | title=Penkridge North East and Acton Trussell: 21 July 2022<ref>{{cite web |title=PNE and AT Declaration of results 2022 |url=https://www.sstaffs.gov.uk/sites/default/files/2024-03/pen%20district%20results.docx |website=www.sstaffs.gov.uk |publisher=South Staffordshire Council |access-date=28 September 2026}}</ref>}}
-{{Election box winning candidate with party link
-   |party      = Conservative Party (UK)
-   |candidate  = Andrew Adams
-   |votes      = 388
-   |percentage = 47.8
-   |change     =
-}}
-{{Election box candidate with party link
-   |party      = Liberal Democrats (UK)
-   |candidate  = Samuel Harper-Wallis
-   |votes      = 378
-   |percentage = 46.6
-   |change     =
-}}
-{{Election box candidate with party link
-   |party      = Labour Party (UK)
-   |candidate  = Norman Smallwood
-   |votes      = 45
-   |percentage = 5.5
-   |change     =
-}}
-{{Election box majority
-   |votes      = 10
-   |percentage = 1.2
-   |change     =
- }}
-{{Election box turnout
-   |votes      = 814
-   |percentage = 27.4
-   |change     =
- }}
-{{Election box hold with party link
-   |winner     = Conservative Party (UK)
-   |loser      =
-   |swing      =
-}}
- {{Election box end}}
-
-====Wombourne South East====
-
-A by-election was held on 28 October 2021 to fill a casual vacancy in the ward.
-
-{{Election box begin | title=Wombourne South East: 28 October 2021<ref>{{cite web |title=Wombourne South East ward by-election |url=https://whocanivotefor.co.uk/elections/local.south-staffordshire.wombourne-south-east.by.2021-10-28/ |website=WhoCanIVoteFor |publisher=Democracy Club |access-date=28 September 2026}}</ref>}}
-{{Election box winning candidate with party link
-   |party      = Conservative Party (UK)
-   |candidate  = Mark Evans
-   |votes      = 370
-   |percentage = 50.3
-   |change     =
-}}
-{{Election box candidate with party link
-   |party      = Green Party of England and Wales
-   |candidate  = Claire McIlvenna
-   |votes      = 323
-   |percentage = 43.9
-   |change     =
-}}
-{{Election box candidate with party link
-   |party      = Labour Party (UK)
-   |candidate  = Denis Beaumont
-   |votes      = 42
-   |percentage = 5.7
-   |change     =
-}}
-{{Election box majority
-   |votes      = 47
-   |percentage = 6.4
-   |change     =
- }}
-{{Election box turnout
-   |votes      = 738
-   |percentage = 23.0
-   |change     =
- }}
-{{Election box hold with party link
-   |winner     = Conservative Party (UK)
-   |loser      =
-   |swing      =
 }}
  {{Election box end}}
 

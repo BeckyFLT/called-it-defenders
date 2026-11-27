@@ -2,45 +2,8 @@
 {{more citations needed|date=November 2021}}
 {{Use British English|date=November 2021}}
 {{Use dmy dates|date=November 2021}}
-{{Infobox election
-| election_name = 2019 Tunbridge Wells Borough Council election
-| country = Kent
-| type = parliamentary
-| previous_election = 2018 Tunbridge Wells Borough Council election
-| previous_year = 2018
-| election_date = {{Start date|2019|5|2|df=y}}
-| next_election = 2021 Tunbridge Wells Borough Council election
-| next_year = 2021
-| seats_for_election = 16 out of 48 seats to [[Tunbridge Wells Borough Council]]
-| majority_seats = 25
-| seats1 = 5
-| seats_after1 = '''28'''
-| party1 = Conservative Party (UK)
-| popular_vote1 = 7,582
-| percentage1 = 29.1%
-| seats2 = 5
-| seats_after2 = '''9'''
-| party2 = Liberal Democrats (UK)
-| popular_vote2 = 7,309
-| percentage2 = 28.1%
-| seats3 = 5
-| seats_after3 = '''6'''
-| party3 = Tunbridge Wells Alliance
-| popular_vote3 = 4,008
-| percentage3 = 15.4%
-| seats4 = 2
-| seats_after4 = '''4'''
-| party4 = Labour Party (UK)
-| popular_vote4 = 3,387
-| percentage4 = 13.0%
-| seats5 = 1
-| seats_after5 = '''1'''
-| party5 = Independent politician
-| popular_vote5 = 1,114
-| percentage5 = 4.3%
-}}
 [[File:Tunbridge Wells UK ward map 2019.svg|thumb|Map of the results]]
-The '''2019 Tunbridge Wells Borough Council election''' took place on 2 May 2019 to elect one third of [[Tunbridge Wells Borough Council]] in England.<ref name="Tunbridge Wells Borough Council">{{Cite web|url=https://democracy.tunbridgewells.gov.uk/meetings/mgElectionResults.aspx?ID=13&V=1&RPID=9783495 |title=Borough Election, May 2019 - Thursday, 2nd May, 2019 |access-date=3 May 2019 |work=Tunbridge Wells Borough Council}}</ref><ref name="BBC">{{Cite web|url=https://www.bbc.co.uk/news/topics/c7ry2pm3072t |title=Tunbridge Wells Borough Council |access-date=3 May 2019 |work=BBC}}</ref> The Conservatives retained control of the council, but with a reduced majority.
+The '''2019 Tunbridge Wells Borough Council election''' took place on 2 May 2019 to elect one third of [[Tunbridge Wells Borough Council]] in England.<ref name="Tunbridge Wells Borough Council">{{Cite web|url=https://democracy.tunbridgewells.gov.uk/meetings/mgElectionResults.aspx?ID=13&V=1&RPID=9783495 |title=Borough Election, May 2019 - Thursday, 2nd May, 2019 |access-date=3 March 2019 |work=Spelthorne}}</ref><ref name="BBC">{{Cite web|url=https://www.bbc.co.uk/news/topics/c7ry2pm3072t |title=Tunbridge Wells Borough Council |access-date=3 March 2019 |work=BBC}}</ref> The Conservatives retained control of the council, but with a reduced majority.
 
 ==Results summary==
 
@@ -144,8 +107,8 @@ The '''2019 Tunbridge Wells Borough Council election''' took place on 2 May 2019
 {{Election box end}}
 
 ==Ward results==
-===Benenden and Cranbrook===
-{{Election box begin |title=Benenden and Cranbrook}}
+===Benenden and Cranbook===
+{{Election box begin |title=Benenden and Cranbook}}
 {{Election box winning candidate with party link|
   |party      = Tunbridge Wells Alliance
   |candidate  = Nancy Warne

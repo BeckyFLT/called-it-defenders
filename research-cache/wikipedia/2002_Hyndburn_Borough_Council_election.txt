@@ -33,7 +33,7 @@
 | leaders_seat2 = St Andrew's
 }}
 {{Main|Hyndburn Borough Council elections}}
-Elections to [[Hyndburn]] Borough Council were held on 2 May 2002. The whole council was up for election with boundary changes since the [[2000 Hyndburn Borough Council election|last election]] in 2000 reducing the number of seats by 12. The [[Labour Party (UK)|Labour]] party gained overall control of the council from the [[Conservative Party (UK)|Conservative]] party.
+Elections to [[Hyndburn]] Borough Council were held on 2 May 2002. The whole council was up for election with boundary changes since the [[2000 Hyndburn Borough Council election|last election]] in 2000 reducing the number of seats by 12. The [[Labour Party (UK)|Labour]] Party gained overall control of the council from the [[Conservative Party (UK)|Conservative]] Party.
 
 ==Election result==
 
@@ -61,12 +61,12 @@ Elections to [[Hyndburn]] Borough Council were held on 2 May 2002. The whole cou
   |plus/minus = 
 }}
 {{Election summary party|
-  |party      = Independent (politician)
+  |party      = Independent 
   |seats      = 0
   |gain       = 
   |loss       = 
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 0.8
   |votes      = 377
   |plus/minus = 
@@ -287,7 +287,7 @@ Boundary changes took place for the 2002 election. The number of councillors was
   |change     = 
 }}
 {{Election box candidate with party link|
-  |party      = Independent (politician)
+  |party      = Independent 
   |candidate  = John Cooper
   |votes      = 377
   |percentage = 

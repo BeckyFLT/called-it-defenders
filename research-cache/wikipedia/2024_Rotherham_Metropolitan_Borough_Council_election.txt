@@ -2004,60 +2004,60 @@ Chris Read was a sitting councillor for Wickersley North
 ===Anston & Woodsetts===
 
 {{Election box begin|title=Anston & Woodsetts by-election: 19 November 2026<ref>https://whocanivotefor.co.uk/elections/local.rotherham.anston-woodsetts.by.2026-11-19/anston-woodsetts/</ref>}}
-{{Election box candidate with party link
-   |party       = Green Party of England and Wales
-   |candidate   = Annie Blench
-   |votes       =
-   |percentage  =
-   |change      =
+{{Election box winning candidate with party link
+   |party       = Conservative Party (UK)
+   |candidate   = Mike Hemingway
+   |votes       = 825
+   |percentage  = 26.2
+   |change      = -9.0
 }}
 {{Election box candidate with party link
    |party       = Reform UK
    |candidate   = Andy Damms
-   |votes       =
-   |percentage  =
-   |change      =
-}}
-{{Election box candidate with party link
-   |party       = Labour Party (UK)
-   |candidate   = Ashley Gregory
-   |votes       =
-   |percentage  =
-   |change      =
-}}
-{{Election box candidate with party link
-   |party       = Conservative Party (UK)
-   |candidate   = Mike Hemingway
-   |votes       =
-   |percentage  =
-   |change      =
+   |votes       = 780
+   |percentage  = 24.8
+   |change      = ''N/A''
 }}
 {{Election box candidate with party link
    |party       = Liberal Democrats (UK, 2025)
    |candidate   = Bev Thornley
-   |votes       =
-   |percentage  =
-   |change      =
+   |votes       = 660
+   |percentage  = 21.0
+   |change      = -11.6
+}}
+{{Election box candidate with party link
+   |party       = Labour Party (UK)
+   |candidate   = Ashley Gregory
+   |votes       = 578
+   |percentage  = 18.0
+   |change      = -1.4
 }}
 {{Election box candidate with party link
    |party       = Restore Britain
    |candidate   = Paul Vernon
-   |votes       =
-   |percentage  =
-   |change      =
+   |votes       = 239
+   |percentage  = 7.6
+   |change      = ''N/A''
 }}
+{{Election box candidate with party link
+   |party       = Green Party of England and Wales
+   |candidate   = Annie Blench
+   |votes       = 64
+   |percentage  = 2.0
+   |change      = ''N/A''
+}} 
 {{Election box majority
-   |votes       =
-   |percentage  =
-   |change      =
+   |votes       = 45
+   |percentage  = 1.4
+   |change      = ''N/A''
 }}
 {{Election box turnout
-   |votes       =
-   |percentage  =
-   |change      =
+   |votes       = 3146
+   |percentage  = 34.0
+   |change      = -1.9
 }}
 {{Election box hold with party link
-   |winner      =
+   |winner      = Conservative Party (UK)
    |loser       =
    |swing       =
 }}

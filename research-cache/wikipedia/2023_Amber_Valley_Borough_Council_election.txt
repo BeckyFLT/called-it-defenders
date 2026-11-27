@@ -985,6 +985,48 @@ The Kilburn, Denby, Holbrook & Horsley by-election was triggered by the resignat
   |percentage =
   |change     =
 }}
+{{Election box candidate with party link
+  |party      = Labour Party (UK)
+  |candidate  = Mary Dwyer
+  |votes      = 
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Green Party of England and Wales
+  |candidate  = Rachael Hatchett
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Liberal Democrats (UK, 2025)
+  |candidate  = Michael Heap
+  |votes      =
+  |percentage = 
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Derbyshire Community Party
+  |candidate  = Rob Marshall
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Restore Britain
+  |candidate  = Edward Oakenfull
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Reform UK
+  |candidate  = Juliette Stevens
+  |votes      =
+  |percentage =
+  |change     =
+}}
 {{Election box majority
   |votes      =
   |percentage =

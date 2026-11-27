@@ -13,7 +13,7 @@
 | seats_for_election = All 39 seats on [[Borough of Tunbridge Wells#Governance|Tunbridge Wells Borough Council]]
 | majority_seats = 20
 | opinion_polls = 
-| turnout = 37%
+| turnout =
 <!-- Party 1 -->
 | image1 = [[File:No image wide.svg|95x50px|Blank]]
 | leader1 = Ben Chapelard
@@ -64,12 +64,12 @@
 | seats4 = '''4'''
 | seats_after4 =
 | seat_change4 ={{decrease}} 3
-| popular_vote4 =7,323
-| percentage4 =8.7%
-| swing4 ={{decrease}} 9.4%
+| popular_vote4 =7,457
+| percentage4 =8.8%
+| swing4 ={{decrease}} 9.3%
 <!-- Party 5 -->| image5 = [[File:No image wide.svg|95x50px|Blank]]
 | leader5 = 
-| party5 = Independents for Tunbridge Wells
+| party5 = Independent politician
 | leader_since5 = 
 | leaders_seat5 = 
 | last_election5 = 1 seat, 2.4%
@@ -77,9 +77,9 @@
 | seats5 ='''1'''
 | seats_after5 =
 | seat_change5 ={{decrease}} 3
-| popular_vote5 =4,261
-| percentage5 =5.1%
-| swing5 ={{increase}} 2.7%
+| popular_vote5 =4,977
+| percentage5 =5.9%
+| swing5 ={{increase}} 3.5%
 | map_image = Tunbridge Wells UK ward map 2024.svg
 | map_size = 400px
 | map_alt = 
@@ -94,8 +94,6 @@
 }}
 
 The '''2024 Tunbridge Wells Borough Council election'''  took place on 2 May 2024 to elect members of [[Tunbridge Wells Borough Council]] in [[Kent]], [[England]].<ref>{{Cite web|url=https://tunbridgewells.gov.uk/council/voting-and-elections/elections/may-2024/notices-of-election/borough |title=Notice of election |date=11 March 2024 |access-date=10 April 2024 |publisher=[[Tunbridge Wells Borough Council]]}}</ref> This was on the same day as other [[2024 United Kingdom local elections|local elections]].
-
-The council reported borough-wide turnout of 37% and published detailed results for each ward.<ref>{{Cite web|title=Local election results|url=https://tunbridgewells.gov.uk/news/2024/may/local-election-results|website=Tunbridge Wells Borough Council|date=2024-05-07|access-date=2 August 2026|language=en-GB}}</ref><ref>{{Cite web|title=Election results by party, 2 May 2024|url=https://democracy.tunbridgewells.gov.uk/mgElectionResults.aspx?ID=25&RPID=0|website=Tunbridge Wells Borough Council|access-date=2 August 2026|language=en-GB}}</ref>
 
 Following a review of ward boundaries, the election was contested with new electoral divisions and with a reduced number of seats, 39 down from 48.<ref>{{Cite web|url=https://www.bbc.com/news/uk-england-kent-68277045|title=Local elections 2024: Maidstone and Tunbridge Wells residents prepare to vote|date=April 9, 2024|website=BBC News}}</ref>
 
@@ -148,34 +146,22 @@ The council was under [[no overall control]] prior to the election, being run by
   |gain          =0
   |loss          =1
   |net           ={{decrease}} 3
-  |votes %       =8.7
+  |votes %       =8.8
   |seats %       =10.3
-  |votes         =7,323
-  |plus/minus    =–9.4
+  |votes         =7,457
+  |plus/minus    =–9.3
 }}
 {{Local election summary party
-  |party         =Independents for Tunbridge Wells
-  |candidates    =17
+  |party         =Independent politician
+  |candidates    =19
   |seats         ='''1'''
   |gain          =0
   |loss          =0
   |net           ={{decrease}} 3
-  |votes %       =5.1
+  |votes %       =5.9
   |seats %       =2.6
-  |votes         =4,261
-  |plus/minus    =+2.7
-}}
-{{Local election summary party
-  |party         =Independent politician
-  |candidates    =2
-  |seats         ='''0'''
-  |gain          =0
-  |loss          =0
-  |net           ={{steady}}
-  |votes %       =1.0
-  |seats %       =0.0
-  |votes         =850
-  |plus/minus    =''N/A''
+  |votes         =4,977
+  |plus/minus    =+3.5
 }}
 {{Local election summary party
   |party         =Green Party of England and Wales
@@ -268,7 +254,7 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |change     = 
 }}
  {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = Chris Hoare
    |votes      = 155
    |percentage = 9.0
@@ -373,7 +359,7 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |change     = 
 }}
  {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = Sam Macdonald Walmsley
    |votes      = 166
    |percentage = 7.2
@@ -485,14 +471,14 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |change     = 
 }}
 {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = Angie Ward
    |votes      = 84
    |percentage = 3.8
    |change     = 
 }}
 {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = Dan Littlechild
    |votes      = 82
    |percentage = 3.7
@@ -531,7 +517,7 @@ The Statement of Persons Nominated, which details the candidates standing in eac
 {{Election box candidate with party link|party=Conservative Party (UK)|candidate=Freddie Mobbs|votes=82|percentage=10.7|change=}}  
 {{Election box candidate with party link|party=Reform UK|candidate=Rick Williams|votes=61|percentage=8.0|change=}}
 {{Election box candidate with party link|party=Green Party of England and Wales|candidate=Paul Froome|votes=47|percentage=6.2|change=}}
-{{Election box candidate with party link|party=Independents for Tunbridge Wells|candidate=David Kain|votes=17|percentage=2.2|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=David Kain|votes=17|percentage=2.2|change=}}
 {{Election box turnout
    |votes      = 765
    |percentage = 32.4
@@ -600,7 +586,7 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |change     = 
 }}
 {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = Begnat Robichaud
    |votes      = 370
    |percentage = 16.5
@@ -733,7 +719,7 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |change     = 
 }}
  {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = Dino Myers-Lamptey
    |votes      = 146
    |percentage = 5.8
@@ -887,7 +873,7 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |change     = 
 }}
 {{Election box winning candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = David Hayward*
    |votes      = 989
    |percentage = 36.7
@@ -901,7 +887,7 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |change     = 
 }}
 {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = Suzie Wakeman*
    |votes      = 807
    |percentage = 30.0
@@ -1034,7 +1020,7 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |change     = 
 }}
  {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = Paul Glazier
    |votes      = 331
    |percentage = 12.1
@@ -1188,7 +1174,7 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |change     = 
 }}
  {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = Graham Withers
    |votes      = 170
    |percentage = 5.2
@@ -1279,7 +1265,7 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |change     = 
 }}
  {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = Joe Dore
    |votes      = 200
    |percentage = 10.9
@@ -1336,7 +1322,7 @@ The Statement of Persons Nominated, which details the candidates standing in eac
 }}
  {{Election box winning candidate with party link
    |party      = Liberal Democrats (UK)
-   |candidate  = Brendon Le Page*
+   |candidate  = Brandon Le Page*
    |votes      = 1,037
    |percentage = 34.8
    |change     = 
@@ -1391,8 +1377,8 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |change     = 
 }}
  {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
-   |candidate  = Lorenzo Colangelo
+   |party      = Tunbridge Wells Alliance
+   |candidate  = Jonathan Farina
    |votes      = 347
    |percentage = 11.7
    |change     = 
@@ -1405,8 +1391,8 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |change     = 
 }}
  {{Election box candidate with party link
-   |party      = Tunbridge Wells Alliance
-   |candidate  = Jonathan Farina
+   |party      = Independent politician
+   |candidate  = Len Colangelo
    |votes      = 213
    |percentage = 7.2
    |change     = 
@@ -1510,14 +1496,14 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |change     = 
 }}
  {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = Colin Nicholson
    |votes      = 128
    |percentage = 5.9
    |change     = 
 }}
  {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = Liberty Richardson
    |votes      = 117
    |percentage = 5.4
@@ -1601,14 +1587,14 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |change     = 
 }}
  {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = Fran Colangelo
    |votes      = 99
    |percentage = 5.8
    |change     = 
 }}
  {{Election box candidate with party link
-   |party      = Independents for Tunbridge Wells
+   |party      = Independent politician
    |candidate  = Mark Nicholson
    |votes      = 53
    |percentage = 3.1
@@ -1633,15 +1619,6 @@ The Statement of Persons Nominated, which details the candidates standing in eac
    |swing      = 
 }}
  {{Election box end}}
-
-==Changes 2024–2026==
-
-*March 2025: Peter Lidston (Liberal Democrats) and Tara Matthews (Liberal Democrats) resign, triggering by-elections in St John's and Park wards.<ref>{{cite news |last=Smith |first=Alan |title=Two by-elections to be held after councillors quit unexpectedly |url=https://www.kentonline.co.uk/tunbridge-wells/news/two-by-elections-to-be-held-after-councillors-quit-unexpecte-322073/ |work=Kent Online |date=28 March 2025 |access-date=2 August 2026}}</ref>
-*May 2025: Richard Brown and Simon Davidson win the Park and St John's by-elections respectively.<ref>{{cite web |title=Local Elections Archive Project — Park Ward |url=https://www.andrewteale.me.uk/leap/ward/24934/#2025-05-01 |website=Local Elections Archive Project |access-date=2 August 2026}}</ref><ref>{{cite web |title=Local Elections Archive Project — St John's Ward |url=https://www.andrewteale.me.uk/leap/ward/24938/#2025-05-01 |website=Local Elections Archive Project |access-date=2 August 2026}}</ref>
-*August 2025: David Knight leaves the Tunbridge Wells Alliance to sit as an independent.<ref>{{cite web |last=Boothroyd |first=David |title=The Addled Byelections |url=https://www.localcouncils.co.uk/2025/08/2301/ |website=LocalCouncils.co.uk |access-date=2 August 2026}}</ref>
-*September 2025: Matthew Fox (Liberal Democrats) resigns from St John's ward, triggering a by-election, and David Knight joins the Conservative Party.<ref>{{cite web |title=Notice of vacancy: St John's ward |url=https://tunbridgewells.gov.uk/council/voting-and-elections/elections/notices/vacancy-st-johns |website=Tunbridge Wells Borough Council |date=12 September 2025 |access-date=2 August 2026}}</ref><ref>{{cite news |last=Finlay |first=Simon |title=Councillor who left independent alliance defects to Tories |url=https://www.kentonline.co.uk/tunbridge-wells/news/councillor-who-left-independent-alliance-defects-to-tories-329646/ |work=Kent Online |date=9 September 2025 |access-date=2 August 2026}}</ref>
-*October 2025: Ukonu Obasi wins the St John's by-election.<ref>{{cite web |title=Local Elections Archive Project — St John's Ward |url=https://www.andrewteale.me.uk/leap/ward/24938/#2025-10-30 |website=Local Elections Archive Project |access-date=2 August 2026}}</ref>
-*2026: Vic Jones (Labour) resigns from Sherwood ward and Brendon Le Page (Liberal Democrats) resigns from Southborough and Bidborough ward, creating double-vacancy elections at the 2026 election.<ref>{{cite web |last=Boothroyd |first=David |title=Reform councillor wafted here from paradise |url=https://www.localcouncils.co.uk/2026/04/reform-councillor-wafted-here-from-paradise/ |website=LocalCouncils.co.uk |date=3 April 2026 |access-date=2 August 2026}}</ref>
 
 ==By-elections==
 
@@ -1710,8 +1687,6 @@ The Statement of Persons Nominated, which details the candidates standing in eac
 }}
  {{Election box end}}
 
-The by-election was triggered by the resignation of Liberal Democrat councillor Tara Matthews.<ref>{{cite news |last=Smith |first=Alan |title=Two by-elections to be held after councillors quit unexpectedly |url=https://www.kentonline.co.uk/tunbridge-wells/news/two-by-elections-to-be-held-after-councillors-quit-unexpecte-322073/ |work=Kent Online |date=28 March 2025 |access-date=2 August 2026}}</ref>
-
 ===St Johns (May 2025)===
 
 {{Election box begin | title=St Johns by-election: 1 May 2025}}
@@ -1777,14 +1752,12 @@ The by-election was triggered by the resignation of Liberal Democrat councillor 
 {{Election box registered electors
    |reg. electors = 4,223
  }}
- {{Election box hold with party link no swing
+{{Election box hold with party link no swing
    |winner     = Liberal Democrats (UK)
    |loser      = 
    |swing      = 
 }}
  {{Election box end}}
-
-The by-election was triggered by the resignation of Liberal Democrat councillor Peter Lidston.<ref>{{cite news |last=Smith |first=Alan |title=Two by-elections to be held after councillors quit unexpectedly |url=https://www.kentonline.co.uk/tunbridge-wells/news/two-by-elections-to-be-held-after-councillors-quit-unexpecte-322073/ |work=Kent Online |date=28 March 2025 |access-date=2 August 2026}}</ref>
 
 ===St Johns (October 2025)===
 
@@ -1850,8 +1823,6 @@ The by-election was triggered by the resignation of Liberal Democrat councillor 
    |swing      = 
 }}
  {{Election box end}}
-
-The by-election was triggered by the resignation of Liberal Democrat councillor Matthew Fox.<ref>{{cite web |title=Notice of vacancy: St John's ward |url=https://tunbridgewells.gov.uk/council/voting-and-elections/elections/notices/vacancy-st-johns |website=Tunbridge Wells Borough Council |date=12 September 2025 |access-date=2 August 2026}}</ref>
 
 ==References==
 {{reflist}}
