@@ -212,5 +212,125 @@
     "note": "2024-25 audit correction (was Independent): resignation of Syeda Kazmi, elected Labour 2022. LEAP: Ind gain from Lab.",
     "correction": true,
     "decidedAt": "2026-08-17"
+  },
+  {
+    "ballotPaperId": "local.west-suffolk.haverhill-west.by.2026-09-10",
+    "partyId": "PP52",
+    "partyName": "Conservative and Unionist Party",
+    "source": "https://en.wikipedia.org/wiki/2023_West_Suffolk_District_Council_election",
+    "note": "Resignation of Margaret Marks; elected Conservative in Haverhill West at the 2023 West Suffolk District Council election. No gain/hold notation issue.",
+    "decidedAt": "2026-11-27"
+  },
+  {
+    "ballotPaperId": "local.tunbridge-wells.cranbrook-sissinghurst-frittenden.by.2026-09-23",
+    "partyId": "PP6711",
+    "partyName": "Tunbridge Wells Alliance",
+    "source": "https://en.wikipedia.org/wiki/2023_Tunbridge_Wells_Borough_Council_election",
+    "note": "Resignation of Nancy Warne; elected Tunbridge Wells Alliance in Benenden and Cranbrook (predecessor ward) at the 2023 election. LEAP: LD gain from Alliance.",
+    "decidedAt": "2026-11-27"
+  },
+  {
+    "ballotPaperId": "local.windsor-and-maidenhead.bray.by.2026-09-24",
+    "partyId": "PP52",
+    "partyName": "Conservative and Unionist Party",
+    "source": "https://en.wikipedia.org/wiki/2023_Windsor_and_Maidenhead_Borough_Council_election",
+    "note": "Death of Leo Walters, Conservative councillor for Bray for over 50 years, elected Conservative 2023.",
+    "decidedAt": "2026-11-27"
+  },
+  {
+    "ballotPaperId": "local.amber-valley.kilburn-denby-holbrook-horsley.by.2026-10-08",
+    "partyId": "PP52",
+    "partyName": "Conservative and Unionist Party",
+    "source": "https://en.wikipedia.org/wiki/2023_Amber_Valley_Borough_Council_election",
+    "note": "Resignation of Conservative councillor Julie Whitmore, elected Conservative in Kilburn, Denby, Holbrook & Horsley 2023. LEAP: Grn gain from C.",
+    "decidedAt": "2026-11-27"
+  },
+  {
+    "ballotPaperId": "local.lambeth.myatts-fields.by.2026-10-08",
+    "partyId": "joint-party:53-119",
+    "partyName": "Labour and Co-operative Party",
+    "source": "https://en.wikipedia.org/wiki/2026_Lambeth_London_Borough_Council_election",
+    "note": "Death of Annie Gallop (Labour Co-op), elected Labour and Co-operative in Myatt's Fields at the May 2026 Lambeth election.",
+    "decidedAt": "2026-11-27"
+  },
+  {
+    "ballotPaperId": "local.newcastle-under-lyme.town.by.2026-10-08",
+    "partyId": "PP7931",
+    "partyName": "Reform UK",
+    "source": "https://en.wikipedia.org/wiki/2026_Newcastle-under-Lyme_Borough_Council_election",
+    "note": "Resignation of Reform UK councillor Christine Duffy, elected Reform UK in Town at the May 2026 election. LEAP: Lab gain from RUK.",
+    "decidedAt": "2026-11-27"
+  },
+  {
+    "ballotPaperId": "local.carmarthenshire.saron.by.2026-10-22",
+    "partyId": "PP53",
+    "partyName": "Labour Party",
+    "source": "https://en.wikipedia.org/wiki/2022_Carmarthenshire_County_Council_election",
+    "note": "Death of Peter Cooper, elected Welsh Labour in Saron at the 2022 Carmarthenshire County Council election. LEAP: PC gain from Lab.",
+    "decidedAt": "2026-11-27"
+  },
+  {
+    "ballotPaperId": "local.leeds.calverley-farsley.by.2026-10-22",
+    "partyId": "PP53",
+    "partyName": "Labour Party",
+    "source": "https://en.wikipedia.org/wiki/2019_Leeds_City_Council_election",
+    "note": "Resignation of Peter Carlill. Not in provided options (which reflect a different seat in this 3-member thirds ward, last won by Labour Co-op in 2022): Carlill's specific seat was won by him as plain Labour in 2016, 2018 and 2019 consecutively. LEAP confirms 'C gain from Lab' (not Lab Co-op), matching. PartyId PP53 read directly from his election record per the thirds-ward exception in the agent brief.",
+    "decidedAt": "2026-11-27"
+  },
+  {
+    "ballotPaperId": "local.south-kesteven.grantham-st-wulframs.by.2026-10-22",
+    "partyId": "ynmp-party:2",
+    "partyName": "Independent",
+    "source": "https://en.wikipedia.org/wiki/2023_South_Kesteven_District_Council_election",
+    "note": "Resignation of Tim Harrison (Independent); elected Independent in Grantham St Wulfram's 2023, directly confirmed by cited source as 'Resignation of Tim Harrison (Independent)'. LEAP: C gain from Ind.",
+    "decidedAt": "2026-11-27"
+  },
+  {
+    "ballotPaperId": "local.dudley.st-jamess.by.2026-10-29",
+    "partyId": "PP7931",
+    "partyName": "Reform UK",
+    "source": "https://en.wikipedia.org/wiki/2026_Dudley_Metropolitan_Borough_Council_election",
+    "note": "Resignation of Reform UK councillor Ivor Robinson, elected Reform UK in St James's at the May 2026 election. LEAP: Lab gain from RUK.",
+    "decidedAt": "2026-11-27"
+  },
+  {
+    "ballotPaperId": "local.north-east-lincolnshire.croft-baker.by.2026-11-12",
+    "partyId": "PP53",
+    "partyName": "Labour Party",
+    "source": "https://en.wikipedia.org/wiki/2024_North_East_Lincolnshire_Council_election",
+    "note": "Resignation of Marian Jervis; the 2024 election record lists her party as plain Labour Party (UK), not Labour Co-op. Not in provided options (joint-party:53-119/PP7931) for this reason; PP53 read directly from her winning record, consistent with LEAP's 'RUK gain from Lab'.",
+    "decidedAt": "2026-11-27"
+  },
+  {
+    "ballotPaperId": "local.staffordshire-moorlands.cheddleton.by.2026-11-12",
+    "partyId": "PP53",
+    "partyName": "Labour Party",
+    "source": "https://en.wikipedia.org/wiki/2023_Staffordshire_Moorlands_District_Council_election",
+    "note": "Resignation of Dylan Pascall, directly documented by source as 'Resignation of Dyland Pascall (Labour)'; elected Labour in Cheddleton 2023. LEAP: RUK gain from Lab.",
+    "decidedAt": "2026-11-27"
+  },
+  {
+    "ballotPaperId": "local.wigan.hindley-green.by.2026-11-12",
+    "partyId": "ynmp-party:2",
+    "partyName": "Independent",
+    "source": "https://en.wikipedia.org/wiki/2016_Wigan_Metropolitan_Borough_Council_election",
+    "note": "Death of Bob Brierley; elected Independent in Hindley Green at the 2008, 2012 and 2016 Wigan elections (no party change across any cached record). LEAP's own notation, 'Lab gain from Ind', matches his as-elected party, so no defection trap applies.",
+    "decidedAt": "2026-11-27"
+  },
+  {
+    "ballotPaperId": "local.rotherham.anston-woodsetts.by.2026-11-19",
+    "partyId": "PP52",
+    "partyName": "Conservative and Unionist Party",
+    "source": "https://en.wikipedia.org/wiki/2024_Rotherham_Metropolitan_Borough_Council_election",
+    "note": "Death of John Michael Blackham; elected Conservative in Anston & Woodsetts at the 2024 Rotherham Metropolitan Borough Council election.",
+    "decidedAt": "2026-11-27"
+  },
+  {
+    "ballotPaperId": "local.south-staffordshire.huntington-hatherton.by.2026-11-19",
+    "partyId": "PP53",
+    "partyName": "Labour Party",
+    "source": "https://en.wikipedia.org/wiki/2023_South_Staffordshire_District_Council_election",
+    "note": "Death of Jeff Ashley; elected Labour in Huntington and Hatherton at the 2023 South Staffordshire District Council election. LEAP: RUK gain from Lab.",
+    "decidedAt": "2026-11-27"
   }
 ]
