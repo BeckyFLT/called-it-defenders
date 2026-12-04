@@ -212,5 +212,125 @@
     "note": "2024-25 audit correction (was Independent): resignation of Syeda Kazmi, elected Labour 2022. LEAP: Ind gain from Lab.",
     "correction": true,
     "decidedAt": "2026-08-17"
+  },
+  {
+    "ballotPaperId": "local.west-suffolk.haverhill-west.by.2026-09-10",
+    "partyId": "PP52",
+    "partyName": "Conservative and Unionist Party",
+    "source": "https://andrewteale.me.uk/leap/by/2026-09-10/",
+    "note": "Resignation of Margaret Marks; elected Conservative in Haverhill West at the 2023 West Suffolk District Council election (confirmed via Wikipedia: 2023 West Suffolk District Council election).",
+    "decidedAt": "2026-12-04"
+  },
+  {
+    "ballotPaperId": "local.tunbridge-wells.cranbrook-sissinghurst-frittenden.by.2026-09-23",
+    "partyId": "PP6711",
+    "partyName": "Tunbridge Wells Alliance",
+    "source": "https://andrewteale.me.uk/leap/by/2026-09-23/",
+    "note": "Resignation of Nancy Warne; elected Tunbridge Wells Alliance in Cranbrook, Sissinghurst & Frittenden at the 2024 Tunbridge Wells Borough Council election (confirmed via Wikipedia: 2024 Tunbridge Wells Borough Council election). LEAP: LD gain from TWA.",
+    "decidedAt": "2026-12-04"
+  },
+  {
+    "ballotPaperId": "local.windsor-and-maidenhead.bray.by.2026-09-24",
+    "partyId": "PP52",
+    "partyName": "Conservative and Unionist Party",
+    "source": "https://andrewteale.me.uk/leap/by/2026-09-24/",
+    "note": "Death of Leo Walters, who represented Bray for more than 50 years; elected Conservative at the 2023 Windsor and Maidenhead Borough Council election (confirmed via Wikipedia: 2023 Windsor and Maidenhead Borough Council election).",
+    "decidedAt": "2026-12-04"
+  },
+  {
+    "ballotPaperId": "local.amber-valley.kilburn-denby-holbrook-horsley.by.2026-10-08",
+    "partyId": "PP52",
+    "partyName": "Conservative and Unionist Party",
+    "source": "https://andrewteale.me.uk/leap/by/2026-10-08/",
+    "note": "Resignation of Julie Whitmore; elected Conservative in Kilburn, Denby, Holbrook & Horsley at the 2023 Amber Valley Borough Council election (confirmed via Wikipedia: 2023 Amber Valley Borough Council election). LEAP: Grn gain from C.",
+    "decidedAt": "2026-12-04"
+  },
+  {
+    "ballotPaperId": "local.lambeth.myatts-fields.by.2026-10-08",
+    "partyId": "joint-party:53-119",
+    "partyName": "Labour and Co-operative Party",
+    "source": "https://andrewteale.me.uk/leap/by/2026-10-08/",
+    "note": "Death of Annie Gallop; elected Labour and Co-operative in Myatt's Fields at the May 2026 Lambeth London Borough Council election (confirmed via Wikipedia: 2026 Lambeth London Borough Council election).",
+    "decidedAt": "2026-12-04"
+  },
+  {
+    "ballotPaperId": "local.newcastle-under-lyme.town.by.2026-10-08",
+    "partyId": "PP7931",
+    "partyName": "Reform UK",
+    "source": "https://andrewteale.me.uk/leap/by/2026-10-08/",
+    "note": "Resignation of Christine Duffy; elected Reform UK in Town ward at the May 2026 Newcastle-under-Lyme Borough Council election, resigning roughly three months later (confirmed via Wikipedia: 2026 Newcastle-under-Lyme Borough Council election).",
+    "decidedAt": "2026-12-04"
+  },
+  {
+    "ballotPaperId": "local.carmarthenshire.saron.by.2026-10-22",
+    "partyId": "PP53",
+    "partyName": "Labour Party",
+    "source": "https://andrewteale.me.uk/leap/by/2026-10-22/",
+    "note": "Death of Peter Cooper; elected Welsh Labour in Saron at the 2022 Carmarthenshire County Council election (confirmed via Wikipedia: 2022 Carmarthenshire County Council election). LEAP: PC gain from Lab.",
+    "decidedAt": "2026-12-04"
+  },
+  {
+    "ballotPaperId": "local.leeds.calverley-farsley.by.2026-10-22",
+    "partyId": "PP53",
+    "partyName": "Labour Party",
+    "source": "https://andrewteale.me.uk/leap/by/2026-10-22/",
+    "note": "Resignation of Peter Carlill; elected (plain) Labour in Calverley & Farsley at the 2019 Leeds City Council election — his seat was not up again in 2022 (confirmed via Wikipedia: 2019 and 2022 Leeds City Council elections, the latter explicitly distinguishing 'Labour Party (UK)' from a separate 'Labour Co-operative' winner in the same ward). Not in ballot options (joint-party:53-119, PP52); used PP53 plain Labour per his confirmed winning record, per rule allowing an off-list party ID read from a previous winner's record. LEAP: C gain from Lab.",
+    "decidedAt": "2026-12-04"
+  },
+  {
+    "ballotPaperId": "local.south-kesteven.grantham-st-wulframs.by.2026-10-22",
+    "partyId": "ynmp-party:2",
+    "partyName": "Independent",
+    "source": "https://andrewteale.me.uk/leap/by/2026-10-22/",
+    "note": "Resignation of Tim Harrison; elected Independent in Grantham St Wulfram's at the 2023 South Kesteven District Council election (confirmed via Wikipedia, which explicitly labels the 2026 resignation 'Tim Harrison (Independent)'). LEAP: C gain from Ind.",
+    "decidedAt": "2026-12-04"
+  },
+  {
+    "ballotPaperId": "local.dudley.st-jamess.by.2026-10-29",
+    "partyId": "PP7931",
+    "partyName": "Reform UK",
+    "source": "https://andrewteale.me.uk/leap/by/2026-10-29/",
+    "note": "Resignation of Ivor Robinson; elected Reform UK in St James's at the May 2026 Dudley Metropolitan Borough Council election (confirmed via Wikipedia: 2026 Dudley Metropolitan Borough Council election).",
+    "decidedAt": "2026-12-04"
+  },
+  {
+    "ballotPaperId": "local.north-east-lincolnshire.croft-baker.by.2026-11-12",
+    "partyId": "PP53",
+    "partyName": "Labour Party",
+    "source": "https://andrewteale.me.uk/leap/by/2026-11-12/",
+    "note": "Resignation of Marian Jervis; elected (plain) Labour in Croft Baker at the 2024 North East Lincolnshire Council election, distinct from Labour and Co-operative candidates elected elsewhere in the council (confirmed via Wikipedia: 2024 North East Lincolnshire Council election). Not in ballot options (joint-party:53-119, PP7931); used PP53 plain Labour per her confirmed winning record, per rule allowing an off-list party ID read from a previous winner's record. LEAP: RUK gain from Lab.",
+    "decidedAt": "2026-12-04"
+  },
+  {
+    "ballotPaperId": "local.staffordshire-moorlands.cheddleton.by.2026-11-12",
+    "partyId": "PP53",
+    "partyName": "Labour Party",
+    "source": "https://andrewteale.me.uk/leap/by/2026-11-12/",
+    "note": "Resignation of Dylan Pascall; elected Labour in Cheddleton at the 2023 Staffordshire Moorlands District Council election (confirmed via Wikipedia: 2023 Staffordshire Moorlands District Council election). LEAP: RUK gain from Lab.",
+    "decidedAt": "2026-12-04"
+  },
+  {
+    "ballotPaperId": "local.wigan.hindley-green.by.2026-11-12",
+    "partyId": "ynmp-party:2",
+    "partyName": "Independent",
+    "source": "https://andrewteale.me.uk/leap/by/2026-11-12/",
+    "note": "Death of Bob Brierley; elected Independent in Hindley Green at the 2016 Wigan Metropolitan Borough Council election, the most recent cached record (no 2021+ Wigan election page was in cache to confirm a later re-election directly, but LEAP's own 'Lab gain from Ind' notation independently corroborates Independent).",
+    "decidedAt": "2026-12-04"
+  },
+  {
+    "ballotPaperId": "local.rotherham.anston-woodsetts.by.2026-11-19",
+    "partyId": "PP52",
+    "partyName": "Conservative and Unionist Party",
+    "source": "https://andrewteale.me.uk/leap/by/2026-11-19/",
+    "note": "Death of John Blackham; elected Conservative in Anston & Woodsetts at the 2024 Rotherham Metropolitan Borough Council election (confirmed via Wikipedia: 2024 Rotherham Metropolitan Borough Council election).",
+    "decidedAt": "2026-12-04"
+  },
+  {
+    "ballotPaperId": "local.south-staffordshire.huntington-hatherton.by.2026-11-19",
+    "partyId": "PP53",
+    "partyName": "Labour Party",
+    "source": "https://andrewteale.me.uk/leap/by/2026-11-19/",
+    "note": "Death of Jeff Ashley; elected Labour in Huntington & Hatherton at the 2023 South Staffordshire District Council election (confirmed via Wikipedia: 2023 South Staffordshire District Council election). LEAP: RUK gain from Lab.",
+    "decidedAt": "2026-12-04"
   }
 ]
