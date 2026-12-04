@@ -43,9 +43,9 @@
 {{legend|#808080|Not contested}}
 | leaders_seat1 = St Andrew's
 | leaders_seat2 = Peel
-}}Elections to [[Hyndburn]] Borough Council were held on 4 May 2006. One third of the council was up for election and the [[Conservative Party (UK)|Conservative]] party stayed in overall control of the council. Two seats had been lost to Labour in by elections in 2005 (Rishton and Overton) but both these were won back at this election. However the Conservatives did lose one seat to Labour, Immanuel Ward reducing their majority to 19. (18+2-1=19)
+}}Elections to [[Hyndburn]] Borough Council were held on 4 May 2006. One third of the council was up for election and the [[Conservative Party (UK)|Conservative]] party stayed in overall control of the council. Two seats had been lost to Labour in by elections in 2005 (Rishton and Overton) but both these were won back at this election. However the Conservatives did lose one seat to Labour, Immanuel Ward reducing their majority to 3 and having 19 seats. (18+2-1=19)
 
-After the election, the composition of the council was
+After the election, the composition of the council was:
 *[[Conservative Party (UK)|Conservative]] 19
 *[[Labour Party (UK)|Labour]] 15
 *[[Independent (politician)|Independent]] 1
@@ -62,7 +62,7 @@ After the election, the composition of the council was
   |seats %    = 54.5
   |votes %    = 49.8
   |votes      = 7,566
-  |plus/minus = +7.0%
+  |plus/minus = +7.0
 }}
 {{Election Summary Party|
   |party      = Conservative Party (UK)
@@ -73,10 +73,10 @@ After the election, the composition of the council was
   |seats %    = 36.4
   |votes %    = 45.3
   |votes      = 6,880
-  |plus/minus = -2.9%
+  |plus/minus = -2.9
 }}
 {{Election Summary Party|
-  |party      = Independent (politician)
+  |party      = Independent 
   |seats      = 1
   |gain       = 1
   |loss       = 0
@@ -84,7 +84,7 @@ After the election, the composition of the council was
   |seats %    = 9.1
   |votes %    = 3.6
   |votes      = 553
-  |plus/minus = +2.2%
+  |plus/minus = +2.2
 }}
 {{Election Summary Party|
   |party      = Liberal Democrats (UK)
@@ -92,10 +92,10 @@ After the election, the composition of the council was
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 1.2
   |votes      = 188
-  |plus/minus = -3.6%
+  |plus/minus = -3.6
 }}
 {{Election box end}}
 
@@ -103,7 +103,7 @@ After the election, the composition of the council was
 
 {{Election box begin | title=Clayton-le-Moors}}
 {{Election box candidate with party link|
-  |party      = Independent (politician)
+  |party      = Independent 
   |candidate  = Nicholas Collingridge
   |votes      = 553
   |percentage = 40.0
@@ -134,7 +134,7 @@ After the election, the composition of the council was
   |change     = 
 }}
 {{Election box gain with party link|
-  |winner     = Independent (politician)
+  |winner     = Independent 
   |loser      = Labour Party (UK)
   |swing      =
 }}

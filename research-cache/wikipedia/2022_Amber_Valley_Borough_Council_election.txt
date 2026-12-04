@@ -42,12 +42,12 @@
 | map_size = 275px
 | map_caption = Results of the 2022 Amber Valley Borough Council election by ward
 }}
-The elections to [[Amber Valley|Amber Valley Borough Council]] in [[Derbyshire]], England took place on Thursday 5 May 2022. One third of the council were up for election. The Conservatives increased their majority on the council whilst the Green Party also gained seats.
+The elections to [[Amber Valley|Amber Valley Borough Council]] in [[Derbyshire]], England took place on Thursday 5th May 2022. One third of the council were up for election. The Conservatives increased their majority on the council whilst the Green Party also gained seats.
 
-This election was the last by thirds election and the last before boundary changes proposed by the Local Government Boundary Commission came into effect at the [[2023 Amber Valley Borough Council election|2023 election]].<ref>{{Cite web |title=UK Government Web Archive |url=https://webarchive.nationalarchives.gov.uk/ukgwa/20220923031005/https://www.lgbce.org.uk/all-reviews/east-midlands/derbyshire/amber-valley |access-date=2023-03-23 |website=webarchive.nationalarchives.gov.uk}}</ref> Councillors elected this year served for a period of one year.
+This election was the last by thirds election and the last before boundary changes proposed by the Local Government Boundary Commission came into effect at the [[2023 Amber Valley Borough Council election|2023 election]]. <ref>{{Cite web |title=UK Government Web Archive |url=https://webarchive.nationalarchives.gov.uk/ukgwa/20220923031005/https://www.lgbce.org.uk/all-reviews/east-midlands/derbyshire/amber-valley |access-date=2023-03-23 |website=webarchive.nationalarchives.gov.uk}}</ref> Councillors elected this year served for a period of one year.
 
 == Results summary ==
-{{Election summary partial council net begin|title=2022 Amber Valley Borough Council Election<ref name="2022-results">{{Cite web|url=https://www.ambervalley.gov.uk/councillors-and-elections/elections/local-elections/borough-election-results/5-may-2022/ |title=5 May 2022 borough results |access-date=1 June 2022 |publisher=Amber Valley Borough Council}}</ref>}}
+{{Election summary partial council net begin|title=2022 Amber Valley Borough Council Election<ref>{{Cite web|url=https://www.ambervalley.gov.uk/councillors-and-elections/elections/local-elections/borough-election-results/5-may-2022/ |title=2022 local election results |access-date=1 June 2022 |work=Amber Valley Borough Council}}</ref>}}
 {{Election summary partial council net party||party=Conservative Party (UK)|seats=9|net={{increase}} 2|seats %=60.0|other seats=21|total seats='''30'''|total seats %=66.7|votes=10,236|votes %=42.6|plus/minus=-11.0}}
 {{Election summary partial council net party||party=Labour Party (UK)|seats=4|net={{decrease}} 4|seats %=26.7|other seats=7|total seats='''11'''|total seats %=24.4|votes=8,744|votes %=36.4|plus/minus=+0.9}}
 {{Election summary partial council net party||party=Green Party of England and Wales|seats=2|net={{increase}} 2|seats %=13.3|other seats=1|total seats='''3'''|total seats %=6.7|votes=3,916|votes %=16.3|plus/minus=+8.7}}
@@ -87,7 +87,7 @@ Independent caused by Neil Ploughman for Belper Central leaving The Labour Party
 
 == Ward results ==
 
-Percentage change is from the [[2018 Amber Valley Borough Council election|2018 Amber Valley Borough Council Election]].<ref name="2022-results" />
+Percentage change is from the [[2018 Amber Valley Borough Council election|2018 Amber Valley Borough Council Election]].
 
 === Alfreton ===
 {{Election box begin|title=Alfreton (1 Seat)}}
@@ -253,55 +253,8 @@ Percentage change is from the [[2018 Amber Valley Borough Council election|2018 
 {{Election box turnout||votes=1,574|percentage=37|change=}}
 {{Election box hold with party link||winner=Conservative Party (UK)|swing=}}
 {{Election box end}}
-===By-elections===
+<references group="https://www.ambervalley.gov.uk/councillors-and-elections/elections/5-may-2022/results/" responsive="0" />
 
-====Wingfield====
-
-{{Election box begin no change | title=Wingfield: 15 December 2022<ref>{{Cite web|url=https://info.ambervalley.gov.uk/docarc/docviewer.aspx?docguid=1359d72f07634378aa0197fe57b43c01|title=Declaration of result of poll|date=15 December 2022|access-date=13 July 2026|publisher=[[Amber Valley]]}}</ref>}}
-{{Election box winning candidate with party link
-   |party      = Conservative Party (UK)
-   |candidate  = Dawn Harper
-   |votes      = 242
-   |percentage = 54.9
-   |change     = {{decrease}}13.9
-}}
-{{Election box candidate with party link
-   |party      = Liberal Democrats (UK)
-   |candidate  = Kate Smith
-   |votes      = 114
-   |percentage = 25.9
-   |change     = {{increase}}21.4
-}}
-{{Election box candidate with party link
-   |party      = Labour Party (UK)
-   |candidate  = Dean Watson
-   |votes      = 53
-   |percentage = 12.0
-   |change     = {{decrease}}7.2
-}}
-{{Election box candidate with party link
-   |party      = Green Party of England and Wales
-   |candidate  = Sally Lowick
-   |votes      = 32
-   |percentage = 7.3
-   |change     = {{decrease}}0.2
-}}
-{{Election box majority
-   |votes      = 128
-   |percentage = 29.0
-   |change     = 
-}}
-{{Election box turnout
-   |votes      = 441
-   |percentage = 23.0
-   |change     = 
-}}
-{{Election box hold with party link
-   |winner     = Conservative Party (UK)
-   |swing      = 
-}}
-{{Election box end}}
-The Wingfield by-election was triggered by the death of councillor Valerie Thorpe.<ref>{{cite news |url=https://www.derbytelegraph.co.uk/news/local-news/conservatives-retain-amber-valley-borough-7939554 |title=Conservatives retain Amber Valley Borough council seat after death of long-serving councillor |work=Derbyshire Live |date=16 December 2022 |access-date=28 July 2026}}</ref>
 ==References==
 {{reflist}}
 

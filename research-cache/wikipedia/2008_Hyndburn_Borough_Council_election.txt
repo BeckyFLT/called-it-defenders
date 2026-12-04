@@ -18,7 +18,7 @@
 | party1 = Conservative Party (UK)
 | seats_before1 = {{nowrap|18}}
 | seats1 = {{nowrap|'''21'''}}
-| seat_change1 = {{nowrap|{{increase}}'''3'''}}
+| seat_change1 = {{nowrap|{{increase}}3}}
 | party2 = Labour Party (UK)
 | seats_before2 = {{nowrap|15}}
 | seats2 = {{nowrap|13}}
@@ -79,7 +79,7 @@ After the election, the composition of the council was:
   |plus/minus = +4.8
 }}
 {{Election summary party|
-  |party      = Independent (politician)
+  |party      = Independent 
   |seats      = 0
   |gain       = 0
   |loss       = 0
@@ -299,7 +299,7 @@ NB: Four (of the 16) Council ward seats that were NOT up for re-election in 2008
   |change     = -24.4
 }}
 {{Election box candidate with party link|
-  |party      = Independent (politician)
+  |party      = Independent 
   |candidate  = Ian Robinson
   |votes      = 397
   |percentage = 30.3

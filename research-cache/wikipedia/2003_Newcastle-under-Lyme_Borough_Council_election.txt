@@ -2,7 +2,7 @@
 {{Use British English|date=December 2013}}
 {{Use dmy dates|date=April 2026}}
 [[File:Newcastle-under-Lyme UK local election 2003.svg|thumb|Results of the 2003 Newcastle-under-Lyme Borough Council election]]
-'''Elections to [[Newcastle-under-Lyme (borough)|Newcastle-under-Lyme]] Borough Council''' were held on 1 May 2003.  One third of the council was up for election and the council stayed under [[no overall control]].
+Elections to [[Newcastle-under-Lyme (borough)|Newcastle-under-Lyme]] Borough Council were held on 1 May 2003.  One third of the council was up for election and the council stayed under [[no overall control]].
 
 After the election, the composition of the council was:
 *[[Labour Party (UK)|Labour]] 29
@@ -22,7 +22,7 @@ After the election, the composition of the council was:
   |seats %    = 50.0
   |votes %    = 36.9
   |votes      = 8,655
-  |plus/minus = -5.2%
+  |plus/minus = -5.2
 }}
 {{Election summary party|
   |party      = Conservative Party (UK)
@@ -33,7 +33,7 @@ After the election, the composition of the council was:
   |seats %    = 25.0
   |votes %    = 28.1
   |votes      = 6,583
-  |plus/minus = +1.2%
+  |plus/minus = +1.2
 }}
 {{Election summary party|
   |party      = Liberal Democrats (UK)
@@ -44,7 +44,7 @@ After the election, the composition of the council was:
   |seats %    = 20.0
   |votes %    = 31.3
   |votes      = 7,344
-  |plus/minus = +1.5%
+  |plus/minus = +1.5
 }}
 {{Election summary party|
   |other      = Caring Party
@@ -55,7 +55,7 @@ After the election, the composition of the council was:
   |seats %    = 5.0
   |votes %    = 3.1
   |votes      = 738
-  |plus/minus = +2.2%
+  |plus/minus = +2.2
 }}
 {{Election summary party|
   |party      = Green Party of England and Wales
@@ -63,21 +63,21 @@ After the election, the composition of the council was:
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 0.4
   |votes      = 91
-  |plus/minus = +0.1%
+  |plus/minus = +0.1
 }}
 {{Election summary party|
-  |party      = Independent (politician)
+  |party      = Independent 
   |seats      = 0
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 0.1
   |votes      = 19
-  |plus/minus = +0.1%
+  |plus/minus = +0.1
 }}
 {{Election box end}}
 
@@ -417,7 +417,7 @@ After the election, the composition of the council was:
   |change     = 
 }}
 {{Election box candidate with party link|
-  |party      = Independent (politician)
+  |party      = Independent 
   |candidate  = Michael Nicklin
   |votes      = 19
   |percentage = 2.2
@@ -716,7 +716,7 @@ After the election, the composition of the council was:
   |change     = 
 }}
 {{Election box gain with party link|
-  |winner     = Independent (politician)
+  |winner     = Caring Party 
   |loser      = Labour Party (UK)
   |swing      =
 }}

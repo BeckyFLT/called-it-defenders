@@ -1,5 +1,5 @@
 {{Short description|2015 UK local government election}}
-{{Use dmy dates|date=April 2015}}
+{{Use dmy dates|date=December 2026}}
 {{Use British English|date=April 2015}}
 [[File:Staffordshire Moorlands UK ward map 2015.svg|thumb|300px|right|{{legend|#0087dc|Conservative}}
 {{legend|#dc241f|Labour}}
@@ -89,7 +89,7 @@ The candidates highlighted in '''bold''' were elected to each ward.
 }}
 {{Election box end}}
 
-{{Election box begin | title=[[Biddulph|Biddulph East]] (3 seats)}}
+{{Election box begin | title=[[Biddulph]] East (3 seats)}}
 {{Election box candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = '''Kevin James Jackson'''
@@ -172,7 +172,7 @@ The candidates highlighted in '''bold''' were elected to each ward.
 }}
 {{Election box end}}
 
-{{Election box begin | title=[[Biddulph|Biddulph North]] (3 seats)}}
+{{Election box begin | title=[[Biddulph]] North (3 seats)}}
 {{Election box candidate with party link|
   |party      = Independent politician
   |candidate  = '''Jim Davis'''
@@ -214,7 +214,7 @@ The candidates highlighted in '''bold''' were elected to each ward.
 }}
 {{Election box end}}
 
-{{Election box begin | title=[[Biddulph|Biddulph South]] (1 seat)}}
+{{Election box begin | title=[[Biddulph]] South (1 seat)}}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
   |candidate  = '''John Phillip Redfern'''
@@ -249,7 +249,7 @@ The candidates highlighted in '''bold''' were elected to each ward.
 }}
 {{Election box end}}
 
-{{Election box begin | title=[[Biddulph|Biddulph West]] (3 seats)}}
+{{Election box begin | title=[[Biddulph]] West (3 seats)}}
 {{Election box candidate with party link|
   |party      = Independent politician
   |candidate  = '''Hilda Mary Sheldon'''
@@ -298,7 +298,7 @@ The candidates highlighted in '''bold''' were elected to each ward.
 }}
 {{Election box end}}
 
-{{Election box begin | title=[[Brown Edge, Staffordshire|Brown Edge and Endon]] (3 seats)}}
+{{Election box begin | title=[[Brown Edge]] and Endon (3 seats)}}
 {{Election box candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = '''Linda Doreen Lea'''

@@ -1392,6 +1392,32 @@ Incumbents are marked with an asterisk (*).
 }}
 {{Election box end}}
 
+===Sidney Sussex by-election===
+{{Election box begin|title=Sidney Sussex by-election: 12 January 2027<ref>https://whocanivotefor.co.uk/elections/local.north-east-lincolnshire.sidney-sussex.by.2027-01-12/sidney-sussex/</ref>}}
+{{Election box candidate with party link
+  |party      = Restore Britain
+  |candidate  = Michael Walker
+  |votes      =
+  |percentage = 
+  |change     =
+}}
+{{Election box majority
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box turnout
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box hold with party link
+  |winner     =
+  |loser      =
+  |swing      =
+}}
+ {{Election box end}}
+
 == Notes ==
 {{notelist}}
 

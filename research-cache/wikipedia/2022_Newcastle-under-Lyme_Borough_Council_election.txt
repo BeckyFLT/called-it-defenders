@@ -158,6 +158,7 @@ The election saw the Conservatives retain their majority.<ref>{{cite news |last1
   |votes         =104
   |plus/minus    =''N/A''
 }}
+|-
 {{Election box end}}
 
 ==Results by ward==
@@ -224,18 +225,10 @@ The election saw the Conservatives retain their majority.<ref>{{cite news |last1
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 42
-  |percentage = 1.9
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 2,123
   |percentage = 33.5
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 6468
 }}
 {{Election box hold with party link|
    |winner = Labour Party (UK)
@@ -310,18 +303,10 @@ Ian Wilkes was elected in 2018 as a Liberal Democrat.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 24
-  |percentage = 1.2
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 1,963
   |percentage = 31.0
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 6403
 }}
 {{Election box hold with party link|
    |winner = Labour Party (UK)
@@ -359,18 +344,10 @@ Ian Wilkes was elected in 2018 as a Liberal Democrat.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 12
-  |percentage = 1.5
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 788
   |percentage = 36.2
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 2209
 }}
 {{Election box hold with party link|
    |winner = Conservative Party (UK)
@@ -427,18 +404,10 @@ Ian Wilkes was elected in 2018 as a Liberal Democrat.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 20
-  |percentage = 1.6
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 1,208
   |percentage = 28.2
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 4348
 }}
 {{Election box hold with party link|
    |winner = Labour Party (UK)
@@ -493,18 +462,10 @@ Ian Wilkes was elected in 2018 as a Liberal Democrat.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 14
-  |percentage = 1.2
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 1,132
   |percentage = 28.3
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 4055
 }}
 {{Election box hold with party link|
    |winner = Labour Party (UK)
@@ -551,18 +512,10 @@ Ian Wilkes was elected in 2018 as a Liberal Democrat.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 22
-  |percentage = 2.3
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 941
   |percentage = 24.0
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 4017
 }}
 {{Election box hold with party link|
    |winner = Labour Party (UK)
@@ -573,7 +526,7 @@ Ian Wilkes was elected in 2018 as a Liberal Democrat.
    |swing = 
 }}
  {{Election box end}}
-Ken Owen was elected at a 2019 by-election as an independent.
+Ken Owen was elected at a 2019 by-election as an Independent.
 
 ===Keele===
 {{Election box begin | title=Keele (1)}}
@@ -603,18 +556,10 @@ Ken Owen was elected at a 2019 by-election as an independent.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 4
-  |percentage = 0.8
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 484
   |percentage = 36.3
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 1345
 }}
 {{Election box hold with party link|
    |winner = Labour Party (UK)
@@ -678,18 +623,10 @@ Ken Owen was elected at a 2019 by-election as an independent.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 45
-  |percentage = 2.3
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 1,933
   |percentage = 29.4
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 6727
 }}
 {{Election box hold with party link|
    |winner = Conservative Party (UK)
@@ -734,18 +671,10 @@ Ken Owen was elected at a 2019 by-election as an independent.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 2
-  |percentage = 0.4
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 499
   |percentage = 25.0
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 2002
 }}
 {{Election box hold with party link|
    |winner = Labour Party (UK)
@@ -789,18 +718,10 @@ Derrick Huckfield had been elected in a by-election.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 38
-  |percentage = 3.1
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 1,192
   |percentage = 34.0
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 3619
 }}
 {{Election box hold with party link|
    |winner = Conservative Party (UK)
@@ -847,18 +768,10 @@ Derrick Huckfield had been elected in a by-election.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 44
-  |percentage = 2.7
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 1,599
   |percentage = 38.4
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 4278
 }}
 {{Election box gain with party link|
    |winner = Conservative Party (UK)
@@ -894,18 +807,10 @@ Simon White and Gary White were elected in 2018 as Independents.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 15
-  |percentage = 1.9
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 792
   |percentage = 37.0
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 2183
 }}
 {{Election box hold with party link|
    |winner = Conservative Party (UK)
@@ -962,18 +867,10 @@ Simon White and Gary White were elected in 2018 as Independents.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 75
-  |percentage = 3.4
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 2,149
   |percentage = 34.4
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 6458
 }}
 {{Election box hold with party link|
    |winner = Conservative Party (UK)
@@ -1024,18 +921,10 @@ Simon White and Gary White were elected in 2018 as Independents.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 28
-  |percentage = 2.1
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 1,290
   |percentage = 29.3
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 4493
 }}
 {{Election box hold with party link|
    |winner = Conservative Party (UK)
@@ -1096,18 +985,10 @@ Simon White and Gary White were elected in 2018 as Independents.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 8
-  |percentage = 0.6
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 1,293
   |percentage = 32.2
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 4045
 }}
 {{Election box hold with party link|
    |winner = Labour Party (UK)
@@ -1169,18 +1050,10 @@ Simon White and Gary White were elected in 2018 as Independents.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 57
-  |percentage = 2.8
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 1,967
   |percentage = 29.9
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 6773
 }}
 {{Election box hold with party link|
    |winner = Labour Party (UK)
@@ -1252,18 +1125,10 @@ Simon White and Gary White were elected in 2018 as Independents.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 14
-  |percentage = 1.0
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 1,388
   |percentage = 36.8
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 3805
 }}
 {{Election box gain with party link|
    |winner = Conservative Party (UK)
@@ -1312,18 +1177,10 @@ Simon White and Gary White were elected in 2018 as Independents.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 22
-  |percentage = 2.1
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 1,039
   |percentage = 27.2
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 3907
 }}
 {{Election box hold with party link|
    |winner = Labour Party (UK)
@@ -1370,18 +1227,10 @@ Simon White and Gary White were elected in 2018 as Independents.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 36
-  |percentage = 2.7
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 1,310
   |percentage = 34.4
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 3908
 }}
 {{Election box hold with party link|
    |winner = Conservative Party (UK)
@@ -1412,16 +1261,16 @@ Simon White and Gary White were elected in 2018 as Independents.
 {{Election box winning candidate with party link|
    |party      = Conservative Party (UK)
    |candidate  = Gill Heesom*
-   |votes      = 1221
-   |percentage = 53.2
-   |change     = -8.7
+   |votes      = 1021
+   |percentage = 44.5
+   |change     = -17.4
 }}
 {{Election box candidate with party link|
    |party      = Labour Party (UK)
    |candidate  = Robert Hagan
-   |votes      = 804
-   |percentage = 35.0
-   |change     = +10.3
+   |votes      = 864
+   |percentage = 37.6
+   |change     = +12.9
 }}
 {{Election box candidate with party link|
    |party      = Labour Party (UK)
@@ -1449,18 +1298,10 @@ Simon White and Gary White were elected in 2018 as Independents.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 51
-  |percentage = 2.2
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 2,295
   |percentage = 36.6
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 6416
 }}
 {{Election box hold with party link|
    |winner = Conservative Party (UK)
@@ -1511,18 +1352,10 @@ Simon White and Gary White were elected in 2018 as Independents.
   |percentage = 
   |change     = 
 }}
-{{Election box rejected
-  |votes      = 36
-  |percentage = 2.6
-  |change     = 
-}}
 {{Election box turnout
   |votes      = 1,352
   |percentage = 30.3
   |change     = 
-}}
-{{Election box registered electors
-  |reg. electors = 4577
 }}
 {{Election box gain with party link|
    |winner = Labour Party (UK)
@@ -1537,14 +1370,7 @@ Simon White and Gary White were elected in 2018 as Independents.
 
 ==Changes 2022–2026==
 
-* Sue Beeston, elected as a Labour councillor, left the party in November 2023 to sit as an independent. She subsequently joined the Conservative Group.<ref>{{cite news |last1=Boothroyd |first1=David |title=Scottish Labour steels seat |url=https://www.localcouncils.co.uk/2023/11/scottish-labour-steels-seat/ |access-date=28 December 2023 |work=Local Councils |publisher=Thorncliffe |date=17 November 2023}}</ref>
-* In late March 2026, Reform UK councillor Lynn Dean had the whip suspended after the anti-racism campaign group Hope Not Hate uncovered posts on an undisclosed social media account containing racist comments about Black people and Muslims; Dean said she had already decided to leave the party. She resigned as councillor for Knutton on 1 April 2026, weeks before she would have faced re-election, remaining a Staffordshire county councillor for May Bank and Wolstanton. The Knutton seat was left vacant until the 2026 borough election.<ref>{{cite news |last=Corrigan |first=Philip |title=Suspended Reform UK councillor resigns from Newcastle Borough Council |url=https://uk.news.yahoo.com/suspended-reform-uk-councillor-resigns-072456202.html |work=Yahoo News UK |date=1 April 2026 |access-date=3 September 2026}}</ref>
-
 ===By-elections===
-
-====Audley====
-
-The by-election in the Audley ward was held following the resignation of Labour councillor Sue Moffatt.<ref name="doubleResignation">{{Cite web | url = https://www.stokesentinel.co.uk/news/stoke-on-trent-news/double-resignation-rocks-labour-councillors-8628281 | title = Double resignation rocks Labour as councillors quit | last = Price | first = Richard | date = 27 July 2023 | website = Stoke-on-Trent Live | publisher = Reach plc | access-date = 20 November 2024}}</ref>
 
 {{Election box begin | title=Audley, 7 September 2023<ref name="nulbc189">{{cite web |date=7 September 2023 |title=By-election results declared |url=https://www.newcastle-staffs.gov.uk/news/article/189/by-election-results-declared |website=Newcastle-under-Lyme Borough Council |access-date=20 November 2024}}</ref>}}
 {{Election box winning candidate with party link|
@@ -1592,9 +1418,7 @@ The by-election in the Audley ward was held following the resignation of Labour 
 }}
  {{Election box end}}
 
-====Knutton====
-
-The by-election in Knutton was held following the resignation of Labour councillor Steph Talbot.<ref name="doubleResignation" />
+The by-election in the Audley ward was held following the resignation of Labour councillor Sue Moffatt.<ref name="doubleResignation">{{Cite web | url = https://www.stokesentinel.co.uk/news/stoke-on-trent-news/double-resignation-rocks-labour-councillors-8628281 | title = Double resignation rocks Labour as councillors quit | last = Price | first = Richard | date = 27 July 2023 | website = Stoke-on-Trent Live | publisher = Reach plc | access-date = 20 November 2024}}</ref>
 
 {{Election box begin | title=Knutton, 7 September 2023<ref name="nulbc189" />}}
 {{Election box winning candidate with party link|
@@ -1635,9 +1459,7 @@ The by-election in Knutton was held following the resignation of Labour councill
 }}
  {{Election box end}}
 
-====Madeley and Betley====
-
-The by-election to fill two seats in Madeley and Betley was held following the resignation of Conservative councillors Gary and Simon White,<ref name="candidatesSelected">{{Cite web | url = https://www.bbc.co.uk/news/articles/cw55g5d1ekwo | title = Candidates selected for by-election | last = Sutton | first = Jonathan | date = 9 June 2024 | website = BBC News | access-date = 20 November 2024}}</ref> and polled on the same day as the [[2024 United Kingdom general election|UK parliamentary General Election in 2024]].
+The by-election in Knutton was held following the resignation of Labour councillor Steph Talbot.<ref name="doubleResignation" />
 
 {{Election box begin | title=Madeley and Betley (2 seats), 4 July 2024<ref name="nulbc272">{{cite web |date=8 July 2024 |title=Double win for Conservatives in Borough Council by-elections |url=https://www.newcastle-staffs.gov.uk/news/article/272/double-win-for-conservatives-in-borough-council-by-elections |website=Newcastle-under-Lyme Borough Council |access-date=20 November 2024}}</ref>}}
 {{Election box winning candidate with party link|
@@ -1692,9 +1514,7 @@ The by-election to fill two seats in Madeley and Betley was held following the r
 }}
  {{Election box end}}
 
-====Town====
-
-The by-election in the Town ward was held following the resignation of Labour councillor Wendy Brockie.<ref name="campaignerWins">{{Cite web | url = https://www.stokesentinel.co.uk/news/stoke-on-trent-news/walleys-quarry-campaigner-wins-council-9889553 | title = Walleys Quarry campaigner wins council by-election for Labour | last = Corrigan | first = Philip | date = 24 January 2025 | website = Stoke-on-Trent Live | publisher = Reach plc | access-date = 7 February 2025}}</ref>
+The by-election to fill two seats in Madeley and Betley was held following the resignation of Conservative councillors Gary and Simon White,<ref name="candidatesSelected">{{Cite web | url = https://www.bbc.co.uk/news/articles/cw55g5d1ekwo | title = Candidates selected for by-election | last = Sutton | first = Jonathan | date = 9 June 2024 | website = BBC News | access-date = 20 November 2024}}</ref> and polled on the same day as the [[2024 United Kingdom general election|UK parliamentary General Election in 2024]].
 
 {{Election box begin | title=Town, 23 January 2025<ref name="nulbc347">{{cite web |date=23 January 2025 |title=Town ward by-election result |url=https://www.newcastle-staffs.gov.uk/news/article/347/town-ward-by-election-result |website=Newcastle-under-Lyme Borough Council |access-date=7 February 2025}}</ref>}}
 {{Election box winning candidate with party link|
@@ -1742,11 +1562,9 @@ The by-election in the Town ward was held following the resignation of Labour co
 }}
  {{Election box end}}
 
-====Knutton====
+The by-election in the Town ward was held following the resignation of Labour councillor Wendy Brockie.<ref name="campaignerWins">{{Cite web | url = https://www.stokesentinel.co.uk/news/stoke-on-trent-news/walleys-quarry-campaigner-wins-council-9889553 | title = Walleys Quarry campaigner wins council by-election for Labour | last = Corrigan | first = Philip | date = 24 January 2025 | website = Stoke-on-Trent Live | publisher = Reach plc | access-date = 7 February 2025}}</ref>
 
-The by-election in Knutton was held following the resignation of Labour councillor Robert Moss on 10 March 2025.<ref>{{cite web |title=Notice of Casual Vacancy: Knutton ward |url=https://www.newcastle-staffs.gov.uk/downloads/file/3010/notice-of-casual-vacancy |publisher=Newcastle-under-Lyme Borough Council |date=11 March 2025 |access-date=3 September 2026}}</ref>
-
-{{Election box begin | title=Knutton by-election: 1 May 2025<ref name="nulKnuttonMay25">{{cite web |title=Declaration of Result of Poll: Knutton ward |url=https://www.newcastle-staffs.gov.uk/downloads/file/3155/declaration-of-result-knutton |publisher=Newcastle-under-Lyme Borough Council |date=2 May 2025 |access-date=3 September 2026}}</ref>}}
+{{Election box begin | title=Knutton by-election: 1 May 2025}}
 {{Election box winning candidate with party link
    |party      = Reform UK
    |candidate  = Lynn Dean
@@ -1788,11 +1606,7 @@ The by-election in Knutton was held following the resignation of Labour councill
 }}
  {{Election box end}}
 
-====Loggerheads====
-
-The by-election in Loggerheads was held following the death of Conservative councillor Barry Panter on 15 February 2025.<ref>{{cite web |title=Notice of Casual Vacancy: Loggerheads ward |url=https://www.newcastle-staffs.gov.uk/downloads/file/3012/notice-of-casual-vacancy |publisher=Newcastle-under-Lyme Borough Council |date=21 March 2025 |access-date=3 September 2026}}</ref>
-
-{{Election box begin | title=Loggerheads by-election: 1 May 2025<ref>{{cite web |title=Declaration of Result of Poll: Loggerheads ward |url=https://www.newcastle-staffs.gov.uk/downloads/file/3154/declaration-of-result-loggerheads |publisher=Newcastle-under-Lyme Borough Council |date=2 May 2025 |access-date=3 September 2026}}</ref>}}
+{{Election box begin | title=Loggerheads by-election: 1 May 2025}}
 {{Election box winning candidate with party link
    |party      = Conservative Party (UK)
    |candidate  = Andrew Turnock
@@ -1826,6 +1640,10 @@ The by-election in Loggerheads was held following the death of Conservative coun
    |swing      = {{increase}}5.2
 }}
  {{Election box end}}
+
+===Changes of allegiance===
+
+Sue Beeston, elected as a Labour councillor, left the party in November 2023 to sit as an independent. She subsequently joined the Conservative Group. <ref>{{cite news |last1=Boothroyd |first1=David |title=Scottish Labour steels seat |url=https://www.localcouncils.co.uk/2023/11/scottish-labour-steels-seat/ |access-date=28 December 2023 |work=Local Councils |publisher=Thorncliffe |date=17 November 2023}}</ref>
 
 ==References==
 {{reflist}}

@@ -2,7 +2,7 @@
 {{Use dmy dates|date=July 2026}}
 {{Use British English|date=December 2013}}
 [[File:Newcastle-under-Lyme UK local election 2002.svg|thumb|Results of the 2002 Newcastle-under-Lyme Borough Council election]]
-'''Elections to Newcastle-under-Lyme Borough Council''' were held on 2 May 2002.  The whole council was up for election, with boundary changes since the [[2000 Newcastle-under-Lyme Council election|last election]] in 2000 that increased the number of seats by four. The [[Labour Party (UK)|Labour]] Party lost overall control of the council to [[no overall control]].
+Elections to [[Newcastle-under-Lyme Borough Council]] were held on 2 May 2002.  The whole council was up for election, with boundary changes since the [[2000 Newcastle-under-Lyme Council election|last election]] in 2000 that increased the number of seats by four. The [[Labour Party (UK)|Labour]] Party lost overall control of the council to [[no overall control]].
 
 Three seats in Thistleberry ward were vacant until a by-election in June.
 
@@ -48,7 +48,7 @@ Three seats in Thistleberry ward were vacant until a by-election in June.
   |gain       = 
   |loss       = 
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 0.9
   |votes      = 606
   |plus/minus = 
@@ -59,19 +59,19 @@ Three seats in Thistleberry ward were vacant until a by-election in June.
   |gain       = 
   |loss       = 
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 0.3
   |votes      = 198
   |plus/minus = 
 }}
 {{Election summary party|
-  |party      = Independent (politician)
+  |party      = Independent 
   |seats      = 0
   |gain       = 
   |loss       = 
   |net        = -1
-  |seats %    = 0
-  |votes %    = 0
+  |seats %    = 0.0
+  |votes %    = 0.0
   |votes      = 0
   |plus/minus = 
 }}

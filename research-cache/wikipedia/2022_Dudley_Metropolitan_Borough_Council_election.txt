@@ -22,7 +22,7 @@
 | leader1           = Patrick Harley
 | party1            = Conservative Party (UK)
 | leader_since1     = 
-| last_election1    = 46 seats, 57.1%
+| last_election1    = 46 seats, 56.9%
 | leaders_seat1     = 
 | seats_before1     = 45
 | seats1            = 13
@@ -30,21 +30,21 @@
 | seat_change1      = {{steady}}
 | popular_vote1     = 36,015
 | percentage1       = 48.6%
-| swing1            = {{decrease}} 8.5%
+| swing1            = {{decrease}} 8.3%
 <!-- Party 2 -->
 | image2            = [[File:No image wide.svg|95x50px|Blank]]
 | leader2           = Qadar Zada
 | party2            = Labour Party (UK)
 | leader_since2     = 
 | leaders_seat2     = 
-| last_election2    = 24 seats, 33.4%
+| last_election2    = 24 seats, 33.5%
 | seats_before2     = 23
 | seats2            = 12
 | seats_after2      = '''26'''
 | seat_change2      = {{increase}} 2
 | popular_vote2     = 31,452
 | percentage2       = 42.4%
-| swing2            = {{increase}} 9.0%
+| swing2            = {{increase}} 8.9%
 | map_image         = Dudley UK ward map 2022.svg
 | map_size          = 
 | map_alt           = 
@@ -71,6 +71,9 @@ The [[Local Government Act 1972]] created a two-tier system of metropolitan coun
 Dudley Council has variously been under Labour control, Conservative control and [[no overall control]] since it was established. The Conservatives controlled the council from the [[2004 Dudley Metropolitan Borough Council election|2004 election]] until Labour gained control in the [[2012 Dudley Metropolitan Borough Council election|2012 election]]. Labour lost overall control in the [[2016 Dudley Metropolitan Borough Council election|2016 election]] but continued to lead the council until 2017, when the Conservatives led the council, still without a majority. In the [[2021 Dudley Metropolitan Borough Council election|most recent election in 2021]], the Conservatives gained twelve seats at the expense of Labour and the [[UK Independence Party]] to hold an overall majority of seats, with 46 of the 72 total. Labour held 24 of the remaining seats, and there were two independents.<ref>{{Cite web |last=Farrington |first=Dayna |title=Full election results from Dudley Council as Conservatives gain power |url=https://www.expressandstar.com/news/politics/elections-west-midlands-mayor-pcc-council-2021/2021/05/07/dudley-councils-election-results--in-full/ |access-date=2022-03-26 |website=www.expressandstar.com |language=en}}</ref>
 
 Positions up for election in 2022 were last [[2018 Dudley Metropolitan Borough Council election|elected in 2018]]. In that election the Conservatives won 14 seats and Labour won 10.<ref>{{Cite web |title=Local Elections 2018 |url=https://www.dudley.gov.uk/council-community/elections/results-of-elections/elections-2018/ |access-date=2022-03-28 |website=www.dudley.gov.uk |language=en}}</ref>
+
+=== Council term ===
+The Labour Party suspended the councillor Zahir Islam in March 2022.<ref>{{Cite web |last=O'Brien |first=Lisa |title=Labour suspends Dudley councillor for six months after disciplinary investigation |url=https://www.expressandstar.com/news/politics/2022/03/24/labour-suspends-dudley-councillor-for-six-months-following-internal-disciplinary-investigation/ |access-date=2022-03-26 |website=www.expressandstar.com |language=en}}</ref> The Labour Against Antisemitism campaign had submitted a complaint against him in September 2021 over social media posts.<ref>{{Cite web |last=Storer |first=Rhi |date=2022-02-09 |title=Dudley councillor yet to be suspended by Labour over alleged antisemitism |url=https://www.birminghammail.co.uk/news/dudley-councillor-yet-suspended-labour-23034017 |access-date=2022-03-26 |website=BirminghamLive |language=en}}</ref>
 
 == Electoral process ==
 
@@ -134,7 +137,7 @@ Changes:
   |total seats % = 63.9
   |votes         = 36,015
   |votes %       = 48.6
-  |plus/minus    = -8.5
+  |plus/minus    = -8.3
 }}
 {{Election summary partial council net party|
   |party         = Labour Party (UK)
@@ -146,7 +149,7 @@ Changes:
   |total seats % = 36.1
   |votes         = 31,452
   |votes %       = 42.4
-  |plus/minus    = +9.0
+  |plus/minus    = +8.9
 }}
 {{Election summary partial council net party|
   |party         = Liberal Democrats (UK)
@@ -239,33 +242,33 @@ Seat change includes Halesowen South, which was last elected in 2021.
 An asterisk indicates an incumbent councillor.
 
 ===Amblecote===
-{{Election box begin | title=Amblecote<ref name="nomin">{{cite web |title=Local elections 2022: notice of election and ward vacancies |url=https://www.dudley.gov.uk/council-community/elections/local-election/ |website=Dudley Metropolitan Borough Council |archive-url=https://web.archive.org/web/20220928071515/https://www.dudley.gov.uk/council-community/elections/local-election/ |archive-date=28 September 2022 |url-status=dead |access-date=8 April 2022}}</ref><ref name="res">{{cite news |last1=Madeley |first1=Peter |title=Dudley Council election results in full as seats swap hands and one is decided by seven votes |url=https://www.expressandstar.com/news/politics/elections-2022/2022/05/06/dudley-council-election-results-in-full-as-seats-swap-hands-and-one-is-decided-by-seven-votes/ |publisher=Express and Star |date=6 May 2022 |archive-url=https://web.archive.org/web/20230223153636/https://www.expressandstar.com/news/politics/elections-2022/2022/05/06/dudley-council-election-results-in-full-as-seats-swap-hands-and-one-is-decided-by-seven-votes/ |archive-date=23 February 2023 |access-date=11 May 2022 |language=en |url-status=live}}</ref><ref name="dudley2022results">{{cite web |url=https://online.dudley.gov.uk/elections/local2022.asp |title=Dudley MBC Live Local Election Results 2022 |website=online.dudley.gov.uk |archive-url=https://web.archive.org/web/20230419184308/https://online.dudley.gov.uk/elections/local2022.asp |archive-date=19 April 2023 |url-status=live |access-date=4 August 2026}}</ref>}}
+{{Election box begin | title=Amblecote<ref name="nomin">{{cite web |title=STATEMENT OF PERSONS NOMINATED |url=https://www.dudley.gov.uk/council-community/elections/local-election/ |website=Dudley Metropolitan Borough Council |access-date=8 April 2022}}</ref><ref name="res">{{cite news |last1=Madeley |first1=Peter |title=Dudley Council election results in full as seats swap hands and one is decided by seven votes |url=https://www.expressandstar.com/news/politics/elections-2022/2022/05/06/dudley-council-election-results-in-full-as-seats-swap-hands-and-one-is-decided-by-seven-votes/ |access-date=11 May 2022 |work=Express and Star |date=6 May 2022 |language=en}}</ref>}}
 {{Election box winning candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Paul Bradley*
   |votes      = 1,644
-  |percentage = 56.53
+  |percentage = 56.7
   |change     = -1.3
 }}
 {{Election box candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Rhianna Parsons
   |votes      = 982
-  |percentage = 33.77
+  |percentage = 33.9
   |change     = +2.9
 }}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
   |candidate  = Ian Flynn 
   |votes      = 164
-  |percentage = 5.64
+  |percentage = 5.7
   |change     = +2.2
 }}
 {{Election box candidate with party link|
   |party      = Green Party of England and Wales
   |candidate  = Adrian Mabe 
   |votes      = 111
-  |percentage = 3.82
+  |percentage = 3.8
   |change     = +0.1
 }}
 {{Election box majority|
@@ -274,13 +277,9 @@ An asterisk indicates an incumbent councillor.
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 2,908
+  |votes      = 2,901
   |percentage = 29.0
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 7
-  |percentage = 0.24
 }}
 {{Election box hold with party link 
   |winner = Conservative Party (UK)
@@ -289,33 +288,33 @@ An asterisk indicates an incumbent councillor.
 {{Election box end}}
 
 ===Belle Vale===
-{{Election box begin | title=Belle Vale<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Belle Vale<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Peter Dobb*
   |votes      = 1,516
-  |percentage = 47.24
+  |percentage = 47.5
   |change     = -2.3
 }}
 {{Election box candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Savannah Southorn
   |votes      = 1,305
-  |percentage = 40.67
+  |percentage = 40.9
   |change     = +6.4
 }}
 {{Election box candidate with party link|
   |party      = Green Party of England and Wales
   |candidate  = John Payne 
   |votes      = 190
-  |percentage = 5.92
+  |percentage = 6.0
   |change     = -2.1
 }}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
   |candidate  = Sarah Furhuraire 
   |votes      = 179
-  |percentage = 5.58
+  |percentage = 5.6
   |change     = +1.9
 }}
 {{Election box majority|
@@ -324,13 +323,9 @@ An asterisk indicates an incumbent councillor.
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 3,209
+  |votes      = 3,190
   |percentage = 31.74
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 19
-  |percentage = 0.59
 }}
 {{Election box hold with party link 
   |winner = Conservative Party (UK)
@@ -339,33 +334,33 @@ An asterisk indicates an incumbent councillor.
 {{Election box end}}
 
 ===Brierley Hill===
-{{Election box begin | title=Brierley Hill<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Brierley Hill<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = John Martin
   |votes      = 1,132
-  |percentage = 46.62
+  |percentage = 47.0
   |change     = +12.2
 }}
 {{Election box candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Ben Corfield
   |votes      = 960
-  |percentage = 39.54
+  |percentage = 39.9
   |change     = -18.4
 }}
 {{Election box candidate with party link|
   |party      = Libertarian Party (UK)
   |candidate  = Wayne Lewis 
   |votes      = 226
-  |percentage = 9.31
+  |percentage = 9.4
   |change     = ''N/A''
 }}
 {{Election box candidate with party link|
   |party      = Reform UK
   |candidate  = Austin Ward 
   |votes      = 89
-  |percentage = 3.67
+  |percentage = 3.7
   |change     = +0.4
 }}
 {{Election box majority|
@@ -374,13 +369,9 @@ An asterisk indicates an incumbent councillor.
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 2,428
+  |votes      = 2,407
   |percentage = 24.0
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 21
-  |percentage = 0.82
 }}
 {{Election box hold with party link 
   |winner = Labour Party (UK)
@@ -391,19 +382,19 @@ An asterisk indicates an incumbent councillor.
 The incumbent councillor, Zafar Islam, was elected for the Labour Party but suspended in March 2022.<ref>{{cite news |last1=O'Brien |first1=Lisa |title=Labour suspends Dudley councillor for six months after disciplinary investigation |url=https://www.expressandstar.com/news/politics/2022/03/24/labour-suspends-dudley-councillor-for-six-months-following-internal-disciplinary-investigation/ |access-date=14 May 2022 |work=Express and Star |date=24 March 2022 |language=en}}</ref>
 
 ===Brockmoor and Pensnett===
-{{Election box begin | title=Brockmoor and Pensnett<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Brockmoor and Pensnett<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Judy Foster*
   |votes      = 1,527
-  |percentage = 64.29
+  |percentage = 64.9
   |change     = +30.6
 }}
 {{Election box candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Mark Webb
   |votes      = 826
-  |percentage = 34.78
+  |percentage = 35.1
   |change     = -9.9
 }}
 {{Election box majority|
@@ -412,13 +403,9 @@ The incumbent councillor, Zafar Islam, was elected for the Labour Party but susp
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 2,375
+  |votes      = 2,353
   |percentage = 23.88
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 22
-  |percentage = 0.93
 }}
 {{Election box hold with party link 
   |winner = Labour Party (UK)
@@ -428,19 +415,19 @@ The incumbent councillor, Zafar Islam, was elected for the Labour Party but susp
 {{Election box end}}
 
 ===Castle and Priory===
-{{Election box begin | title=Castle and Priory<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Castle and Priory<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Keiran Casey
   |votes      = 1,700
-  |percentage = 63.39
+  |percentage = 63.9
   |change     = +15.6
 }}
 {{Election box candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Mick Wolohan
   |votes      = 962
-  |percentage = 35.87
+  |percentage = 36.1
   |change     = -10.9
 }}
 {{Election box majority|
@@ -449,13 +436,9 @@ The incumbent councillor, Zafar Islam, was elected for the Labour Party but susp
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 2,682
+  |votes      = 2,662
   |percentage = 23.85
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 20
-  |percentage = 0.75
 }}
 {{Election box hold with party link 
   |winner = Labour Party (UK)
@@ -465,19 +448,19 @@ The incumbent councillor, Zafar Islam, was elected for the Labour Party but susp
 {{Election box end}}
 
 ===Coseley East===
-{{Election box begin | title=Coseley East<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Coseley East<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Marian Howard
   |votes      = 1,333
-  |percentage = 62.67
+  |percentage = 63.5
   |change     = +10.6
 }}
 {{Election box candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Matt Cook
   |votes      = 765
-  |percentage = 35.97
+  |percentage = 36.5
   |change     = -6.0
 }}
 {{Election box majority|
@@ -486,13 +469,9 @@ The incumbent councillor, Zafar Islam, was elected for the Labour Party but susp
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 2,127
+  |votes      = 2,098
   |percentage = 22.82
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 29
-  |percentage = 1.36
 }}
 {{Election box hold with party link 
   |winner = Labour Party (UK)
@@ -502,26 +481,26 @@ The incumbent councillor, Zafar Islam, was elected for the Labour Party but susp
 {{Election box end}}
 
 ===Cradley and Wollescote===
-{{Election box begin | title=Cradley and Wollescote<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Cradley and Wollescote<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Tim Crumpton*
   |votes      = 1,153
-  |percentage = 38.59
+  |percentage = 38.8
   |change     = ±0.0
 }}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
   |candidate  = Ryan Priest
   |votes      = 915
-  |percentage = 30.62
+  |percentage = 30.8
   |change     = +19.9
 }}
 {{Election box candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Jason Thorne
   |votes      = 905
-  |percentage = 30.29
+  |percentage = 30.4
   |change     = -13.6
 }}
 {{Election box majority|
@@ -530,13 +509,9 @@ The incumbent councillor, Zafar Islam, was elected for the Labour Party but susp
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 2,988
+  |votes      = 2,973
   |percentage = 31.46
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 15
-  |percentage = 0.50
 }}
 {{Election box hold with party link 
   |winner = Labour Party (UK)
@@ -546,21 +521,17 @@ The incumbent councillor, Zafar Islam, was elected for the Labour Party but susp
 {{Election box end}}
 
 ===Gornal===
-{{Election box begin | title=Gornal<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Gornal<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Bryn Challenor*
   |votes      = 1,882
-  |percentage = 65.23
+  |percentage = 65.9
   |change     = -2.5
 }}
-{{Election box candidate with party link||party=Labour Party (UK)|candidate=Karl Denning|votes=972|percentage=33.69|change=+8.7}}
+{{Election box candidate with party link||party=Labour Party (UK)|candidate=Karl Denning|votes=972|percentage=34.1|change=+8.7}}
 {{Election box majority||votes=910|percentage=31.8|change=}}
 {{Election box turnout||votes=2,854|percentage=28.48|change=}}
-{{Election box rejected|
-  |votes      = 31
-  |percentage = 1.07
-}}
 {{Election box hold with party link 
   |winner = Conservative Party (UK)
   |loser = 
@@ -569,26 +540,26 @@ The incumbent councillor, Zafar Islam, was elected for the Labour Party but susp
 {{Election box end}}
 
 ===Halesowen North===
-{{Election box begin | title=Halesowen North<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Halesowen North<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Hilary Bills
   |votes      = 1,850
-  |percentage = 56.85
+  |percentage = 57.1
   |change     = +14.4
 }}
 {{Election box candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Mitch Bolton
   |votes      = 1,231
-  |percentage = 37.83
+  |percentage = 38.0
   |change     = -16.3
 }}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
   |candidate  = Mollie Priest
   |votes      = 157
-  |percentage = 4.82
+  |percentage = 4.8
   |change     = +1.8
 }}
 {{Election box majority|
@@ -597,13 +568,9 @@ The incumbent councillor, Zafar Islam, was elected for the Labour Party but susp
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 3,254
+  |votes      = 3,238
   |percentage = 33.77
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 16
-  |percentage = 0.48
 }}
 {{Election box gain with party link 
   |winner = Labour Party (UK)
@@ -613,7 +580,7 @@ The incumbent councillor, Zafar Islam, was elected for the Labour Party but susp
 {{Election box end}}
 
 ===Halesowen South===
-{{Election box begin | title=Halesowen South<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Halesowen South<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Jonathan Elliott
@@ -636,7 +603,7 @@ The incumbent councillor, Zafar Islam, was elected for the Labour Party but susp
   |change     = +3.4
 }}
 {{Election box candidate with party link|
-  |party      = Labour and Co-operative
+  |party      = Labour Party (UK)
   |candidate  = Donella Russell
   |votes      = 874
   |percentage = 25.5
@@ -671,46 +638,43 @@ The incumbent councillor, Zafar Islam, was elected for the Labour Party but susp
 {{Election box turnout|
   |votes      = 3,429
   |percentage = 36.28
-  |change     =
+  |change     = 
 }}
-{{Election box rejected|
-  |votes      = 17
-  |percentage = 0.27
-}}
-{{Election box hold with party link
+{{Election box hold with party link 
   |winner = Conservative Party (UK)
   |loser =
-  |swing =
+  |swing = 
 }}
-{{Election box gain with party link
+{{Election box gain with party link 
   |winner = Conservative Party (UK)
   |loser = Independent politician
-  |swing =
+  |swing = 
 }}
+{{Election box end}}
 {{Election box end}}
 Ray Burston, the outgoing incumbent, was elected as a Conservative but had the whip withdrawn in December 2020.<ref>{{cite news |last1=Attwood |first1=Helen |title=Leader takes action against Halesowen councillor who called for people to ignore Covid rules |url=https://www.halesowennews.co.uk/news/18977630.council-leader-takes-action-ray-burston-called-people-ignore-covid-rules/ |access-date=14 May 2022 |work=Halesowen News |date=31 December 2020 |language=en}}</ref>
 
 ===Hayley Green and Cradley South===
-{{Election box begin | title=Hayley Green and Cradley South<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Hayley Green and Cradley South<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Andrea Goddard*
   |votes      = 1,686
-  |percentage = 57.29
+  |percentage = 57.7
   |change     = -8.4
 }}
 {{Election box candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Tony Barnsley
   |votes      = 1,056
-  |percentage = 35.88
+  |percentage = 36.1
   |change     = +10.4
 }}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
   |candidate  = Ethan Stafford
   |votes      = 180
-  |percentage = 6.12
+  |percentage = 6.2
   |change     = +0.4
 }}
 {{Election box majority|
@@ -719,13 +683,9 @@ Ray Burston, the outgoing incumbent, was elected as a Conservative but had the w
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 2,943
+  |votes      = 2,922
   |percentage = 32.57
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 21
-  |percentage = 0.82
 }}
 {{Election box hold with party link 
   |winner = Conservative Party (UK)
@@ -735,26 +695,26 @@ Ray Burston, the outgoing incumbent, was elected as a Conservative but had the w
 {{Election box end}}
 
 ===Kingswinford North and Wall Heath===
-{{Election box begin | title=Kingswinford North and Wall Heath<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Kingswinford North and Wall Heath<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Edward Lawrence*
   |votes      = 2,244
-  |percentage = 62.26
+  |percentage = 62.9
   |change     = +5.0
 }}
 {{Election box candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Sarah Daniel
   |votes      = 1,107
-  |percentage = 30.72
+  |percentage = 31.0
   |change     = +3.2
 }}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
   |candidate  = Jonathan Bramall
   |votes      = 219
-  |percentage = 6.08
+  |percentage = 6.1
   |change     = -0.8
 }}
 {{Election box majority|
@@ -763,13 +723,9 @@ Ray Burston, the outgoing incumbent, was elected as a Conservative but had the w
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 3,604
+  |votes      = 3,570
   |percentage = 37.08
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 34
-  |percentage = 0.94
 }}
 {{Election box hold with party link 
   |winner = Conservative Party (UK)
@@ -779,26 +735,26 @@ Ray Burston, the outgoing incumbent, was elected as a Conservative but had the w
 {{Election box end}}
 
 ===Kingswinford South===
-{{Election box begin | title=Kingswinford South<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Kingswinford South<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Patrick Harley*
   |votes      = 1,933
-  |percentage = 58.70
+  |percentage = 59.0
   |change     = +0.6
 }}
 {{Election box candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Simon Daniel
   |votes      = 979
-  |percentage = 29.73
+  |percentage = 29.9
   |change     = +3.3
 }}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
   |candidate  = Elizabeth Geeves
   |votes      = 363
-  |percentage = 11.02
+  |percentage = 11.1
   |change     = -3.9
 }}
 {{Election box majority|
@@ -807,13 +763,9 @@ Ray Burston, the outgoing incumbent, was elected as a Conservative but had the w
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 3,293
+  |votes      = 3,275
   |percentage = 32.93
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 18
-  |percentage = 0.55
 }}
 {{Election box hold with party link 
   |winner = Conservative Party (UK)
@@ -823,33 +775,33 @@ Ray Burston, the outgoing incumbent, was elected as a Conservative but had the w
 {{Election box end}}
 
 ===Lye and Stourbridge North===
-{{Election box begin | title=Lye and Stourbridge North<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Lye and Stourbridge North<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Pete Lowe*
   |votes      = 1,334
-  |percentage = 45.01
+  |percentage = 45.2
   |change     = +10.5
 }}
 {{Election box candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Lisa Clinton
   |votes      = 1,066
-  |percentage = 35.96
+  |percentage = 36.1
   |change     = -8.3
 }}
 {{Election box candidate with party link|
   |party      = Libertarian Party (UK)
   |candidate  = Gary Farmer
   |votes      = 280
-  |percentage = 9.45
+  |percentage = 9.5
   |change     = +1.0
 }}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
   |candidate  = Abdul Qadus
   |votes      = 274
-  |percentage = 9.24
+  |percentage = 9.3
   |change     = +1.9
 }}
 {{Election box majority|
@@ -858,13 +810,9 @@ Ray Burston, the outgoing incumbent, was elected as a Conservative but had the w
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 2,964
+  |votes      = 2,954
   |percentage = 32.38
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 10
-  |percentage = 0.34
 }}
 {{Election box hold with party link 
   |winner = Labour Party (UK)
@@ -874,19 +822,19 @@ Ray Burston, the outgoing incumbent, was elected as a Conservative but had the w
 {{Election box end}}
 
 ===Netherton, Woodside and St Andrew's===
-{{Election box begin | title=Netherton, Woodside and St Andrew's<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Netherton, Woodside and St Andrew's<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Elaine Taylor*
   |votes      = 1,556
-  |percentage = 61.07
+  |percentage = 61.6
   |change     = +18.7
 }}
 {{Election box candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Lynette Corfield
   |votes      = 971
-  |percentage = 38.11
+  |percentage = 38.4
   |change     = -10.0
 }}
 {{Election box majority|
@@ -895,13 +843,9 @@ Ray Burston, the outgoing incumbent, was elected as a Conservative but had the w
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 2,548
+  |votes      = 2,527
   |percentage = 25.23
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 21
-  |percentage = 0.82
 }}
 {{Election box hold with party link 
   |winner = Labour Party (UK)
@@ -911,33 +855,33 @@ Ray Burston, the outgoing incumbent, was elected as a Conservative but had the w
 {{Election box end}}
 
 ===Norton===
-{{Election box begin | title=Norton<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Norton<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Tony Creed
   |votes      = 1,953
-  |percentage = 53.16
+  |percentage = 53.5
   |change     = -9.1
 }}
 {{Election box candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Ellen Cobb
   |votes      = 1,157
-  |percentage = 31.49
+  |percentage = 31.7
   |change     = +12.2
 }}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
   |candidate  = David Sheppard
   |votes      = 312
-  |percentage = 8.49
+  |percentage = 8.6
   |change     = +1.7
 }}
 {{Election box candidate with party link|
   |party      = Green Party of England and Wales
   |candidate  = Andi Mohr
   |votes      = 227
-  |percentage = 6.18
+  |percentage = 6.2
   |change     = -2.7
 }}
 {{Election box majority|
@@ -946,13 +890,9 @@ Ray Burston, the outgoing incumbent, was elected as a Conservative but had the w
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 3,674
+  |votes      = 3,649
   |percentage = 38.74
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 25
-  |percentage = 0.68
 }}
 {{Election box gain with party link 
   |winner = Conservative Party (UK)
@@ -963,33 +903,33 @@ Ray Burston, the outgoing incumbent, was elected as a Conservative but had the w
 The incumbent councillor, Colin Elcock, was elected for the Conservative Party but was expelled in November 2020.<ref>{{cite news |title=Dudley councillor Colin Elcock breached conduct code with Islam tweets |url=https://www.bbc.co.uk/news/uk-england-birmingham-54919241 |access-date=14 May 2022 |work=BBC News |date=12 November 2020}}</ref>
 
 ===Pedmore and Stourbridge East===
-{{Election box begin | title=Pedmore and Stourbridge East<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Pedmore and Stourbridge East<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Angus Lees*
   |votes      = 1,953
-  |percentage = 54.49 
+  |percentage = 54.9 
   |change     = -7.9
 }}
 {{Election box candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Jason Griffin
   |votes      = 1,132
-  |percentage = 31.58
+  |percentage = 31.8
   |change     = +7.4
 }}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
   |candidate  = Simon Hanson
   |votes      = 386
-  |percentage = 10.77
+  |percentage = 10.9
   |change     = +6.6
 }}
 {{Election box candidate with party link|
   |party      = Libertarian Party (UK)
   |candidate  = Glen Wilson
   |votes      = 86
-  |percentage = 2.40
+  |percentage = 2.4
   |change     = -0.7
 }}
 {{Election box majority|
@@ -998,13 +938,9 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 3,584
+  |votes      = 3,557
   |percentage = 37.36
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 27
-  |percentage = 0.75
 }}
 {{Election box hold with party link 
   |winner = Conservative Party (UK)
@@ -1014,26 +950,26 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
 {{Election box end}}
 
 ===Quarry Bank and Dudley Wood===
-{{Election box begin | title=Quarry Bank and Dudley Wood<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Quarry Bank and Dudley Wood<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Chris Barnett*
   |votes      = 1,165
-  |percentage = 51.48
+  |percentage = 51.8
   |change     = +16.9
 }}
 {{Election box candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Claire Sullivan
   |votes      = 892
-  |percentage = 39.42
+  |percentage = 39.7
   |change     = -18.8
 }}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
   |candidate  = Richard Priest
   |votes      = 190
-  |percentage = 8.40
+  |percentage = 8.5
   |change     = +5.6
 }}
 {{Election box majority|
@@ -1042,13 +978,9 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 2,263
+  |votes      = 2,247
   |percentage = 22.52
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 16
-  |percentage = 0.48
 }}
 {{Election box hold with party link 
   |winner = Labour Party (UK)
@@ -1058,26 +990,26 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
 {{Election box end}}
 
 ===Sedgley===
-{{Election box begin | title=Sedgley<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Sedgley<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Shaun Keasey*
   |votes      = 1,979
-  |percentage = 64.53
+  |percentage = 65.0
   |change     = -8.5
 }}
 {{Election box candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Freya Ashworth
   |votes      = 967
-  |percentage = 31.53
+  |percentage = 31.8
   |change     = +9.2
 }}
 {{Election box candidate with party link|
   |party      = Libertarian Party (UK)
   |candidate  = Martin Day
   |votes      = 98
-  |percentage = 3.20
+  |percentage = 3.2
   |change     = -0.6
 }}
 {{Election box majority|
@@ -1086,13 +1018,9 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 3,067
+  |votes      = 3,044
   |percentage = 32.58
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 23
-  |percentage = 0.87
 }}
 {{Election box hold with party link 
   |winner = Conservative Party (UK)
@@ -1102,26 +1030,26 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
 {{Election box end}}
 
 ===St James's===
-{{Election box begin | title=St James's<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=St James's<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Sara Bothul
   |votes      = 1,218
-  |percentage = 46.17
+  |percentage = 46.4
   |change     = -7.4
 }}
 {{Election box candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Khurshid Ahmed*
   |votes      = 1,211
-  |percentage = 45.91
+  |percentage = 46.1
   |change     = +6.5
 }}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
   |candidate  = Allie Miller
   |votes      = 196
-  |percentage = 7.43
+  |percentage = 7.5
   |change     = +1.0
 }}
 {{Election box majority|
@@ -1130,13 +1058,9 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 2,638
+  |votes      = 2,625
   |percentage = 26.36
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 13
-  |percentage = 0.32
 }}
 {{Election box gain with party link 
   |winner = Conservative Party (UK)
@@ -1146,26 +1070,26 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
 {{Election box end}}
 
 ===St Thomas's===
-{{Election box begin | title=St Thomas's<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=St Thomas's<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Maz Qari
   |votes      = 1,637
-  |percentage = 49.34
+  |percentage = 49.6
   |change     = -1.7
 }}
 {{Election box candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Sajid Hanif
   |votes      = 1,441
-  |percentage = 43.43
+  |percentage = 43.6
   |change     = +2.4
 }}
 {{Election box candidate with party link|
   |party      = Trade Unionist and Socialist Coalition
   |candidate  = Nicola Fisher
   |votes      = 224
-  |percentage = 6.75
+  |percentage = 6.8
   |change     = +3.5
 }}
 {{Election box majority|
@@ -1174,13 +1098,9 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 3,318
+  |votes      = 3,302
   |percentage = 31.95
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 16
-  |percentage = 0.48
 }}
 {{Election box hold with party link 
   |winner = Labour Party (UK)
@@ -1190,19 +1110,19 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
 {{Election box end}}
 
 ===Upper Gornal and Woodsetton===
-{{Election box begin | title=Upper Gornal and Woodsetton<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Upper Gornal and Woodsetton<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Labour and Co-operative
   |candidate  = Adrian Hughes
   |votes      = 1,368
-  |percentage = 51.72
+  |percentage = 52.2
   |change     = +6.7
 }}
 {{Election box candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Chris Neale*
   |votes      = 1,254
-  |percentage = 47.41
+  |percentage = 47.8
   |change     = -0.7
 }}
 {{Election box majority|
@@ -1211,13 +1131,9 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 2,645
+  |votes      = 2,622
   |percentage = 26.94
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 23
-  |percentage = 0.87
 }}
 {{Election box gain with party link 
   |winner = Labour Party (UK)
@@ -1227,40 +1143,40 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
 {{Election box end}}
 
 ===Wollaston and Stourbridge Town===
-{{Election box begin | title=Wollaston and Stourbridge Town<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Wollaston and Stourbridge Town<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = [[Cat Eccles]]
   |votes      = 1,983
-  |percentage = 48.93
+  |percentage = 49.1
   |change     = +11.4
 }}
 {{Election box candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Nicolas Barlow*
   |votes      = 1,654
-  |percentage = 40.81
+  |percentage = 40.9
   |change     = -7.9
 }}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
-  |candidate  = Christopher Bramall
+  |candidate  = Chris Bramall
   |votes      = 276
-  |percentage = 6.81
+  |percentage = 6.8
   |change     = +3.1
 }}
 {{Election box candidate with party link|
   |party      = Freedom Alliance (UK)
   |candidate  = Ken Moore
   |votes      = 88
-  |percentage = 2.17
+  |percentage = 2.2
   |change     = ''N/A''
 }}
 {{Election box candidate with party link|
   |party      = Libertarian Party (UK)
   |candidate  = Max Lowe
   |votes      = 39
-  |percentage = 0.96
+  |percentage = 1.0
   |change     = -3.5
 }}
 {{Election box majority|
@@ -1269,13 +1185,9 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 4,053
+  |votes      = 4,040
   |percentage = 40.24
   |change     = 
-}}
-{{Election box rejected|
-  |votes      = 13
-  |percentage = 0.32
 }}
 {{Election box gain with party link 
   |winner = Labour Party (UK)
@@ -1285,26 +1197,26 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
 {{Election box end}}
 
 ===Wordsley===
-{{Election box begin | title=Wordsley<ref name="nomin" /><ref name="res" /><ref name="dudley2022results" />}}
+{{Election box begin | title=Wordsley<ref name="nomin" /><ref name="res" />}}
 {{Election box winning candidate with party link|
   |party      = Conservative Party (UK)
   |candidate  = Donna Harley*
   |votes      = 1,578
-  |percentage = 54.81
+  |percentage = 55.1
   |change     = -17.4
 }}
 {{Election box candidate with party link|
   |party      = Labour Party (UK)
   |candidate  = Keith Archer
   |votes      = 1,068
-  |percentage = 37.10
+  |percentage = 37.3
   |change     = +20.3
 }}
 {{Election box candidate with party link|
   |party      = Liberal Democrats (UK)
   |candidate  = Elaine Sheppard
   |votes      = 219
-  |percentage = 7.61
+  |percentage = 7.6
   |change     = +2.4
 }}
 {{Election box majority|
@@ -1313,23 +1225,16 @@ The incumbent councillor, Colin Elcock, was elected for the Conservative Party b
   |change     = 
 }}
 {{Election box turnout|
-  |votes      = 2,879
+  |votes      = 2,865
   |percentage = 29.71
   |change     = 
 }}
-{{Election box rejected|
-  |votes      = 14
-  |percentage = 0.49
-}}
-{{Election box hold with party link
+{{Election box hold with party link 
   |winner = Conservative Party (UK)
   |loser =
-  |swing =
+  |swing = 
 }}
 {{Election box end}}
-
-==Changes 2022–2023==
-* Late 2022: Gornal councillor Anne Millward was suspended by the Conservative group after criticising council leader Patrick Harley's decision to withdraw Dudley from the [[Black Country Plan]] (announced October 2022), and sat as an independent councillor for 21 days before being reinstated.<ref>{{cite news |last=Parkes |first=Thomas |title=Former council leader and Dudley mayor de-selected by Tories ahead of election |publisher=Express & Star |date=27 March 2023 |url=https://www.expressandstar.com/news/politics/2023/03/27/former-council-leader-and-dudley-mayor-de-selected-by-tories-ahead-of-election/ |archive-url=https://web.archive.org/web/20240224215902/https://www.expressandstar.com/news/politics/2023/03/27/former-council-leader-and-dudley-mayor-de-selected-by-tories-ahead-of-election/ |archive-date=24 February 2024 |access-date=3 August 2026 |url-status=live}}</ref>
 
 == References ==
 {{Reflist}}

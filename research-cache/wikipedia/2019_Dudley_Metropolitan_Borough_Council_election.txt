@@ -57,7 +57,7 @@
 | after_party = Conservative Party (UK)
 }}
 
-The '''2019 Dudley Metropolitan Borough Council election''' took place on 2 May 2019 to elect members of [[Dudley Metropolitan Borough Council]] in England.<ref name="dudley2019results">{{Cite web|url=https://online.dudley.gov.uk/elections/localelectionresults2019.htm|title=Dudley MBC Live Local Election Results 2019|website=online.dudley.gov.uk|archive-url=https://web.archive.org/web/20220405183436/https://online.dudley.gov.uk/elections/localelectionresults2019.htm|archive-date=5 April 2022|url-status=live|access-date=3 August 2026}}</ref> This was on the same day as other [[2019 United Kingdom local elections|local elections]].
+The '''2019 Dudley Metropolitan Borough Council election''' took place on 2 May 2019 to elect members of [[Dudley Metropolitan Borough Council]] in England.<ref>{{Cite web|url=https://online.dudley.gov.uk/elections/localelectionresults2019.htm|title=Dudley MBC Live Local Election Results 2019|website=online.dudley.gov.uk}}</ref> This was on the same day as other [[2019 United Kingdom local elections|local elections]].
 
 ==Results summary==
 
@@ -191,15 +191,15 @@ The '''2019 Dudley Metropolitan Borough Council election''' took place on 2 May 
    |candidate  = Ian Flynn
    |votes      = 165
    |percentage =6.2
-   |change     =
+   |change     = 
 }}
 {{Election box majority
-   |votes      = 338
-   |percentage =
-   |change     =
+   |votes      = 
+   |percentage = 
+   |change     = 
  }}
 {{Election box turnout
-   |votes      =
+   |votes      = 
    |percentage = 26.1
    |change     = 
  }}
@@ -519,7 +519,7 @@ The '''2019 Dudley Metropolitan Borough Council election''' took place on 2 May 
    |party      = UKIP
    |candidate  = Matt Jones
    |votes      = 934
-   |percentage =29.7
+   |percentage =29.8
    |change     = 
 }}
  {{Election box candidate with party link
@@ -613,7 +613,7 @@ The '''2019 Dudley Metropolitan Borough Council election''' took place on 2 May 
 }}
  {{Election box candidate
    |party      = Black Country Party
-   |candidate  = Nicholas Gregory
+   |candidate  = Gergory Andrew
    |votes      = 512
    |percentage =15.5
    |change     = 
@@ -730,12 +730,12 @@ The '''2019 Dudley Metropolitan Borough Council election''' took place on 2 May 
 }}
 {{Election box majority
    |votes      = 1,410
-   |percentage =
-   |change     =
+   |percentage = 
+   |change     = 
  }}
 {{Election box turnout
-   |votes      =
-   |percentage = 31.1
+   |votes      = 
+   |percentage = 33.1
    |change     = 
  }}
 {{Election box hold with party link
@@ -924,7 +924,7 @@ The '''2019 Dudley Metropolitan Borough Council election''' took place on 2 May 
    |party      = Labour Party (UK)
    |candidate  = Andrew Tromans
    |votes      = 770
-   |percentage =20.4
+   |percentage =20.5
    |change     = 
 }}
  {{Election box candidate with party link
@@ -1000,7 +1000,7 @@ The '''2019 Dudley Metropolitan Borough Council election''' took place on 2 May 
    |party      = Liberal Democrats (UK)
    |candidate  = Simon Hanson
    |votes      = 296
-   |percentage =8.4
+   |percentage =8.5
    |change     = 
 }}
  {{Election box candidate with party link
@@ -1128,7 +1128,7 @@ The '''2019 Dudley Metropolitan Borough Council election''' took place on 2 May 
 }}
  {{Election box candidate with party link
    |party      = Conservative Party (UK)
-   |candidate  = Malcolm Davis
+   |candidate  = Davis Malcolm
    |votes      = 529
    |percentage =22.0
    |change     = 
@@ -1137,7 +1137,7 @@ The '''2019 Dudley Metropolitan Borough Council election''' took place on 2 May 
    |party      = UKIP
    |candidate  = Mick Forsyth
    |votes      = 388
-   |percentage =16.1
+   |percentage =16.2
    |change     = 
 }}
  {{Election box candidate
@@ -1240,7 +1240,7 @@ The '''2019 Dudley Metropolitan Borough Council election''' took place on 2 May 
    |party      = Black Country Party
    |candidate  = Damian Corfield
    |votes      = 856
-   |percentage =32.6
+   |percentage =32.7
    |change     = 
 }}
  {{Election box candidate with party link
