@@ -4,7 +4,8 @@
 {{Use British English|date=March 2016}}
 {{Infobox election
 | election_name      = 2016 Leeds City Council election
-| country            = England
+| country = West Yorkshire
+| flag_image = Coat of Arms of Leeds City Council.svg
 | type               = Parliamentary
 | ongoing            = no
 | party_colour       = yes

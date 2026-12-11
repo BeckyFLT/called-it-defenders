@@ -92,9 +92,9 @@
 | title = [[Leader of the council|Leader]]
 | posttitle = Leader after election
 | before_election = Philip Jackson
-| before_party = [[Conservative Party (UK)|Conservative]]<br>[[No overall control]]{{efn|Conservative minority.}}
+| before_party = [[Conservative Party (UK)|Conservative]]<br />[[No overall control]]{{efn|Conservative minority.}}
 | after_election = Oliver Freeston
-| after_party = [[Reform UK|Reform]]<br>[[No overall control]]{{efn|Reform minority.}}
+| after_party = [[Reform UK|Reform]]<br />[[No overall control]]{{efn|Reform minority.}}
 }}
 
 The '''2026 North East Lincolnshire Council election''' was held on 7 May 2026, alongside the [[2026 United Kingdom local elections|other local elections across the United Kingdom]] being held on the same day, to elect 15 of 42 members of [[North East Lincolnshire Council]].<ref>{{Cite web |title=Election dates and results |url=https://www.nelincs.gov.uk/your-council/elections-and-voting/election-dates-and-results/ |access-date=2026-01-27 |website=NELC |language=en}}</ref>
@@ -310,7 +310,7 @@ In [[2024 North East Lincolnshire Council election|2024]], the Conservatives los
 | [[Labour Party (UK)|Labour]] 
 | Yes
 |-
-| align="left" | '''Humberston &<br>New Waltham'''
+| align="left" | '''Humberston &<br />New Waltham'''
 | align="left" | Stephen Harness
 ! style="background-color: {{party color|Conservative Party (UK)}}" |
 | [[Conservative Party (UK)|Conservative]] 
@@ -708,8 +708,7 @@ Incumbents are marked with an asterisk (*).
  {{Election box end}}
 
 ===Humberston & New Waltham===
-
-{{Election box begin | title=Humberston & New Waltham<ref name="auto">{{Cite web|url=https://www.nelincs.gov.uk/your-council/elections-and-voting/election-dates-and-results/local-elections/|title=Local elections|accessdate=17 May 2026}}</ref>}}
+{{Election box begin | title=Humberston & New Waltham<ref name="auto">{{Cite web|url=https://www.nelincs.gov.uk/your-council/elections-and-voting/election-dates-and-results/local-elections/|title=Local elections|website=Nelincs.gov.uk|access-date=17 May 2026}}</ref>}}
  {{Election box winning candidate with party link
    |party      = Reform UK
    |candidate  = Simon Taylor
@@ -1330,9 +1329,8 @@ Incumbents are marked with an asterisk (*).
  {{Election box end}}
 
 == Post-election changes ==
-
 ===Croft Baker by-election===
-{{Election box begin|title=Croft Baker by-election: 12 November 2026 <ref>https://www.nelincs.gov.uk/assets/uploads/2026/10/Statement-of-Persons-Nominated-Notice-of-Poll-and-Polling-Locations.pdf/</ref>}}
+{{Election box begin|title=Croft Baker by-election: 12 November 2026<ref>[https://www.nelincs.gov.uk/assets/uploads/2026/10/Statement-of-Persons-Nominated-Notice-of-Poll-and-Polling-Locations.pdf/] {{dead link|date=December 2026}}</ref>}}
 {{Election box winning candidate with party link
  |party       = Reform UK
  |candidate   = Melissa Grice
@@ -1393,7 +1391,7 @@ Incumbents are marked with an asterisk (*).
 {{Election box end}}
 
 ===Sidney Sussex by-election===
-{{Election box begin|title=Sidney Sussex by-election: 12 January 2027<ref>https://whocanivotefor.co.uk/elections/local.north-east-lincolnshire.sidney-sussex.by.2027-01-12/sidney-sussex/</ref>}}
+{{Election box begin|title=Sidney Sussex by-election: 12 January 2027<ref>{{Cite web|url=https://whocanivotefor.co.uk/elections/local.north-east-lincolnshire.sidney-sussex.by.2027-01-12/sidney-sussex/|title=North East Lincolnshire local election: The 1 candidates in Sidney Sussex|website=Whocanivotefor.co.uk|access-date=8 December 2026}}</ref>}}
 {{Election box candidate with party link
   |party      = Restore Britain
   |candidate  = Michael Walker

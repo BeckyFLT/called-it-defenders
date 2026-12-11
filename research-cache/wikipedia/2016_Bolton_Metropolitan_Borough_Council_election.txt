@@ -239,49 +239,17 @@ After the election, the total composition of the council was as follows:
 {{Election box begin | title = Breightmet ward}}
 {{Election box winning candidate with party link|
  |party      = Labour Party (UK)
- |candidate  = Debrorah Newall
+ |candidate  = Debbie Newall
  |votes      = 1,230
  |percentage = 35.8
  |change     = -5.1
 }}
-{{Election box candidate with party link|
- |party      = UKIP
- |candidate  = Harry Lamb
- |votes      = 1,130
- |percentage = 32.9
- |change     = +5.5
-}}
-{{Election box candidate with party link|
- |party      = Conservative Party (UK)
- |candidate  = Sandra MacNeill
- |votes      = 888
- |percentage = 25.9
- |change     = +1.2
-}}
-{{Election box candidate with party link|
- |party      = Liberal Democrats (UK)
- |candidate  = Stephen Howarth
- |votes      = 94
- |percentage = 2.7
- |change     = +0.0
-}}
-{{Election box candidate with party link|
- |party      = Green Party of England and Wales
- |candidate  = Pamela Spurling
- |votes      = 89
- |percentage = 2.6
- |change     = -1.6
-}}
-{{Election box majority|
-  |votes      = 100
-  |percentage = 2.9
-  |change     = -10.6
-}}
-{{Election box turnout|
-  |votes      = 3,431
-  |percentage = 37.0
-  |change     = -22.3
-}}
+{{Election box candidate with party link||party=UKIP|candidate=Harry Lamb|votes=1,130|percentage=32.9|change=+5.5}}
+{{Election box candidate with party link||party=Conservative Party (UK)|candidate=Sandra MacNeill|votes=888|percentage=25.9|change=+1.2}}
+{{Election box candidate with party link||party=Liberal Democrats (UK)|candidate=Stephen Howarth|votes=94|percentage=2.7|change=+0.0}}
+{{Election box candidate with party link||party=Green Party of England and Wales|candidate=Pamela Spurling|votes=89|percentage=2.6|change=-1.6}}
+{{Election box majority||votes=100|percentage=2.9|change=-10.6}}
+{{Election box turnout||votes=3,431|percentage=37.0|change=-22.3}}
 {{Election box hold with party link|
  |winner = Labour Party (UK)
  |swing = Labour to UKIP 5.3

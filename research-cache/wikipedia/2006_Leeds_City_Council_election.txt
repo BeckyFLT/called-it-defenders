@@ -3,7 +3,8 @@
 {{Use British English|date=November 2013}}
 {{Infobox election
 | election_name      = 2006 Leeds City Council election
-| country            = England
+| country = West Yorkshire
+| flag_image = Coat of Arms of Leeds City Council.svg
 | type               = Parliamentary
 | ongoing            = no
 | party_colour       = yes
