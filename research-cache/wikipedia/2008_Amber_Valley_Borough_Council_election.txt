@@ -2,7 +2,7 @@
 {{Use dmy dates|date=March 2025}}
 {{Use British English|date=November 2013}}
 [[File:Amber-Valley 2008 election map.png|thumb|300px|right|Map of the results of the 2008 Amber Valley council election. [[Conservative Party (UK)|Conservatives]] in blue, [[Labour Party (UK)|Labour]] in red and [[British National Party]] in dark blue. Wards in grey were not contested in 2008.]]
-'''Elections to [[Amber Valley]] Borough Council''' in [[Derbyshire]], England were held on 1 May 2008.  One third of the council was up for election and the [[Conservative Party (UK)|Conservative]] Party held overall control of the council.
+Elections to [[Amber Valley Borough Council]] in [[Derbyshire]], England were held on 1 May 2008.  One third of the council was up for election and the [[Conservative Party (UK)|Conservative]] Party held overall control of the council.
 
 The election saw the [[British National Party]] gain two seats from the [[Labour Party (UK)|Labour Party]] in [[Heanor]] West and Heanor East and come within one vote in Heanor and Loscoe [[Wards of the United Kingdom|ward]].<ref name=gains>{{cite web| url = http://www.ripleyandheanornews.co.uk/news/BNP-gains-in-Amber-Valley.4044402.jp | title = BNP gains in Amber Valley local election | access-date = 2008-08-07 | date = 2008-05-06 | publisher = Ripley & Heanor News.co.uk}}</ref>
 
@@ -23,7 +23,7 @@ After the election, the composition of the council was:
   |seats %    = 60.0
   |votes %    = 47.8
   |votes      = 11,489
-  |plus/minus = -0.7%
+  |plus/minus = -0.7
 }}
 {{Election summary party
   |party      = Labour Party (UK)
@@ -34,7 +34,7 @@ After the election, the composition of the council was:
   |seats %    = 26.7
   |votes %    = 32.9
   |votes      = 7,916
-  |plus/minus = +3.5%
+  |plus/minus = +3.5
 }}
 {{Election summary party
   |party      = British National Party
@@ -45,7 +45,7 @@ After the election, the composition of the council was:
   |seats %    = 13.3
   |votes %    = 12.2
   |votes      = 2,936
-  |plus/minus = +7.4%
+  |plus/minus = +7.4
 }}
 {{Election summary party
   |party      = Liberal Democrats (UK)
@@ -53,10 +53,10 @@ After the election, the composition of the council was:
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 5.1
   |votes      = 1,222
-  |plus/minus = -8.0%
+  |plus/minus = -8.0
 }}
 {{Election summary party
   |party      = Green Party of England and Wales
@@ -64,10 +64,10 @@ After the election, the composition of the council was:
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 2.1
   |votes      = 494
-  |plus/minus = +0.9%
+  |plus/minus = +0.9
 }}
 {{Election box end}}
 

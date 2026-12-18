@@ -2,7 +2,7 @@
 {{Use dmy dates|date=December 2023}}
 {{Use British English|date=November 2013}}
 [[File:Amber-Valley 2007 election map.png|thumb|300px|right|Map of the results of the 2007 Amber Valley council election. [[Conservative Party (UK)|Conservatives]] in blue and [[Labour Party (UK)|Labour]] in red. Wards in grey were not contested in 2007.]]
-'''Elections to [[Amber Valley]] Borough Council''' were held on 3 May 2007.  One third of the council was up for election and the [[Conservative Party (UK)|Conservative]] Party held overall control of the council.  Overall turnout was 37.7%.
+Elections to [[Amber Valley Borough Council]] were held on 3 May 2007.  One third of the council was up for election and the [[Conservative Party (UK)|Conservative]] Party held overall control of the council.  Overall turnout was 37.7%.
 
 After the election, the composition of the council was:
 *[[Conservative Party (UK)|Conservative]] 28
@@ -20,7 +20,7 @@ After the election, the composition of the council was:
   |seats %    = 86.7
   |votes %    = 48.5
   |votes      = 10,503
-  |plus/minus = +5.3%
+  |plus/minus = +5.3
 }}
 {{Election summary party|
   |party      = Labour Party (UK)
@@ -31,7 +31,7 @@ After the election, the composition of the council was:
   |seats %    = 13.3
   |votes %    = 29.4
   |votes      = 6,378
-  |plus/minus = -10.0%
+  |plus/minus = -10.0
 }}
 {{Election summary party|
   |party      = Liberal Democrats (UK)
@@ -39,10 +39,10 @@ After the election, the composition of the council was:
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 13.1
   |votes      = 2,848
-  |plus/minus = +13.1%
+  |plus/minus = +13.1
 }}
 {{Election summary party|
   |party      = British National Party
@@ -50,10 +50,10 @@ After the election, the composition of the council was:
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 4.8
   |votes      = 1,048
-  |plus/minus = +0.1%
+  |plus/minus = +0.1
 }}
 {{Election summary party|
   |party      = Independent (politician)
@@ -61,10 +61,10 @@ After the election, the composition of the council was:
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 2.9
   |votes      = 634
-  |plus/minus = +2.9%
+  |plus/minus = +2.9
 }}
 {{Election summary party|
   |party      = Green Party of England and Wales
@@ -72,10 +72,10 @@ After the election, the composition of the council was:
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 1.2
   |votes      = 260
-  |plus/minus = +0.1%
+  |plus/minus = +0.1
 }}
 {{Election box end}}
 

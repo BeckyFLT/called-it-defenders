@@ -1393,6 +1393,41 @@ Incumbents are marked with an asterisk (*).
 ===Sidney Sussex by-election===
 {{Election box begin|title=Sidney Sussex by-election: 12 January 2027<ref>{{Cite web|url=https://whocanivotefor.co.uk/elections/local.north-east-lincolnshire.sidney-sussex.by.2027-01-12/sidney-sussex/|title=North East Lincolnshire local election: The 1 candidates in Sidney Sussex|website=Whocanivotefor.co.uk|access-date=8 December 2026}}</ref>}}
 {{Election box candidate with party link
+  |party      = Green Party of England and Wales
+  |candidate  = Leon Brown
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Conservative Party (UK)
+  |candidate  = Graham Critchley
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Liberal Democrats (UK, 2025)
+  |candidate  = Zachary Kellerman
+  |votes      =
+  |percentage = 
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Labour Party (UK)
+  |candidate  = Janet Mager
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
+  |party      = Reform UK
+  |candidate  = Helen Ramsdale
+  |votes      =
+  |percentage =
+  |change     =
+}}
+{{Election box candidate with party link
   |party      = Restore Britain
   |candidate  = Michael Walker
   |votes      =

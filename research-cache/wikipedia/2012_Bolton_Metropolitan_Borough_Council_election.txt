@@ -195,63 +195,15 @@ All three seats were up for election. Dean stood again for election in 2014, Has
  |percentage = 16.5
  |change     = 
 }}
-{{Election box candidate with party link|
- |party      = Labour Party (UK)
- |candidate  = Steve Rigby
- |votes      = 1,035 
- |percentage = 10.8
- |change     = 
-}}
-{{Election box candidate with party link|
- |party      = Labour Party (UK)
- |candidate  = Deborah Susan Newall
- |votes      = 1,031 
- |percentage = 10.7
- |change     = 
-}}
-{{Election box candidate with party link|
- |party      = Labour Party (UK)
- |candidate  = Asha Ali Ismail
- |votes      = 906 
- |percentage = 9.4
- |change     = 
-}}
-{{Election box candidate with party link|
- |party      = Liberal Democrats (UK)
- |candidate  = Stephen Frederick Howarth
- |votes      = 447 
- |percentage = 4.6
- |change     = 
-}}
-{{Election box candidate with party link|
- |party      = Liberal Democrats (UK)
- |candidate  = Norman Peacock
- |votes      = 424 
- |percentage = 4.4
- |change     = 
-}}
-{{Election box candidate with party link|
- |party      = Liberal Democrats (UK)
- |candidate  = Gabrielle McDowall
- |votes      = 291 
- |percentage = 3.0
- |change     = 
-}}
-{{Election box majority|
-  |votes      = (Hall) 922
-  |percentage = 
-  |change     = 
-}}
-{{Election box majority|
-  |votes      = (Haslam) 913
-  |percentage = 
-  |change     = 
-}}
-{{Election box majority|
-  |votes      = (Dean) 549
-  |percentage = 
-  |change     = 
-}}
+{{Election box candidate with party link||party=Labour Party (UK)|candidate=Steve Rigby|votes=1,035|percentage=10.8|change=}}
+{{Election box candidate with party link||party=Labour Party (UK)|candidate=Debbie Newall|votes=1,031|percentage=10.7|change=}}
+{{Election box candidate with party link||party=Labour Party (UK)|candidate=Asha Ali Ismail|votes=906|percentage=9.4|change=}}
+{{Election box candidate with party link||party=Liberal Democrats (UK)|candidate=Stephen Frederick Howarth|votes=447|percentage=4.6|change=}}
+{{Election box candidate with party link||party=Liberal Democrats (UK)|candidate=Norman Peacock|votes=424|percentage=4.4|change=}}
+{{Election box candidate with party link||party=Liberal Democrats (UK)|candidate=Gabrielle McDowall|votes=291|percentage=3.0|change=}}
+{{Election box majority||votes=(Hall) 922|percentage=|change=}}
+{{Election box majority||votes=(Haslam) 913|percentage=|change=}}
+{{Election box majority||votes=(Dean) 549|percentage=|change=}}
 {{Election box hold with party link no swing|
  |winner = Conservative Party (UK)
 }}

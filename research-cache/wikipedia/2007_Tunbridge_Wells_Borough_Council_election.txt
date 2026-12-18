@@ -21,7 +21,7 @@ The results saw the [[Labour Party (UK)|Labour Party]] lose its last [[councillo
   |seats %    = 93.8
   |votes %    = 57.2
   |votes      = 13,455
-  |plus/minus = −1.7%
+  |plus/minus = −1.7
 }}
 {{Election summary party
   |party      = Liberal Democrats (UK)
@@ -32,7 +32,7 @@ The results saw the [[Labour Party (UK)|Labour Party]] lose its last [[councillo
   |seats %    = 6.3
   |votes %    = 27.9
   |votes      = 6,571
-  |plus/minus = −3.7%
+  |plus/minus = −3.7
 }}
 {{Election summary party
   |party      = UK Independence Party
@@ -40,10 +40,10 @@ The results saw the [[Labour Party (UK)|Labour Party]] lose its last [[councillo
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 6.3
   |votes      = 1,482
-  |plus/minus = +4.6%
+  |plus/minus = +4.6
 }}
 {{Election summary party
   |party      = Labour Party (UK)
@@ -51,10 +51,10 @@ The results saw the [[Labour Party (UK)|Labour Party]] lose its last [[councillo
   |gain       = 0
   |loss       = 1
   |net        = −1
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 5.9
   |votes      = 1,391
-  |plus/minus = +0.3%
+  |plus/minus = +0.3
 }}
 {{Election summary party
   |party      = Green Party of England and Wales
@@ -62,10 +62,10 @@ The results saw the [[Labour Party (UK)|Labour Party]] lose its last [[councillo
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 2.0
   |votes      = 469
-  |plus/minus = −0.2%
+  |plus/minus = −0.2
 }}
 {{Election summary party
   |party      = Independent politician
@@ -73,10 +73,10 @@ The results saw the [[Labour Party (UK)|Labour Party]] lose its last [[councillo
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 0.7
   |votes      = 164
-  |plus/minus = +0.7%
+  |plus/minus = +0.7
 }}
 {{Election box end}}
 

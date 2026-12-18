@@ -1,0 +1,183 @@
+{{short description|1990 English local government election}}
+{{Use dmy dates|date=December 2026}}
+{{Use British English|date=December 2026}}
+{{Main|Tunbridge Wells Borough Council elections}}
+
+{{Infobox election
+| election_name     = 1990 Tunbridge Wells Borough Council election
+| country           = Kent
+| flag_image        = Coat of arms of Royal Tunbridge Wells.svg
+| type              = parliamentary
+| previous_election = 1988 Tunbridge Wells Borough Council election
+| previous_year     = 1988
+| outgoing_members  = 
+| election_date     = {{Start date|1990|5|3|df=y}}
+| ongoing           = no
+| elected_members   = 
+| next_election     = 1991 Tunbridge Wells Borough Council election
+| next_year         = 1991
+| seats_for_election= 16 out of 48 seats to [[Tunbridge Wells Borough Council]]
+| majority_seats    = 25
+| opinion_polls     = 
+| registered        = 
+| turnout           = 
+<!-- Party 1 -->
+| image1            = {{eppt|Conservative Party (UK)|}}
+| leader1           = 
+| party1            = Conservative Party (UK)
+| leader_since1     = 
+| leaders_seat1     = 
+| last_election1    = 36 seats, 50.1%
+| seats_before1     = 
+| seats1            = 7
+| seats_after1      = '''31'''
+| seat_change1      = {{decrease}} 5
+| popular_vote1     = 11,295
+| percentage1       = 37.8%
+| swing1            = {{decrease}} 12.3%
+| seats_needed1     = 
+<!-- Party 2 -->
+| image2            = {{eppt|Liberal Democrats (UK)|}}
+| leader2           = 
+| party2            = Liberal Democrats (UK)
+| leader_since2     = 
+| leaders_seat2     = 
+| last_election2    = 10 seats, 33.3%
+| seats_before2     = 
+| seats2            = 6
+| seats_after2      = '''12'''
+| seat_change2      = {{increase}} 2
+| popular_vote2     = 9,418
+| percentage2       = 31.5%
+| swing2            = {{decrease}} 1.8%
+| seats_needed2     = 
+<!-- Party 4 -->
+| image4            = {{eppt|Labour Party (UK)|}}
+| leader4           = 
+| party4            = Labour Party (UK)
+| leader_since4     =
+| leaders_seat4     = 
+| last_election4    = 1 seat, 14.0%
+| seats_before4     = 
+| seats4            = 3
+| seats_after4      = '''4'''
+| seat_change4      = {{increase}} 3
+| popular_vote4     = 8,175
+| percentage4       = 27.4%
+| swing4            = {{increase}} 13.4%
+| seats_needed4     = 
+<!-- Party 5 -->
+| image5            = {{eppt|Independent politician|}}
+| leader5           = 
+| party5            = Independent politician
+| leader_since5     = 
+| leaders_seat5     = 
+| last_election5    = 1 seat, 0.6%
+| seats_before5     = 
+| seats5            = 0
+| seats_after5      = '''1'''
+| seat_change5      = {{steady}}
+| popular_vote5     = 108
+| percentage5       = 0.4%
+| swing5            = {{decrease}} 0.2%
+| seats_needed5     = 
+| map_image         = Tunbridge Wells UK ward map 1990.svg
+| map_size          = 
+| map_alt           = 
+| map               = 
+| map_caption       = Winner of each seat at the 1990 Tunbridge Wells Borough Council election.
+| title = Control
+| posttitle = Control after election
+| before_election = 
+| before_party = Conservative Party (UK)
+| after_election = 
+| after_party = Conservative Party (UK)
+}}
+
+The '''1990 Tunbridge Wells Borough Council election''' took place on 3 May 1990 to elect members of [[Tunbridge Wells Borough Council]] in [[Kent]], [[England]]. This was on the same day as other [[1990 United Kingdom local elections|local elections]].
+
+==Summary==
+
+===Election result===
+
+{{Election summary partial council net begin|title = 1990 Tunbridge Wells Borough Council election<ref>{{Cite web|first=Colin |last=Rallings |author-link=Colin Rallings |first2=Michael |last2=Thrasher |author2-link=Michael Thrasher |url=https://www.electionscentre.co.uk/wp-content/uploads/2015/06/Tunbridge-Wells-1973-2012.pdf |title=Tunbridge Wells Borough Council Election Results 1973-2011 |pages=9 |date= |access-date=13 December 2026 |work= |publisher=The Elections Centre, [[University of Plymouth]] |place= |archive-url=https://web.archive.org/web/20261213181657/https://www.electionscentre.co.uk/wp-content/uploads/2015/06/Tunbridge-Wells-1973-2012.pdf |archive-date= 13 December 2026}}</ref><ref>{{Cite web|first=Colin |last=Rallings |author-link=Colin Rallings |first2=Michael |last2=Thrasher |author2-link=Michael Thrasher |url=https://www.electionscentre.co.uk/wp-content/uploads/2016/03/composition_calc.html |website=electionscentre.co.uk |title=Composition calculator |pages= |date= |access-date=5 September 2026 |work= |publisher=The Elections Centre, [[University of Plymouth]] |place= |archive-url=https://web.archive.org/web/20260820234317/https://www.electionscentre.co.uk/wp-content/uploads/2016/03/composition_calc.html |archive-date=20 August 2026 }}</ref>}}
+{{Election summary partial council net party|
+  |party         = Conservative Party (UK)
+  |candidates    = 16
+  |seats         = 7
+  |net           = {{decrease}} 5
+  |seats %       = 43.8
+  |other seats   = 24
+  |total seats   = '''31'''
+  |total seats % = 64.6
+  |votes         = 11,295
+  |votes %       = 37.8
+  |plus/minus    = –12.3
+}}
+{{Election summary partial council net party|
+  |party         = Liberal Democrats (UK)
+  |candidates    = 15
+  |seats         = 6
+  |net           = {{increase}} 2
+  |seats %       = 37.5
+  |other seats   = 6
+  |total seats   = '''12'''
+  |total seats % = 25.0
+  |votes         = 9,418
+  |votes %       = 31.5
+  |plus/minus    = –1.8
+}}
+{{Election summary partial council net party|
+  |party         = Labour Party (UK)
+  |candidates    = 15
+  |seats         = 3
+  |net           = {{increase}} 3
+  |seats %       = 18.8
+  |other seats   = 1
+  |total seats   = '''4'''
+  |total seats % = 8.3
+  |votes         = 8,175
+  |votes %       = 27.4
+  |plus/minus    = +13.4
+}}
+{{Election summary partial council net party|
+  |party         = Independent politician
+  |candidates    = 1
+  |seats         = 0
+  |net           = {{steady}}
+  |seats %       = 0.0
+  |other seats   = 1
+  |total seats   = '''1'''
+  |total seats % = 2.1
+  |votes         = 108
+  |votes %       = 0.4
+  |plus/minus    = –0.2
+}}
+{{Election summary partial council net party|
+  |party         = Green Party of England and Wales
+  |candidates    = 5
+  |seats         = 0
+  |net           = {{steady}}
+  |seats %       = 0.0
+  |other seats   = 0
+  |total seats   = '''0'''
+  |total seats % = 0.0
+  |votes         = 879
+  |votes %       = 2.9
+  |plus/minus    = +1.4
+}}
+{{Election box end}}
+
+==References==
+{{notelist}}
+{{reflist}}
+
+{{Kent elections}}
+{{1990 United Kingdom local elections|state=collapsed}}
+
+[[Category:Tunbridge Wells Borough Council elections]]
+[[Category:1990 English local elections|Tunbridge Wells]]
+[[Category:May 1990 in the United Kingdom]]
+[[Category:1990s in Kent]]
+
+{{SouthEastEngland-election-stub}}

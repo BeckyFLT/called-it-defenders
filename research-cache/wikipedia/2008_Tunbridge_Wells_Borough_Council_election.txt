@@ -21,7 +21,7 @@ The results saw the Conservatives retain control after gaining 3 seats from the 
   |seats %    = 93.8
   |votes %    = 56.8
   |votes      = 12,756
-  |plus/minus = −0.4%
+  |plus/minus = −0.4
 }}
 {{Election summary party
   |party      = Liberal Democrats (UK)
@@ -32,7 +32,7 @@ The results saw the Conservatives retain control after gaining 3 seats from the 
   |seats %    = 6.3
   |votes %    = 26.7
   |votes      = 5,994
-  |plus/minus = −1.2%
+  |plus/minus = −1.2
 }}
 {{Election summary party
   |party      = UK Independence Party
@@ -40,10 +40,10 @@ The results saw the Conservatives retain control after gaining 3 seats from the 
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 5.0
   |votes      = 1,121
-  |plus/minus = −1.3%
+  |plus/minus = −1.3
 }}
 {{Election summary party
   |party      = Labour Party (UK)
@@ -51,10 +51,10 @@ The results saw the Conservatives retain control after gaining 3 seats from the 
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 4.8
   |votes      = 1,077
-  |plus/minus = −1.1%
+  |plus/minus = −1.1
 }}
 {{Election summary party
   |party      = Green Party of England and Wales
@@ -62,10 +62,10 @@ The results saw the Conservatives retain control after gaining 3 seats from the 
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 4.1
   |votes      = 913
-  |plus/minus = +2.1%
+  |plus/minus = +2.1
 }}
 {{Election summary party
   |party      = Independent politician
@@ -73,10 +73,10 @@ The results saw the Conservatives retain control after gaining 3 seats from the 
   |gain       = 0
   |loss       = 0
   |net        = 0
-  |seats %    = 0
+  |seats %    = 0.0
   |votes %    = 2.7
   |votes      = 599
-  |plus/minus = +2.0%
+  |plus/minus = +2.0
 }}
 {{Election box end}}
 
