@@ -1,0 +1,1534 @@
+{{Short description|2003 UK local government election}}
+{{Use dmy dates|date=July 2026}}
+[[File:Bradford UK local election 2003 map.png|right|thumb|500px|Map of the results for the 2003 Bradford council election.]]
+Elections to '''[[City of Bradford Metropolitan District Council]]''' were held on 1 May 2003. Before the election, [[Wibsey]] [[Labour Party (UK)|Labour]] councillor, Keith Thomson, had defected to [[Independent (politician)|Independent]].<ref>{{cite web| url = http://www.bradford.gov.uk/council/councillors/byparty.asp | title = Councillors: By Party | publisher = bradford.gov.uk |access-date = 27 August 2015 | archive-url = https://web.archive.org/web/20031015175950/http://www.bradford.gov.uk/council/councillors/byparty.asp | archive-date = 15 October 2003}}</ref><ref>{{cite web| url = http://www.bradford.gov.uk/election2003/index.asp | title = Election 2003: party totals | publisher = bradford.gov.uk |access-date = 27 August 2015 | archive-url = https://web.archive.org/web/20030820120835/http://www.bradford.gov.uk/election2003/index.asp | archive-date = 20 August 2003}}</ref> One third of the council was up for election, and it remained under no overall control.<ref name="results">{{cite web|title=2003 elections|url=http://www.bradford.gov.uk/NR/rdonlyres/0D6BDC21-4C41-40D5-8A44-53FC3391476C/0/LocalElectionsResults2003.pdf|publisher=bradford.gov|access-date=15 June 2014}}</ref><ref name="BBC">{{cite news| url = https://www.bbc.co.uk/news/special/vote2012/council/E08000032.stm | title = Vote 2012: Bradford | access-date = 1 August 2015 | work = [[BBC News Online]]}}</ref>
+
+==Election result==
+{{Election summary begin|title = Bradford local election result 2003<ref name="results" />}}
+{{Election summary party|
+  |party      = Labour Party (UK)
+  |seats      = 13
+  |gain       = 1
+  |loss       = 2
+  |net        = {{decrease}}1
+  |seats %    = 43.3
+  |votes %    = 30.4 
+  |votes      = 33,604
+  |plus/minus = -8.0
+}}
+{{Election summary party|
+  |party      = Conservative Party (UK)
+  |seats      = 10
+  |gain       = 1
+  |loss       = 3
+  |net        = {{decrease}}2
+  |seats %    = 33.3
+  |votes %    = 32.6
+  |votes      = 35,988
+  |plus/minus = -5.9
+}}
+{{Election summary party|
+  |party      = Liberal Democrats (UK)
+  |seats      = 6
+  |gain       = 2
+  |loss       = 0
+  |net        = {{increase}}2
+  |seats %    = 20.0
+  |votes %    = 23.4
+  |votes      = 25,885
+  |plus/minus = +6.8
+}}
+{{Election summary party|
+  |party      = Green Party of England and Wales
+  |seats      = 1
+  |gain       = 1 
+  |loss       = 0
+  |net        = {{increase}}1
+  |seats %    = 3.3
+  |votes %    = 5.6
+  |votes      = 6,140
+  |plus/minus = +1.7
+}}
+{{Election summary party|
+  |party      = British National Party
+  |seats      = 0
+  |gain       = 0
+  |loss       = 0
+  |net        = {{nochange}}
+  |seats %    = 0.0
+  |votes %    = 5.8
+  |votes      = 6,391
+  |plus/minus = +5.4
+}}
+{{Election summary party|
+  |party      = Independent (politician)
+  |seats      = 0
+  |gain       = 0
+  |loss       = 0
+  |net        = {{nochange}}
+  |seats %    = 0.0
+  |votes %    = 2.0
+  |votes      = 2,170
+  |plus/minus = -0.0
+}}
+{{Election summary party|
+  |party      = Socialist Alliance (England)
+  |seats      = 0
+  |gain       = 0
+  |loss       = 0
+  |net        = {{nochange}}
+  |seats %    = 0.0
+  |votes %    = 0.2
+  |votes      = 235
+  |plus/minus = -0.0
+}}
+{{Election box end}}
+
+This result had the following consequences for the total number of seats on the council after the elections:
+{| class="wikitable"
+|-
+! valign=top colspan="2" style="width: 230px"|Party
+! valign=top style="width: 30px"|Previous council
+! valign=top style="width: 30px"|New council
+|-
+! style="background-color: {{party color|Conservative Party (UK)}}; width: 3px;" |
+| Conservative
+| 38
+| 36
+|-
+! style="background-color: {{party color|Labour Party (UK)}}; width: 3px;" |
+| Labour
+| 37
+| 36
+|-
+! style="background-color: {{party color|Liberal Democrats (UK)}}; width: 3px;" |
+| Liberal Democrat
+| 12
+| 14
+|-
+! style="background-color: {{party color|Green Party of England and Wales}}; width: 3px;" |
+| Green
+| 2
+| 3
+|-
+! style="background-color: {{party color|Independent (politician)}}; width: 3px;" |
+| Independent 
+| 1
+| 1
+|-
+! colspan=2| Total
+! style="text-align: center"| 90
+! colspan=3| 90
+|-
+! colspan=2| Working majority
+! {{Color box|#FFBF00|-14|border=darkgray}}
+! {{Color box|#FFBF00|-18|border=darkgray}}
+|}
+
+==Ward results==
+
+{{Election box begin | title=[[Baildon]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = '''John Malcolm Cole'''
+  |votes      = '''2,365'''
+  |percentage = '''46.2'''
+  |change     = '''-2.4'''
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Edward Ward
+  |votes      = 1,207
+  |percentage = 23.6
+  |change     = -15.8
+}}
+{{Election box candidate with party link|
+  |party      = British National Party
+  |candidate  = David Hobson
+  |votes      = 842
+  |percentage = 16.4
+  |change     = +16.4
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Miranda Vasey
+  |votes      = 564
+  |percentage = 11.0
+  |change     = +2.8
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = Kevin Warnes
+  |votes      = 143
+  |percentage = 2.8
+  |change     = -1.1
+}}
+{{Election box majority|
+  |votes      = 1,158
+  |percentage = 22.6
+  |change     = +13.4
+}}
+{{Election box turnout|
+  |votes      = 5,125
+  |percentage = 42.2
+  |change     = +1.7
+}}
+{{Election box hold with party link|
+  |winner = Liberal Democrats (UK)
+  |swing  = +6.7
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Bingley]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = '''Robin Owens'''
+  |votes      = '''1,972'''
+  |percentage = '''49.4'''
+  |change     = '''-1.7'''
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Frank Needham
+  |votes      = 1,231
+  |percentage = 30.8
+  |change     = -2.4
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Alan Sykes
+  |votes      = 505
+  |percentage = 12.6
+  |change     = +3.0
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = Arthur John Arnold
+  |votes      = 283
+  |percentage = 7.1
+  |change     = +1.1
+}}
+{{Election box majority|
+  |votes      = 741
+  |percentage = 18.6
+  |change     = +0.6
+}}
+{{Election box turnout|
+  |votes      = 4,001
+  |percentage = 37.6
+  |change     = -4.4
+}}
+{{Election box hold with party link|
+  |winner = Conservative Party (UK)
+  |swing  = +0.3
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Bingley Rural]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = '''Andrew Cooke'''
+  |votes      = '''2,149'''
+  |percentage = '''57.4'''
+  |change     = '''-5.5'''
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = James Newton
+  |votes      = 871
+  |percentage = 23.3
+  |change     = -0.5
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Margaret Fielden
+  |votes      = 474
+  |percentage = 12.7
+  |change     = +4.3
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = Brian Newham
+  |votes      = 250
+  |percentage = 6.7
+  |change     = +1.7
+}}
+{{Election box majority|
+  |votes      = 1,278
+  |percentage = 34.1
+  |change     = -5.0
+}}
+{{Election box turnout|
+  |votes      = 3,779
+  |percentage = 32.2
+  |change     = -4.8
+}}
+{{Election box hold with party link|
+  |winner = Conservative Party (UK)
+  |swing  = -2.5
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Bolton and Undercliffe|Bolton]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = '''David Gray'''
+  |votes      = '''1,866'''
+  |percentage = '''52.6'''
+  |change     = '''-10.2'''
+}}
+{{Election box candidate with party link|
+  |party      = British National Party
+  |candidate  = Arthur Bentley
+  |votes      = 657
+  |percentage = 18.5
+  |change     = +18.5
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Jagtar Deol
+  |votes      = 606
+  |percentage = 17.1
+  |change     = -3.8
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Peter Benson
+  |votes      = 420
+  |percentage = 11.8
+  |change     = -4.6
+}}
+{{Election box majority|
+  |votes      = 1,209
+  |percentage = 34.1
+  |change     = -7.8
+}}
+{{Election box turnout|
+  |votes      = 3,552
+  |percentage = 35.2
+  |change     = -1.4
+}}
+{{Election box hold with party link|
+  |winner = Liberal Democrats (UK)
+  |swing  = -14.3
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Bowling and Barkerend|Bowling]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = '''Rupert Oliver'''
+  |votes      = '''2,077'''
+  |percentage = '''61.3'''
+  |change     = '''+30.1'''
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Mohammed Darr
+  |votes      = 809
+  |percentage = 23.9
+  |change     = -21.3
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Fayzul Islam
+  |votes      = 500
+  |percentage = 14.8
+  |change     = -8.8
+}}
+{{Election box majority|
+  |votes      = 1,268
+  |percentage = 37.4
+  |change     = +23.5
+}}
+{{Election box turnout|
+  |votes      = 3,395
+  |percentage = 29.9
+  |change     = -1.8
+}}
+{{Election box gain with party link|
+  |winner = Liberal Democrats (UK)
+  |loser  = Labour Party (UK)
+  |swing  = +25.7
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Bradford Moor]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = '''Mohammod Islam'''
+  |votes      = '''1,945'''
+  |percentage = '''41.7'''
+  |change     = '''+30.4'''
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Sakhawat Hussain
+  |votes      = 1,577
+  |percentage = 33.8
+  |change     = -12.8
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Susanne Rooney
+  |votes      = 1,147
+  |percentage = 24.6
+  |change     = -17.6
+}}
+{{Election box majority|
+  |votes      = 368
+  |percentage = 7.9
+  |change     = +3.4
+}}
+{{Election box turnout|
+  |votes      = 4,727
+  |percentage = 44.5
+  |change     = +0.8
+}}
+{{Election box gain with party link|
+  |winner = Liberal Democrats (UK)
+  |loser  = Conservative Party (UK)
+  |swing  = +21.6
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Clayton, West Yorkshire|Clayton]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = '''Elaine Byrom'''
+  |votes      = '''1,267'''
+  |percentage = '''35.5'''
+  |change     = '''-8.6'''
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Olayemi Fagborun
+  |votes      = 1,058
+  |percentage = 29.6
+  |change     = -6.5
+}}
+{{Election box candidate with party link|
+  |party      = British National Party
+  |candidate  = Lynda Cromie
+  |votes      = 691
+  |percentage = 19.3
+  |change     = +19.3
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Lorna Leeming
+  |votes      = 449
+  |percentage = 12.6
+  |change     = -3.0
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = Alexander Suchi
+  |votes      = 107
+  |percentage = 3.0
+  |change     = -1.2
+}}
+{{Election box majority|
+  |votes      = 209
+  |percentage = 5.8
+  |change     = -2.1
+}}
+{{Election box turnout|
+  |votes      = 3,578
+  |percentage = 34.9
+  |change     = +2.5
+}}
+{{Election box hold with party link|
+  |winner = Conservative Party (UK)
+  |swing  = -1.0
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Craven (Bradford ward)|Craven]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = '''David Emmott'''
+  |votes      = '''2,178'''
+  |percentage = '''56.6'''
+  |change     = '''+1.8'''
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Francis Harrison
+  |votes      = 996
+  |percentage = 25.9
+  |change     = -5.8
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Hamish Hay
+  |votes      = 671
+  |percentage = 17.4
+  |change     = +4.0
+}}
+{{Election box majority|
+  |votes      = 1,182
+  |percentage = 30.7
+  |change     = +7.6
+}}
+{{Election box turnout|
+  |votes      = 3,858
+  |percentage = 31.1
+  |change     = -3.4
+}}
+{{Election box hold with party link|
+  |winner = Conservative Party (UK)
+  |swing  = +3.8
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Eccleshill, West Yorkshire|Eccleshill]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = '''Michael Attenborough'''
+  |votes      = '''1,130'''
+  |percentage = '''37.9'''
+  |change     = '''+5.0'''
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Gareth Logan
+  |votes      = 847
+  |percentage = 28.4
+  |change     = -3.2
+}}
+{{Election box candidate with party link|
+  |party      = British National Party
+  |candidate  = Kerry Bedford
+  |votes      = 519
+  |percentage = 17.4
+  |change     = +2.7
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Richard Sheard
+  |votes      = 431
+  |percentage = 14.4
+  |change     = -3.6
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = Joan Foulds
+  |votes      = 56
+  |percentage = 1.9
+  |change     = +1.9
+}}
+{{Election box majority|
+  |votes      = 283
+  |percentage = 9.5
+  |change     = +8.2
+}}
+{{Election box turnout|
+  |votes      = 2,987
+  |percentage = 32.4
+  |change     = -3.5
+}}
+{{Election box hold with party link|
+  |winner = Liberal Democrats (UK)
+  |swing  = +4.1
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Great Horton]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = '''John Godward'''
+  |votes      = '''1,263'''
+  |percentage = '''37.8'''
+  |change     = '''-17.7'''
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Richard Milczanowski
+  |votes      = 739
+  |percentage = 22.1
+  |change     = -8.3
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Margaret Chadwick
+  |votes      = 573
+  |percentage = 17.1
+  |change     = +8.8
+}}
+{{Election box candidate with party link|
+  |party      = British National Party
+  |candidate  = James Breslin
+  |votes      = 546
+  |percentage = 16.3
+  |change     = +16.3
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = Derek Curtis
+  |votes      = 221
+  |percentage = 6.6
+  |change     = +1.0
+}}
+{{Election box majority|
+  |votes      = 524
+  |percentage = 15.7
+  |change     = -9.4
+}}
+{{Election box turnout|
+  |votes      = 3,346
+  |percentage = 31.3
+  |change     = -2.7
+}}
+{{Election box hold with party link|
+  |winner = Labour Party (UK)
+  |swing  = -4.7
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Heaton, West Yorkshire|Heaton]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = '''Mark Fielding'''
+  |votes      = '''1,544'''
+  |percentage = '''35.5'''
+  |change     = '''-4.4'''
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Mohammad Masood
+  |votes      = 1,238
+  |percentage = 28.4
+  |change     = -18.3
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Mohammed Mirza
+  |votes      = 1,124
+  |percentage = 25.8
+  |change     = +19.0
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = John Francis Love
+  |votes      = 448
+  |percentage = 10.3
+  |change     = +5.0
+}}
+{{Election box majority|
+  |votes      = 306
+  |percentage = 7.0
+  |change     = +0.2
+}}
+{{Election box turnout|
+  |votes      = 4,372
+  |percentage = 37.9
+  |change     = -5.1
+}}
+{{Election box hold with party link|
+  |winner = Labour Party (UK)
+  |swing  = +6.9
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Idle, West Yorkshire|Idle]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = '''Ann Lesley Ozolins'''
+  |votes      = '''2,266'''
+  |percentage = '''52.1'''
+  |change     = '''+1.8'''
+}}
+{{Election box candidate with party link|
+  |party      = British National Party
+  |candidate  = Stewart Williams
+  |votes      = 874
+  |percentage = 20.1
+  |change     = +20.1
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Harry Sissling
+  |votes      = 596
+  |percentage = 13.7
+  |change     = -14.5
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Shofiqul Islam
+  |votes      = 497
+  |percentage = 11.4
+  |change     = -10.2
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = Judith Wever
+  |votes      = 119
+  |percentage = 2.7
+  |change     = +2.7
+}}
+{{Election box majority|
+  |votes      = 1,392
+  |percentage = 32.0
+  |change     = +9.9
+}}
+{{Election box turnout|
+  |votes      = 4,359
+  |percentage = 35.4
+  |change     = -0.2
+}}
+{{Election box hold with party link|
+  |winner = Liberal Democrats (UK)
+  |swing  = -9.1
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Ilkley]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = '''Brian Smith'''
+  |votes      = '''2,441'''
+  |percentage = '''57.9'''
+  |change     = '''-6.3'''
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Paul Dutton
+  |votes      = 994
+  |percentage = 23.6
+  |change     = +0.2
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = James Keeley
+  |votes      = 777
+  |percentage = 18.4
+  |change     = +6.1
+}}
+{{Election box majority|
+  |votes      = 1,447
+  |percentage = 34.3
+  |change     = -6.5
+}}
+{{Election box turnout|
+  |votes      = 4,240
+  |percentage = 38.6
+  |change     = -4.4
+}}
+{{Election box hold with party link|
+  |winner = Conservative Party (UK)
+  |swing  = -3.2
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Keighley]] North<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = '''Malcolm Slater'''
+  |votes      = '''1,598'''
+  |percentage = '''38.4'''
+  |change     = '''-9.4'''
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Nancy Holdsworth
+  |votes      = 1,293
+  |percentage = 31.1
+  |change     = -10.0
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = Arif Hussain
+  |votes      = 871
+  |percentage = 20.9
+  |change     = +20.9
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = James Main
+  |votes      = 397
+  |percentage = 9.5
+  |change     = -1.6
+}}
+{{Election box majority|
+  |votes      = 305
+  |percentage = 7.3
+  |change     = +0.6
+}}
+{{Election box turnout|
+  |votes      = 4,174
+  |percentage = 37.9
+  |change     = +0.8
+}}
+{{Election box hold with party link|
+  |winner = Labour Party (UK)
+  |swing  = +0.3
+}}
+{{Election box end}}
+
+{{Election box begin | title=Keighley South<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = '''Lynne Joyce'''
+  |votes      = '''1,149'''
+  |percentage = '''51.2'''
+  |change     = '''-11.2'''
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Christopher Campbell Brown
+  |votes      = 568
+  |percentage = 25.3
+  |change     = +14.2
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Robert Payne
+  |votes      = 529
+  |percentage = 23.5
+  |change     = -2.9
+}}
+{{Election box majority|
+  |votes      = 581
+  |percentage = 25.9
+  |change     = -10.1
+}}
+{{Election box turnout|
+  |votes      = 2,282
+  |percentage = 26.4
+  |change     = -3.4
+}}
+{{Election box hold with party link|
+  |winner = Labour Party (UK)
+  |swing  = -12.7
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Keighley West]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = '''Barry Thorne'''
+  |votes      = '''1,123'''
+  |percentage = '''34.6'''
+  |change     = '''-10.2'''
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = David McKay
+  |votes      = 949
+  |percentage = 29.2
+  |change     = -1.9
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Isa Khan
+  |votes      = 504
+  |percentage = 15.5
+  |change     = +5.5
+}}
+{{Election box candidate with party link|
+  |party      = Independent (politician)
+  |candidate  = Brian Hudson
+  |votes      = 407
+  |percentage = 12.5
+  |change     = -1.6
+}}
+{{Election box candidate with party link|
+  |party      = Independent (politician)
+  |candidate  = John Philip
+  |votes      = 264
+  |percentage = 8.1
+  |change     = +8.1
+}}
+{{Election box majority|
+  |votes      = 174
+  |percentage = 5.4
+  |change     = -8.2
+}}
+{{Election box turnout|
+  |votes      = 3,274
+  |percentage = 29.2
+  |change     = -4.9
+}}
+{{Election box hold with party link|
+  |winner = Labour Party (UK)
+  |swing  = -4.1
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Little Horton]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = '''Ian Greenwood'''
+  |votes      = '''1,297'''
+  |percentage = '''43.5'''
+  |change     = '''-7.5'''
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  =Khadam Hussain
+  |votes      = 1,119
+  |percentage = 37.5
+  |change     = +2.8
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Paul Michell
+  |votes      = 444
+  |percentage = 14.9
+  |change     = +7.6
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = Brian Ford
+  |votes      = 123
+  |percentage = 4.1
+  |change     = -0.3
+}}
+{{Election box majority|
+  |votes      = 174
+  |percentage = 6.0
+  |change     = -10.3
+}}
+{{Election box turnout|
+  |votes      = 2,991
+  |percentage = 30.9
+  |change     = -5.9
+}}
+{{Election box hold with party link|
+  |winner = Labour Party (UK)
+  |swing  = -5.1
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Odsal]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = '''David Adam Green'''
+  |votes      = '''1,604'''
+  |percentage = '''50.7'''
+  |change     = '''-0.3'''
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Jonathan Stubbs
+  |votes      = 871
+  |percentage = 27.5
+  |change     = -3.5
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Christopher Boulton
+  |votes      = 687
+  |percentage = 21.7
+  |change     = +6.3
+}}
+{{Election box majority|
+  |votes      = 733
+  |percentage = 23.2
+  |change     = +3.2
+}}
+{{Election box turnout|
+  |votes      = 3,184
+  |percentage = 27.3
+  |change     = -4.7
+}}
+{{Election box hold with party link|
+  |winner = Labour Party (UK)
+  |swing  = +1.6
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Queensbury, West Yorkshire|Queensbury]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = '''Andrew Smith'''
+  |votes      = '''1,633'''
+  |percentage = '''32.9'''
+  |change     = '''-10.1'''
+}}
+{{Election box candidate with party link|
+  |party      = British National Party
+  |candidate  = Paul Cromie
+  |votes      = 1,489
+  |percentage = 30.0
+  |change     = +30.0
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Carolyn Lowing
+  |votes      = 1,370
+  |percentage = 27.6
+  |change     = -12.9
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Susan Lambert
+  |votes      = 472
+  |percentage = 9.5
+  |change     = -1.1
+}}
+{{Election box majority|
+  |votes      = 144
+  |percentage = 2.9
+  |change     = +0.4
+}}
+{{Election box turnout|
+  |votes      = 4,969
+  |percentage = 37.4
+  |change     = +7.3
+}}
+{{Election box hold with party link|
+  |winner = Conservative Party (UK)
+  |swing  = -20.0
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Rombalds Moor|Rombalds]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = '''Matthew Palmer'''
+  |votes      = '''2,678'''
+  |percentage = '''57.1'''
+  |change     = '''+0.3'''
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Ambrose Micklem
+  |votes      = 906
+  |percentage = 19.3
+  |change     = +0.8
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Andrew Dundas
+  |votes      = 860
+  |percentage = 18.3
+  |change     = -6.4
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = Julie Cowdery
+  |votes      = 243
+  |percentage = 5.2
+  |change     = +5.2
+}}
+{{Election box majority|
+  |votes      = 1,772
+  |percentage = 37.8
+  |change     = +5.7
+}}
+{{Election box turnout|
+  |votes      = 4,704
+  |percentage = 37.2
+  |change     = -3.0
+}}
+{{Election box hold with party link|
+  |winner = Conservative Party (UK)
+  |swing  = -0.2
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Shipley, West Yorkshire|Shipley]] East<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = '''Mark Blackburn'''
+  |votes      = '''1,172'''
+  |percentage = '''38.9'''
+  |change     = '''-12.0'''
+}}
+{{Election box candidate with party link|
+  |party      = British National Party
+  |candidate  = Christopher Hill
+  |votes      = 773
+  |percentage = 25.6
+  |change     = +25.6
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Derek Taylor
+  |votes      = 470
+  |percentage = 15.6
+  |change     = -8.4
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = John Hall
+  |votes      = 464
+  |percentage = 15.4
+  |change     = -2.9
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = Christina Love
+  |votes      = 135
+  |percentage = 4.5
+  |change     = -2.3
+}}
+{{Election box majority|
+  |votes      = 399
+  |percentage = 13.2
+  |change     = -13.7
+}}
+{{Election box turnout|
+  |votes      = 3,016
+  |percentage = 31.3
+  |change     = +1.9
+}}
+{{Election box hold with party link|
+  |winner = Labour Party (UK)
+  |swing  = -18.8
+}}
+{{Election box end}}
+
+{{Election box begin | title=Shipley West<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = '''Robert Nicholls'''
+  |votes      = '''2,423'''
+  |percentage = '''50.3'''
+  |change     = '''+8.2'''
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = William Mills Oldfield
+  |votes      = 1,298
+  |percentage = 26.9
+  |change     = -3.1
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Vanda Greenwood
+  |votes      = 700
+  |percentage = 14.5
+  |change     = -7.9
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Alexander Cole
+  |votes      = 397
+  |percentage = 8.2
+  |change     = +2.8
+}}
+{{Election box majority|
+  |votes      = 1,125
+  |percentage = 23.3
+  |change     = +11.3
+}}
+{{Election box turnout|
+  |votes      = 4,834
+  |percentage = 42.7
+  |change     = -4.4
+}}
+{{Election box gain with party link|
+  |winner = Green Party of England and Wales
+  |loser  = Conservative Party (UK)
+  |swing  = +5.6
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Thornton, West Yorkshire|Thornton]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = '''John Buffham'''
+  |votes      = '''1,381'''
+  |percentage = '''44.1'''
+  |change     = '''+1.0'''
+}}
+{{Election box candidate with party link|
+  |party      = Independent (politician)
+  |candidate  = Melanie Milnes
+  |votes      = 876
+  |percentage = 28.0
+  |change     = +0.3
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Catherine Rowen
+  |votes      = 540
+  |percentage = 17.2
+  |change     = -2.9
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = David Weston
+  |votes      = 216
+  |percentage = 6.9
+  |change     = +1.2
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = Michael Rawnsley
+  |votes      = 119
+  |percentage = 3.8
+  |change     = +0.4
+}}
+{{Election box majority|
+  |votes      = 505
+  |percentage = 16.1
+  |change     = +0.7
+}}
+{{Election box turnout|
+  |votes      = 3,137
+  |percentage = 33.2
+  |change     = -1.7
+}}
+{{Election box hold with party link|
+  |winner = Conservative Party (UK)
+  |swing  = +0.3
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Toller]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = '''Amir Hussain'''
+  |votes      = '''1,623'''
+  |percentage = '''43.1'''
+  |change     = '''-14.8'''
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Christine Reid
+  |votes      = 1,259
+  |percentage = 33.4
+  |change     = +27.6
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = John Robertshaw
+  |votes      = 886
+  |percentage = 23.5
+  |change     = -12.8
+}}
+{{Election box majority|
+  |votes      = 364
+  |percentage = 9.7
+  |change     = -11.9
+}}
+{{Election box turnout|
+  |votes      = 3,791
+  |percentage = 32.5
+  |change     = -16.7
+}}
+{{Election box hold with party link|
+  |winner = Labour Party (UK)
+  |swing  = -21.2
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Tong (ward)|Tong]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = '''Michael Johnson'''
+  |votes      = '''1,172'''
+  |percentage = '''63.2'''
+  |change     = '''+0.4'''
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Michael George Ellis
+  |votes      = 379
+  |percentage = 20.4
+  |change     = -5.6
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Joan Collins
+  |votes      = 304
+  |percentage = 16.4
+  |change     = +5.2
+}}
+{{Election box majority|
+  |votes      = 793
+  |percentage = 42.7
+  |change     = +6.0
+}}
+{{Election box turnout|
+  |votes      = 1,863
+  |percentage = 20.0
+  |change     = -4.3
+}}
+{{Election box hold with party link|
+  |winner = Labour Party (UK)
+  |swing  = +3.0
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Bolton and Undercliffe|Undercliffe]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = '''Mohammed Jamil'''
+  |votes      = '''1,124'''
+  |percentage = '''36.5'''
+  |change     = '''+5.8'''
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Raymond Bage
+  |votes      = 890
+  |percentage = 28.9
+  |change     = -13.2
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Edward Hallmann
+  |votes      = 839
+  |percentage = 27.3
+  |change     = +5.8
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = Steven Schofield
+  |votes      = 222
+  |percentage = 7.2
+  |change     = +1.6
+}}
+{{Election box majority|
+  |votes      = 234
+  |percentage = 7.6
+  |change     = -3.7
+}}
+{{Election box turnout|
+  |votes      = 3,102
+  |percentage = 31.1
+  |change     = -3.8
+}}
+{{Election box gain with party link|
+  |winner = Conservative Party (UK)
+  |loser  = Labour Party (UK)
+  |swing  = +9.5
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[University of Bradford|University]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = '''Munir Ahmed'''
+  |votes      = '''1,937'''
+  |percentage = '''39.7'''
+  |change     = '''-15.9'''
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Meherban Hussain
+  |votes      = 1,221
+  |percentage = 25.0
+  |change     = -9.3
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Naveed Ilyas
+  |votes      = 721
+  |percentage = 14.8
+  |change     = +10.0
+}}
+{{Election box candidate with party link|
+  |party      = Independent (politician)
+  |candidate  = Karl Dallas
+  |votes      = 623
+  |percentage = 12.8
+  |change     = +12.8
+}}
+{{Election box candidate with party link|
+  |party      = Green Party of England and Wales
+  |candidate  = John Robinson
+  |votes      = 377
+  |percentage = 7.7
+  |change     = +2.4
+}}
+{{Election box majority|
+  |votes      = 716
+  |percentage = 14.7
+  |change     = -6.5
+}}
+{{Election box turnout|
+  |votes      = 4,906
+  |percentage = 36.2
+  |change     = -7.7
+}}
+{{Election box gain with party link|
+  |winner = Labour Party (UK)
+  |loser  = Conservative Party (UK)
+  |swing  = -3.3
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Wibsey]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = '''Ralph Ritchie Berry'''
+  |votes      = '''1,400'''
+  |percentage = '''50.6'''
+  |change     = '''-9.3'''
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = Dorothy Craven
+  |votes      = 859
+  |percentage = 31.0
+  |change     = +2.4
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Brian Boulton
+  |votes      = 508
+  |percentage = 18.4
+  |change     = +6.9
+}}
+{{Election box majority|
+  |votes      = 541
+  |percentage = 19.5
+  |change     = -11.7
+}}
+{{Election box turnout|
+  |votes      = 2,788
+  |percentage = 28.8
+  |change     = -4.9
+}}
+{{Election box hold with party link|
+  |winner = Labour Party (UK)
+  |swing  = -5.8
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Worth Valley (ward)|Worth Valley]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = '''Glen Miller'''
+  |votes      = '''1,653'''
+  |percentage = '''45.7'''
+  |change     = '''+4.0'''
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = Mark Curtis
+  |votes      = 1,279
+  |percentage = 35.4
+  |change     = +6.0
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Samuel Harris
+  |votes      = 448
+  |percentage = 12.4
+  |change     = +3.9
+}}
+{{Election box candidate with party link|
+  |party      = Socialist Alliance (England)
+  |candidate  = Jillian Crowther
+  |votes      = 235
+  |percentage = 6.5
+  |change     = +6.5
+}}
+{{Election box majority|
+  |votes      = 374
+  |percentage = 10.3
+  |change     = -2.0
+}}
+{{Election box turnout|
+  |votes      = 3,636
+  |percentage = 30.6
+  |change     = -5.9
+}}
+{{Election box hold with party link|
+  |winner = Conservative Party (UK)
+  |swing  = -1.0
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Wyke, Bradford|Wyke]]<ref name="results" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = '''Rosemary Watson'''
+  |votes      = '''1,463'''
+  |percentage = '''50.1'''
+  |change     = '''+3.9'''
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = John Arthur Stead
+  |votes      = 930
+  |percentage = 31.8
+  |change     = -1.3
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Democrats (UK)
+  |candidate  = Matthew Boulton
+  |votes      = 529
+  |percentage = 18.1
+  |change     = -2.6
+}}
+{{Election box majority|
+  |votes      = 533
+  |percentage = 18.2
+  |change     = +5.2
+}}
+{{Election box turnout|
+  |votes      = 2,940
+  |percentage = 25.4
+  |change     = -2.0
+}}
+{{Election box hold with party link|
+  |winner = Labour Party (UK)
+  |swing  = +2.6
+}}
+{{Election box end}}
+
+==By-elections between 2003 and 2004==
+
+{{Election box begin | title=Great Horton By-Election 16 October 2003<ref name="byelections">{{cite web | url = http://www.gwydir.demon.co.uk/byelections/index.htm | title = Local Authority Byelection Results | publisher = gwydir.demon.co.uk | access-date = 10 August 2015 | archive-date = 29 March 2010 | archive-url = https://web.archive.org/web/20100329041227/http://www.gwydir.demon.co.uk/byelections/index.htm | url-status = dead }}</ref>}}
+{{Election box winning candidate with party link|
+ |party = Labour Party (UK)
+ |candidate = Liz Devlin
+ |votes = 926
+ |percentage = 36.9
+ |change = -0.9
+}}
+{{Election box candidate with party link|
+ |party = Conservative Party (UK)
+ |candidate = Richard Milczanowski
+ |votes = 764
+ |percentage = 30.4
+ |change = +8.3
+}}
+{{Election box candidate with party link|
+ |party = Liberal Democrats (UK)
+ |candidate = Paul Michell
+ |votes = 692
+ |percentage = 27.6
+ |change = +10.5
+}}
+{{Election box candidate with party link|
+ |party = Green Party of England and Wales
+ |candidate = Derek Curtis
+ |votes = 129
+ |percentage = 5.1
+ |change = -1.5
+}}
+{{Election box majority|
+ |votes = 162
+ |percentage = 6.5
+ |change = -9.2
+}}
+{{Election box turnout|
+ |votes = 2,511
+ |percentage = 23.4
+ |change = -7.9
+}}
+{{Election box gain with party link|
+ |winner = Labour Party (UK)
+ |loser = Conservative Party (UK)
+ |swing = -4.6
+}}
+{{Election box end}}
+
+==References==
+{{Reflist}}
+
+{{West Yorkshire elections}}
+{{United Kingdom local elections, 2003}}
+
+[[Category:City of Bradford Metropolitan District Council elections|2003]]
+[[Category:2003 English local elections|Bradford]]
+[[Category:2000s in West Yorkshire|Bradford Metropolitan District Council election, 2003]]

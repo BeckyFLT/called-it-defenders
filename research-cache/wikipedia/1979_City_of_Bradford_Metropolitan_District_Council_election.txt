@@ -1,0 +1,1213 @@
+{{Short description|1979 UK local government election}}
+{{one source|date=October 2019}}
+{{Use dmy dates|date=March 2020}}
+{{Use British English|date=March 2020}}
+Elections to [[City of Bradford Metropolitan District Council]] were held on the same day as the [[1979 United Kingdom general election|general election]], with one third of the council up for election as well as double vacancies in [[Haworth]], [[Oakworth]] & [[Oxenhope]] and [[Heaton, West Yorkshire|Heaton]]. The [[University of Bradford|University]] incumbent had defected from [[Labour Party (UK)|Labour]] to [[Independent Labour]] the year before. The election resulted in the [[Conservative Party (UK)|Conservatives]] retaining control with voter turnout at 72.7%.<ref name="results">{{cite news |title=District results: Bradford |work=[[The Yorkshire Post]] |date=4 May 1979}} [https://docs.google.com/folder/d/0B7Ae-IQpLBV3RHZ4eW8wdWpHcE0/edit?usp=sharing Scans]</ref><ref name="BBC">{{cite news| url = https://www.bbc.co.uk/news/special/vote2012/council/E08000032.stm | title = Vote 2012: Bradford | access-date = 2013-02-20 | work = [[BBC News Online]]}}</ref><ref name="results2">{{cite news |title=Bradford election results |work=[[Telegraph & Argus]] |date=4 May 1979}}</ref>
+
+==Election result==
+{{Election summary begin|title = Bradford local election result 1979<ref name="results" /><ref name="results2" />}}
+{{Election summary party|
+  |party      = Labour Party (UK)
+  |seats      = 16
+  |gain       = 10
+  |loss       = 0
+  |net        = +10
+  |seats %    = 48.5
+  |votes %    = 46.1
+  |votes      = 113,102
+  |plus/minus = +7.4
+}}
+{{Election summary party|
+  |party      = Conservative Party (UK)
+  |seats      = 15
+  |gain       = 0
+  |loss       = 9
+  |net        = -9
+  |seats %    = 45.4
+  |votes %    = 44.5
+  |votes      = 109,242
+  |plus/minus = -4.7
+}}
+{{Election summary party|
+  |party      = Liberal Party (UK)
+  |seats      = 2
+  |gain       = 0
+  |loss       = 0
+  |net        = 0
+  |seats %    = 6.1
+  |votes %    = 9.3
+  |votes      = 22,706
+  |plus/minus = +0.5
+}}
+{{Election summary party|
+  |party      = Independent (politician)
+  |seats      = 0
+  |gain       = 0
+  |loss       = 0
+  |net        = 0
+  |seats %    = 0.0
+  |votes %    = 0.1
+  |votes      = 265
+  |plus/minus = -0.5
+}}
+{{Election box end}}
+
+This result had the following consequences for the total number of seats on the council after the elections:
+{| class="wikitable"
+|-
+! valign=top colspan="2" style="width: 230px"|Party
+! valign=top style="width: 30px"|Previous council
+! valign=top style="width: 30px"|New council
+|-
+! style="background-color: {{party color|Conservative Party (UK)}}; width: 3px;" |
+| Conservatives
+| 60
+| 51
+|-
+! style="background-color: {{party color|Labour Party (UK)}}; width: 3px;" |
+| Labour
+| 28
+| 38
+|-
+! style="background-color: {{party color|Liberal Party (UK)}}; width: 3px;" |
+| Liberals
+| 4
+| 4
+|-
+! style="background-color: {{party color|Independent Labour}}; width: 3px;" |
+| Independent Labour
+| 1
+| 0
+|-
+! colspan=2| Total
+! style="text-align: center"| 93
+! colspan=3| 93
+|-
+! colspan=2| Working majority
+! {{Color box|#FFBF00|27|border=darkgray}}
+! {{Color box|#FFBF00|9|border=darkgray}}
+|}
+
+==Ward results==
+
+{{Election box begin | title=[[Allerton, West Yorkshire|Allerton]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = A. Pollard
+  |votes      = 4,716
+  |percentage = 48.4
+  |change     = -10.0
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = R. Hallam
+  |votes      = 3,913
+  |percentage = 40.1
+  |change     = +8.3
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Party (UK)
+  |candidate  = K. Buckley
+  |votes      = 1,121
+  |percentage = 11.5
+  |change     = +4.0
+}}
+{{Election box majority|
+  |votes      = 803
+  |percentage = 8.2
+  |change     = -18.3
+}}
+{{Election box turnout|
+  |votes      = 9,750
+  |percentage = 72.3
+  |change     = +36.2
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = -9.1
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Baildon]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Liberal Party (UK)
+  |candidate  = F. Atkinson
+  |votes      = 4,516
+  |percentage = 46.5
+  |change     = +27.0
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = W. Nunn
+  |votes      = 3,168
+  |percentage = 32.6
+  |change     = -23.3
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = P. Clarke
+  |votes      = 2,029
+  |percentage = 20.9
+  |change     = -3.8
+}}
+{{Election box majority|
+  |votes      = 1,348
+  |percentage = 13.9
+  |change     = -17.3
+}}
+{{Election box turnout|
+  |votes      = 9,713
+  |percentage = 81.9
+  |change     = +35.2
+}}
+{{Election box hold with party link |
+  |winner     = Liberal Party (UK)
+  |swing      = +25.1
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Bingley]]: Central, East, North & West<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = T. Shaw
+  |votes      = 5,074
+  |percentage = 52.0
+  |change     = -10.2
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = W. Welsh
+  |votes      = 2,870
+  |percentage = 29.4
+  |change     = +3.4
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Party (UK)
+  |candidate  = W. Tregonig
+  |votes      = 1,812
+  |percentage = 18.6
+  |change     = +6.7
+}}
+{{Election box majority|
+  |votes      = 2,204
+  |percentage = 22.6
+  |change     = -13.6
+}}
+{{Election box turnout|
+  |votes      = 9,756
+  |percentage = 78.8
+  |change     = +37.0
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = -6.8
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Bolton and Undercliffe|Bolton]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = R. Baxter
+  |votes      = 3,999
+  |percentage = 51.2
+  |change     = +13.4
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = T. Hall
+  |votes      = 3,815
+  |percentage = 48.8
+  |change     = +1.1
+}}
+{{Election box majority|
+  |votes      = 184
+  |percentage = 2.3
+  |change     = -7.7
+}}
+{{Election box turnout|
+  |votes      = 7,814
+  |percentage = 70.6
+  |change     = +36.1
+}}
+{{Election box gain with party link |
+  |winner     = Labour Party (UK)
+  |loser      = Conservative Party (UK)
+  |swing      = +6.1
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Bowling and Barkerend|Bowling]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = D. Coughlin
+  |votes      = 3,420
+  |percentage = 65.3
+  |change     = +5.2
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = R. Swanson
+  |votes      = 1,816
+  |percentage = 34.7
+  |change     = -0.8
+}}
+{{Election box majority|
+  |votes      = 1,604
+  |percentage = 30.6
+  |change     = +6.1
+}}
+{{Election box turnout|
+  |votes      = 5,236
+  |percentage = 67.3
+  |change     = +33.8
+}}
+{{Election box hold with party link |
+  |winner     = Labour Party (UK)
+  |swing      = +3.0
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Bradford Moor]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = J. Sheals
+  |votes      = 5,142
+  |percentage = 65.5
+  |change     = +15.4
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = J. Rees
+  |votes      = 2,750
+  |percentage = 34.8
+  |change     = -1.4
+}}
+{{Election box majority|
+  |votes      = 2,392
+  |percentage = 30.3
+  |change     = +16.8
+}}
+{{Election box turnout|
+  |votes      = 7,892
+  |percentage = 70.9
+  |change     = +28.4
+}}
+{{Election box gain with party link |
+  |winner     = Labour Party (UK)
+  |loser      = Conservative Party (UK)
+  |swing      = +8.4
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Clayton, West Yorkshire|Clayton]], Ambler Thorn & [[Queensbury, West Yorkshire|Queensbury]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = J. Hurst
+  |votes      = 6,712
+  |percentage = 52.9
+  |change     = -8.9
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = G. Mitchell
+  |votes      = 5,970
+  |percentage = 47.1
+  |change     = +11.7
+}}
+{{Election box majority|
+  |votes      = 742
+  |percentage = 5.8
+  |change     = -20.6
+}}
+{{Election box turnout|
+  |votes      = 12,682
+  |percentage = 74.8
+  |change     = +39.7
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = -10.3
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Craven (Bradford ward)|Craven]]: [[Silsden]], [[Addingham]], [[Kildwick]] & [[Steeton with Eastburn]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = K. Hawkins
+  |votes      = 5,013
+  |percentage = 62.2
+  |change     = +3.1
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = J. Lawrence
+  |votes      = 3,040
+  |percentage = 37.7
+  |change     = -1.0
+}}
+{{Election box majority|
+  |votes      = 1,973
+  |percentage = 24.5
+  |change     = +4.2
+}}
+{{Election box turnout|
+  |votes      = 8,053
+  |percentage = 80.9
+  |change     = +40.2
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = +2.0
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Denholme]], [[Cullingworth]], Bingley South & [[Wilsden]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = D. Conquest
+  |votes      = 5,051
+  |percentage = 60.2
+  |change     = -13.9
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = K. Carey
+  |votes      = 2,115
+  |percentage = 25.2
+  |change     = +6.7
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Party (UK)
+  |candidate  = S. Clemence
+  |votes      = 1,229
+  |percentage = 14.6
+  |change     = +7.2
+}}
+{{Election box majority|
+  |votes      = 2,936
+  |percentage = 35.0
+  |change     = -20.6
+}}
+{{Election box turnout|
+  |votes      = 8,395
+  |percentage = 79.2
+  |change     = +36.8
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = -10.3
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Eccleshill, West Yorkshire|Eccleshill]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = P. Lancaster
+  |votes      = 4,153
+  |percentage = 54.3
+  |change     = +11.2
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = L. Riggs
+  |votes      = 3,493
+  |percentage = 45.7
+  |change     = +0.2
+}}
+{{Election box majority|
+  |votes      = 660
+  |percentage = 8.6
+  |change     = +6.2
+}}
+{{Election box turnout|
+  |votes      = 7,646
+  |percentage = 70.6
+  |change     = +32.9
+}}
+{{Election box gain with party link |
+  |winner     = Labour Party (UK)
+  |loser      = Conservative Party (UK)
+  |swing      = +5.5
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Great Horton]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = J. Rawnsley
+  |votes      = 4,244
+  |percentage = 51.2
+  |change     = +1.6
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = A. Corina
+  |votes      = 4,047
+  |percentage = 48.8
+  |change     = +1.5
+}}
+{{Election box majority|
+  |votes      = 197
+  |percentage = 2.4
+  |change     = +0.1
+}}
+{{Election box turnout|
+  |votes      = 8,291
+  |percentage = 75.6
+  |change     = +34.4
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = +0.0
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Haworth]], [[Oakworth]] & [[Oxenhope]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = S. Midgley
+  |votes      = 3,959
+  |percentage = 46.1
+  |change     = -10.7
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = L. Pickles
+  |votes      = 3,236
+  |percentage = 
+  |change     = 
+}}
+{{Election box candidate with party link|
+  |party      = Labour Co-operative
+  |candidate  = H. Binns
+  |votes      = 2,980
+  |percentage = 34.7
+  |change     = +0.7
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = F. Hutchinson
+  |votes      = 2,723
+  |percentage = 
+  |change     = 
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Party (UK)
+  |candidate  = B. Kershaw
+  |votes      = 1,652
+  |percentage = 19.2
+  |change     = +10.0
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Party (UK)
+  |candidate  = H. Mortimer
+  |votes      = 1,441
+  |percentage = 
+  |change     = 
+}}
+{{Election box majority|
+  |votes      = 256
+  |percentage = 11.4
+  |change     = -11.3
+}}
+{{Election box turnout|
+  |votes      = 7,995
+  |percentage = 67.8
+  |change     = +30.2
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = 
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = -5.7
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Heaton, West Yorkshire|Heaton]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = D. Emmott
+  |votes      = 3,718
+  |percentage = 47.6
+  |change     = -9.7
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = C. Hobson
+  |votes      = 3,513
+  |percentage = 
+  |change     = 
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = B. Lynch
+  |votes      = 2,931
+  |percentage = 37.5
+  |change     = +6.0
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = I. Qureshi
+  |votes      = 2,254
+  |percentage = 
+  |change     = 
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Party (UK)
+  |candidate  = A. Brook
+  |votes      = 1,165
+  |percentage = 14.9
+  |change     = +6.8
+}}
+{{Election box majority|
+  |votes      = 582
+  |percentage = 10.1
+  |change     = -15.7
+}}
+{{Election box turnout|
+  |votes      = 7,814
+  |percentage = 66.5
+  |change     = +22.0
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = 
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = -7.8
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Idle, West Yorkshire|Idle]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Liberal Party (UK)
+  |candidate  = A. Bagshaw
+  |votes      = 3,370
+  |percentage = 37.5
+  |change     = -56.1
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = I. Marlowe
+  |votes      = 2,888
+  |percentage = 32.1
+  |change     = +32.1
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = K. Briggs
+  |votes      = 2,732
+  |percentage = 30.4
+  |change     = +30.4
+}}
+{{Election box majority|
+  |votes      = 482
+  |percentage = 5.4
+  |change     = -81.8
+}}
+{{Election box turnout|
+  |votes      = 8,990
+  |percentage = 75.6
+  |change     = +40.2
+}}
+{{Election box hold with party link |
+  |winner     = Liberal Party (UK)
+  |swing      = -44.1
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Ilkley]]: [[Ben Rhydding]], Ilkley North, South & West<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = J. Spencer
+  |votes      = 4,677
+  |percentage = 60.1
+  |change     = -11.1
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Party (UK)
+  |candidate  = C. Svensgaard
+  |votes      = 1,813
+  |percentage = 23.3
+  |change     = -5.5
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = C. Haigh
+  |votes      = 1,292
+  |percentage = 16.6
+  |change     = +16.6
+}}
+{{Election box majority|
+  |votes      = 2,864
+  |percentage = 36.8
+  |change     = -5.6
+}}
+{{Election box turnout|
+  |votes      = 7,782
+  |percentage = 76.8
+  |change     = +36.5
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = -2.8
+}}
+{{Election box end}}
+
+{{Election box begin | title=Ilkley: [[Burley in Wharfedale|Burley]], [[Holme Wood|Holme]] & [[Menston]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = W. Clavering
+  |votes      = 3,585
+  |percentage = 56.1
+  |change     = -7.4
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Party (UK)
+  |candidate  = D. Turner
+  |votes      = 1,765
+  |percentage = 27.6
+  |change     = +13.3
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = L. Fox
+  |votes      = 1,037
+  |percentage = 16.2
+  |change     = -5.9
+}}
+{{Election box majority|
+  |votes      = 1,820
+  |percentage = 28.5
+  |change     = -12.9
+}}
+{{Election box turnout|
+  |votes      = 6,387
+  |percentage = 80.0
+  |change     = +30.5
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = -10.3
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Keighley]]: [[Keighley Central]], [[Keighley East|East]] & South<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = W. Clarkson
+  |votes      = 4,529
+  |percentage = 54.3
+  |change     = +1.5
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = D. Robertshaw
+  |votes      = 2,672
+  |percentage = 32.0
+  |change     = -6.0
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Party (UK)
+  |candidate  = J. Brooksbank
+  |votes      = 1,144
+  |percentage = 13.7
+  |change     = +6.9
+}}
+{{Election box majority|
+  |votes      = 1,857
+  |percentage = 22.2
+  |change     = +7.5
+}}
+{{Election box turnout|
+  |votes      = 8,345
+  |percentage = 75.7
+  |change     = +34.3
+}}
+{{Election box hold with party link |
+  |winner     = Labour Party (UK)
+  |swing      = +3.7
+}}
+{{Election box end}}
+
+{{Election box begin | title=Keighley: [[East and West Morton|Morton]] & Keighley North East<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = H. Milton
+  |votes      = 2,745
+  |percentage = 44.4
+  |change     = -5.6
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = J. Watson
+  |votes      = 2,162
+  |percentage = 35.0
+  |change     = +5.5
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Party (UK)
+  |candidate  = G. Sims
+  |votes      = 1,275
+  |percentage = 20.6
+  |change     = +2.8
+}}
+{{Election box majority|
+  |votes      = 583
+  |percentage = 9.4
+  |change     = -11.1
+}}
+{{Election box turnout|
+  |votes      = 6,182
+  |percentage = 79.0
+  |change     = +38.9
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = -5.5
+}}
+{{Election box end}}
+
+{{Election box begin | title=Keighley: North West & [[Keighley West|West]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = S. Bowen
+  |votes      = 4,406
+  |percentage = 47.3
+  |change     = -1.8
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = I. Cowen
+  |votes      = 3,666
+  |percentage = 39.3
+  |change     = -9.4
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Party (UK)
+  |candidate  = W. Edge
+  |votes      = 1,244
+  |percentage = 13.3
+  |change     = +13.3
+}}
+{{Election box majority|
+  |votes      = 740
+  |percentage = 7.9
+  |change     = +7.6
+}}
+{{Election box turnout|
+  |votes      = 9,316
+  |percentage = 77.5
+  |change     = +34.8
+}}
+{{Election box gain with party link |
+  |winner     = Labour Party (UK)
+  |loser      = Conservative Party (UK)
+  |swing      = +3.8
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Laisterdyke]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = T. Wood
+  |votes      = 3,595
+  |percentage = 70.3
+  |change     = +2.3
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = H. Thorne
+  |votes      = 1,521
+  |percentage = 29.7
+  |change     = -2.3
+}}
+{{Election box majority|
+  |votes      = 2,074
+  |percentage = 40.5
+  |change     = +4.5
+}}
+{{Election box turnout|
+  |votes      = 5,116
+  |percentage = 65.0
+  |change     = +33.0
+}}
+{{Election box hold with party link |
+  |winner     = Labour Party (UK)
+  |swing      = +2.3
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Little Horton]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = K. Ryallis
+  |votes      = 4,736
+  |percentage = 68.4
+  |change     = +22.6
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = K. Warrillow
+  |votes      = 1,583
+  |percentage = 22.9
+  |change     = -9.5
+}}
+{{Election box candidate with party link|
+  |party      = Liberal Party (UK)
+  |candidate  = N. Baggley
+  |votes      = 600
+  |percentage = 8.7
+  |change     = -2.3
+}}
+{{Election box majority|
+  |votes      = 3,153
+  |percentage = 45.6
+  |change     = +32.1
+}}
+{{Election box turnout|
+  |votes      = 6,919
+  |percentage = 61.4
+  |change     = +32.8
+}}
+{{Election box hold with party link |
+  |winner     = Labour Party (UK)
+  |swing      = +16.0
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Manningham, Bradford|Manningham]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = M. Ajeeb
+  |votes      = 4,037
+  |percentage = 62.1
+  |change     = +7.6
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = S. Bali
+  |votes      = 2,200
+  |percentage = 33.8
+  |change     = +5.6
+}}
+{{Election box candidate with party link|
+  |party      = Independent (politician)
+  |candidate  = R. Shahid-Delvhi
+  |votes      = 265
+  |percentage = 4.1
+  |change     = -5.4
+}}
+{{Election box majority|
+  |votes      = 1,837
+  |percentage = 28.2
+  |change     = +2.0
+}}
+{{Election box turnout|
+  |votes      = 6,502
+  |percentage = 62.9
+  |change     = +26.6
+}}
+{{Election box gain with party link |
+  |winner     = Labour Party (UK)
+  |loser      = Conservative Party (UK)
+  |swing      = +1.0
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Odsal]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = D. Bentley
+  |votes      = 4,177
+  |percentage = 53.0
+  |change     = +12.1
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = C. Lang
+  |votes      = 3,696
+  |percentage = 46.9
+  |change     = -12.1
+}}
+{{Election box majority|
+  |votes      = 481
+  |percentage = 6.1
+  |change     = -11.9
+}}
+{{Election box turnout|
+  |votes      = 7,873
+  |percentage = 74.6
+  |change     = +39.0
+}}
+{{Election box gain with party link |
+  |winner     = Labour Party (UK)
+  |loser      = Conservative Party (UK)
+  |swing      = +12.1
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Shipley, West Yorkshire|Shipley]]: Central, North & East<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = B. Chadwick
+  |votes      = 5,273
+  |percentage = 64.4
+  |change     = +5.0
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = R. Wright
+  |votes      = 2,920
+  |percentage = 35.6
+  |change     = -5.0
+}}
+{{Election box majority|
+  |votes      = 2,353
+  |percentage = 28.7
+  |change     = +10.0
+}}
+{{Election box turnout|
+  |votes      = 8,193
+  |percentage = 75.2
+  |change     = +35.9
+}}
+{{Election box hold with party link |
+  |winner     = Labour Party (UK)
+  |swing      = +5.0
+}}
+{{Election box end}}
+
+{{Election box begin | title=Shipley: South & West<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = O. Messer
+  |votes      = 5,125
+  |percentage = 63.5
+  |change     = -8.0
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = F. Bastow
+  |votes      = 2,940
+  |percentage = 36.5
+  |change     = +8.0
+}}
+{{Election box majority|
+  |votes      = 2,185
+  |percentage = 27.1
+  |change     = -16.0
+}}
+{{Election box turnout|
+  |votes      = 8,065
+  |percentage = 77.7
+  |change     = +34.9
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = -8.0
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Thornton, West Yorkshire|Thornton]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = R. Smith
+  |votes      = 4,226
+  |percentage = 54.0
+  |change     = -8.5
+}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = R. Holroyde
+  |votes      = 3,606
+  |percentage = 46.0
+  |change     = +16.1
+}}
+{{Election box majority|
+  |votes      = 620
+  |percentage = 7.9
+  |change     = -24.6
+}}
+{{Election box turnout|
+  |votes      = 7,832
+  |percentage = 75.1
+  |change     = +37.3
+}}
+{{Election box hold with party link |
+  |winner     = Conservative Party (UK)
+  |swing      = -12.3
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Tong (ward)|Tong]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = D. Smith
+  |votes      = 5,445
+  |percentage = 69.9
+  |change     = +5.1
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = J. Owen
+  |votes      = 2,343
+  |percentage = 30.1
+  |change     = -1.3
+}}
+{{Election box majority|
+  |votes      = 3,102
+  |percentage = 39.8
+  |change     = +6.4
+}}
+{{Election box turnout|
+  |votes      = 7,788
+  |percentage = 61.7
+  |change     = +34.1
+}}
+{{Election box hold with party link |
+  |winner     = Labour Party (UK)
+  |swing      = +3.2
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Bolton and Undercliffe|Undercliffe]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = R. Sowman
+  |votes      = 3,476
+  |percentage = 54.7
+  |change     = +1.1
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = H. Ibbotson
+  |votes      = 2,880
+  |percentage = 45.3
+  |change     = +3.5
+}}
+{{Election box majority|
+  |votes      = 596
+  |percentage = 9.4
+  |change     = -2.4
+}}
+{{Election box turnout|
+  |votes      = 6,356
+  |percentage = 72.8
+  |change     = +31.0
+}}
+{{Election box gain with party link |
+  |winner     = Labour Party (UK)
+  |loser      = Conservative Party (UK)
+  |swing      = -1.2
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[University of Bradford|University]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = G. Armitage
+  |votes      = 4,209
+  |percentage = 72.6
+  |change     = +13.7
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = D. Bagley
+  |votes      = 1,588
+  |percentage = 27.4
+  |change     = +5.4
+}}
+{{Election box majority|
+  |votes      = 2,621
+  |percentage = 45.2
+  |change     = +8.2
+}}
+{{Election box turnout|
+  |votes      = 5,797
+  |percentage = 61.4
+  |change     = +20.1
+}}
+{{Election box gain with party link |
+  |winner     = Labour Party (UK)
+  |loser      = Independent Labour 
+  |swing      = +4.1
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Wibsey]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = L. Kearns
+  |votes      = 3,826
+  |percentage = 50.3
+  |change     = +13.6
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = P. Gross
+  |votes      = 3,782
+  |percentage = 49.7
+  |change     = -10.4
+}}
+{{Election box majority|
+  |votes      = 44
+  |percentage = 0.6
+  |change     = -22.9
+}}
+{{Election box turnout|
+  |votes      = 7,608
+  |percentage = 71.1
+  |change     = +36.1
+}}
+{{Election box gain with party link |
+  |winner     = Labour Party (UK)
+  |loser      = Conservative Party (UK)
+  |swing      = +12.0
+}}
+{{Election box end}}
+
+{{Election box begin | title=[[Wyke, Bradford|Wyke]]<ref name="results" /><ref name="results2" />}}
+{{Election box candidate with party link|
+  |party      = Labour Party (UK)
+  |candidate  = D. Mangham
+  |votes      = 5,015
+  |percentage = 58.1
+  |change     = -4.3
+}}
+{{Election box candidate with party link|
+  |party      = Conservative Party (UK)
+  |candidate  = K. Porter
+  |votes      = 3,616
+  |percentage = 41.9
+  |change     = +4.3
+}}
+{{Election box majority|
+  |votes      = 1,399
+  |percentage = 16.2
+  |change     = -8.7
+}}
+{{Election box turnout|
+  |votes      = 8,631
+  |percentage = 71.2
+  |change     = +35.7
+}}
+{{Election box gain with party link |
+  |winner     = Labour Party (UK)
+  |loser      = Conservative Party (UK)
+  |swing      = -4.3
+}}
+{{Election box end}}
+
+==References==
+{{reflist|1}}
+
+{{United Kingdom local elections, 1979}}
+{{West Yorkshire elections}}
+
+[[Category:1979 English local elections|Bradford Metropolitan District Council]]
+[[Category:City of Bradford Metropolitan District Council elections|1979]]
+[[Category:1970s in West Yorkshire|Bradford Metropolitan District Council election, 1979]]

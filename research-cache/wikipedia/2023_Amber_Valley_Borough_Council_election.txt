@@ -979,67 +979,67 @@ The Kilburn, Denby, Holbrook & Horsley by-election was triggered by the resignat
 ===Alport & South West Parishes===
 
 {{Election box begin|title=Alport & South West Parishes by-election: 17 December 2026<ref>https://whocanivotefor.co.uk/elections/local.amber-valley.alport-south-west-parishes.by.2026-12-17/alport-south-west-parishes/</ref>}}
-{{Election box candidate with party link
+{{Election box winning candidate with party link
   |party      = Conservative Party (UK)
   |candidate  = David Coates
-  |votes      =
-  |percentage =
-  |change     =
-}}
-{{Election box candidate with party link
-  |party      = Labour Party (UK)
-  |candidate  = Mary Dwyer
-  |votes      = 
-  |percentage =
-  |change     =
+  |votes      = 431
+  |percentage = 29.5
+  |change     = -12.2
 }}
 {{Election box candidate with party link
   |party      = Green Party of England and Wales
   |candidate  = Rachael Hatchett
-  |votes      =
-  |percentage =
-  |change     =
-}}
-{{Election box candidate with party link
-  |party      = Liberal Democrats (UK, 2025)
-  |candidate  = Michael Heap
-  |votes      =
-  |percentage = 
-  |change     =
-}}
-{{Election box candidate with party link
-  |party      = Derbyshire Community Party
-  |candidate  = Rob Marshall
-  |votes      =
-  |percentage =
-  |change     =
-}}
-{{Election box candidate with party link
-  |party      = Restore Britain
-  |candidate  = Edward Oakenfull
-  |votes      =
-  |percentage =
-  |change     =
+  |votes      = 352
+  |percentage = 24.1
+  |change     = +0.3
 }}
 {{Election box candidate with party link
   |party      = Reform UK
   |candidate  = Juliette Stevens
-  |votes      =
-  |percentage =
-  |change     =
+  |votes      = 349
+  |percentage = 23.9
+  |change     = +19.1
+}}
+{{Election box candidate with party link
+  |party      = Labour Party (UK)
+  |candidate  = Mary Dwyer
+  |votes      = 156
+  |percentage = 10.7
+  |change     = -11.1
+}}
+{{Election box candidate with party link
+  |party      = Restore Britain
+  |candidate  = Edward Oakenfull
+  |votes      = 126
+  |percentage = 8.6
+  |change     = ''N/A''
+}}
+{{Election box candidate with party link
+  |party      = Liberal Democrats (UK, 2025)
+  |candidate  = Michael Heap
+  |votes      = 37
+  |percentage = 2.5
+  |change     = -5.5
+}}
+{{Election box candidate with party link
+  |party      = Derbyshire Community Party
+  |candidate  = Rob Marshall
+  |votes      = 10
+  |percentage = 0.7
+  |change     = ''N/A''
 }}
 {{Election box majority
-  |votes      =
-  |percentage =
-  |change     =
+  |votes      = 79
+  |percentage = 5.4
+  |change     = ''N/A''
 }}
 {{Election box turnout
-  |votes      =
-  |percentage =
-  |change     =
+  |votes      = 1461
+  |percentage = 30.8
+  |change     = -11.2
 }}
 {{Election box hold with party link
-  |winner     =
+  |winner     = Conservative Party (UK)
   |loser      =
   |swing      =
 }}

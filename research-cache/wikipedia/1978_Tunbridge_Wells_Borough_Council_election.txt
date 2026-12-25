@@ -1,0 +1,155 @@
+{{short description|1978 English local government election}}
+{{Use dmy dates|date=December 2026}}
+{{Use British English|date=December 2026}}
+{{Main|Tunbridge Wells Borough Council elections}}
+
+{{Infobox election
+| election_name     = 1978 Tunbridge Wells Borough Council election
+| country           = Kent
+| flag_image        = Coat of arms of Royal Tunbridge Wells.svg
+| type              = parliamentary
+| previous_election = 1976 Tunbridge Wells Borough Council election
+| previous_year     = 1976
+| outgoing_members  = 
+| election_date     = {{Start date|1978|5|4|df=y}}
+| ongoing           = no
+| elected_members   = 
+| next_election     = 1979 Tunbridge Wells Borough Council election
+| next_year         = 1979
+| seats_for_election= 16 out of 48 seats to [[Tunbridge Wells Borough Council]]
+| majority_seats    = 25
+| opinion_polls     = 
+| registered        = 
+| turnout           = 
+<!-- Party 1 -->
+| image1            = {{eppt|Conservative Party (UK)|}}
+| leader1           = 
+| party1            = Conservative Party (UK)
+| leader_since1     = 
+| leaders_seat1     = 
+| last_election1    = 38 seats, 62.9%
+| seats_before1     = 
+| seats1            = 15
+| seats_after1      = '''39'''
+| seat_change1      = {{increase}} 1
+| popular_vote1     = 10,414
+| percentage1       = 62.0%
+| swing1            = {{decrease}} 0.9%
+| seats_needed1     = 
+<!-- Party 2 -->
+| image2            = {{eppt|Independent politician|}}
+| leader2           = 
+| party2            = Independent politician
+| leader_since2     = 
+| leaders_seat2     = 
+| last_election2    = 6 seats, 8.1%
+| seats_before2     = 
+| seats2            = 1
+| seats_after2      = '''6'''
+| seat_change2      = {{steady}}
+| popular_vote2     = 851
+| percentage2       = 5.1%
+| swing2            = {{decrease}} 3.0%
+| seats_needed2     = 
+<!-- Party 3 -->
+| image3            = {{eppt|Labour Party (UK)|}}
+| leader3           = 
+| party3            = Labour Party (UK)
+| leader_since3     =
+| leaders_seat3     = 
+| last_election3    = 4 seats, 21.6%
+| seats_before3     = 
+| seats3            = 0
+| seats_after3      = '''3'''
+| seat_change3      = {{decrease}} 1
+| popular_vote3     = 4,188
+| percentage3       = 24.9
+| swing3            = {{increase}} 3.4%
+| seats_needed3     = 
+| map_image         = Tunbridge Wells UK ward map 1978.svg
+| map_size          = 
+| map_alt           = 
+| map               = 
+| map_caption       = Winner of each seat at the 1978 Tunbridge Wells Borough Council election.
+| title = Control
+| posttitle = Control after election
+| before_election = 
+| before_party = Conservative Party (UK)
+| after_election = 
+| after_party = Conservative Party (UK)
+}}
+
+The '''1978 Tunbridge Wells Borough Council election''' took place on 4 May 1978 to elect members of [[Tunbridge Wells Borough Council]] in [[Kent]], [[England]]. This was on the same day as other [[1978 United Kingdom local elections|local elections]].
+
+==Summary==
+
+===Election result===
+
+{{Election summary partial council net begin|title = 1978 Tunbridge Wells Borough Council election<ref>{{Cite web|first=Colin |last=Rallings |author-link=Colin Rallings |first2=Michael |last2=Thrasher |author2-link=Michael Thrasher |url=https://www.electionscentre.co.uk/wp-content/uploads/2015/06/Tunbridge-Wells-1973-2012.pdf |title=Tunbridge Wells Borough Council Election Results 1973-2011 |pages=4-5 |date= |access-date=13 December 2026 |work= |publisher=The Elections Centre, [[University of Plymouth]] |place= |archive-url=https://web.archive.org/web/20261213181657/https://www.electionscentre.co.uk/wp-content/uploads/2015/06/Tunbridge-Wells-1973-2012.pdf |archive-date= 13 December 2026}}</ref><ref>{{Cite web|first=Colin |last=Rallings |author-link=Colin Rallings |first2=Michael |last2=Thrasher |author2-link=Michael Thrasher |url=https://www.electionscentre.co.uk/wp-content/uploads/2016/03/composition_calc.html |website=electionscentre.co.uk |title=Composition calculator |pages= |date= |access-date=5 September 2026 |work= |publisher=The Elections Centre, [[University of Plymouth]] |place= |archive-url=https://web.archive.org/web/20260820234317/https://www.electionscentre.co.uk/wp-content/uploads/2016/03/composition_calc.html |archive-date=20 August 2026 }}</ref>}}
+{{Election summary partial council net party|
+  |party         = Conservative Party (UK)
+  |candidates    = 15
+  |seats         = 15
+  |net           = {{increase}} 1
+  |seats %       = 93.8
+  |other seats   = 24
+  |total seats   = '''39'''
+  |total seats % = 81.3
+  |votes         = 10,414
+  |votes %       = 62.0
+  |plus/minus    = –0.9
+}}
+{{Election summary partial council net party|
+  |party         = Independent politician
+  |candidates    = 2
+  |seats         = 1
+  |net           = {{steady}}
+  |seats %       = 6.3
+  |other seats   = 5
+  |total seats   = '''6'''
+  |total seats % = 12.5
+  |votes         = 851
+  |votes %       = 5.1
+  |plus/minus    = –3.0
+}}
+{{Election summary partial council net party|
+  |party         = Labour Party (UK)
+  |candidates    = 14
+  |seats         = 0
+  |net           = {{decrease}} 1
+  |seats %       = 0.0
+  |other seats   = 3
+  |total seats   = '''3'''
+  |total seats % = 6.3
+  |votes         = 4,188
+  |votes %       = 24.9
+  |plus/minus    = +3.4
+}}
+{{Election summary partial council net party|
+  |party         = Liberal Party (UK)
+  |candidates    = 5
+  |seats         = 0
+  |net           = {{steady}}
+  |seats %       = 0.0
+  |other seats   = 0
+  |total seats   = '''0'''
+  |total seats % = 0.0
+  |votes         = 1,352
+  |votes %       = 8.0
+  |plus/minus    = +0.5
+}}
+{{Election box end}}
+
+==References==
+{{notelist}}
+{{reflist}}
+
+{{Kent elections}}
+{{1978 United Kingdom local elections|state=collapsed}}
+
+[[Category:Tunbridge Wells Borough Council elections]]
+[[Category:1978 English local elections|Tunbridge Wells]]
+[[Category:May 1978 in the United Kingdom]]
+[[Category:1970s in Kent]]
+
+{{SouthEastEngland-election-stub}}
